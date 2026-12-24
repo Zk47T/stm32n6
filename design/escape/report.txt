@@ -1,0 +1,24 @@
+Local VFBGA264 geometry study | mm | Top view | +Y down | clockwise degrees
+264 lands, 200 interior diagonal stubs, 200 unique through vias, 64 perimeter balls unassigned.
+10 bottom 0201 bodies and 20 short pad links to separate VDDCORE and GND vias.
+Front pad Ø0.400, stub 0.1016. Tented via Ø0.450/0.200, annular ring 0.125 nominal.
+Rear lands 0.350 square, centers 0.550 apart, stub 0.200. Body 0.600 x 0.300.
+Distances below are nominal edge separations before tolerance or process compensation.
+
+front pad to pad                            0.400000
+via to via copper                           0.350000
+drill edge to drill edge                    0.600000
+front pad to via, including linked          0.140685
+rear pad to via, including linked           0.125000
+rear pad to unrelated via                   0.407949
+rear pad to pad                             0.200000
+rear cap body to body                       0.500000
+front stub to unrelated via                 0.289885
+front stub to stub                          0.464085
+front stub to unrelated pad                 0.314885
+rear stub to unrelated via                  0.475000
+rear stub to stub                           0.350000
+rear stub to unrelated pad                  0.275000
+
+PASS for modeled geometry only. No netlist, plane, antipad, stackup, mask registration,
+assembly tolerance, breakout beyond vias, impedance, delay, test or fabrication approval.

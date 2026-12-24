@@ -1,0 +1,15 @@
+# Local reference libraries, project brief and working notes
+/reference/
+/ne301-ref/
+/STM32N657-Mainboard-Handoff.md
+/docs/
+
+# CAD and editor working files
+*.kicad_prl
+*.lck
+*.blend[0-9]*
+*-backups/
+~*
+__pycache__/
+*.pyc
+.DS_Store

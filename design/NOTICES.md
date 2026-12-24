@@ -1,0 +1,5 @@
+# Sources for the A0 development study
+
+- STM32N6570-DK MB1939 C-02 reference material © 2024 STMicroelectronics. The USB, card and camera connector meshes in the Blender assembly are tessellated and repositioned from DK mechanical data. Selected pad dimensions, net names and measurements come from its design data. These materials support evaluation, testing and development of STM32-based boards under the [ST Open Platform License Agreement](https://www.st.com/resource/en/license_agreement/open_platform_license_agreement.pdf). The original ST archives are separate.
+- The JST GH, tactile switch and QFN package meshes use the [KiCad 3D model library](https://gitlab.com/kicad/libraries/kicad-packages3D) under its [CC BY-SA 4.0 license with the design exception](https://www.kicad.org/libraries/license/). Components are presented as part of the board assembly.
+- The model and review use Lato and DejaVu Sans Mono. See the [Lato notice](Lato-LICENSE.txt) and [DejaVu notice](DejaVu-LICENSE.txt) for packed fonts.

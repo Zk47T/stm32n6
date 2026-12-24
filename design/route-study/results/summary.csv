@@ -1,0 +1,9 @@
+target_layer,L3_group,target_group,interior_crossings,unique_ordered_route_pairs,distinct_L3_routes
+L1,NOR,NOR,5,3,3
+L1,NOR,PSRAM,31,19,6
+L1,RGMII,RGMII,1,1,1
+L1,ALL,ALL,37,23,9
+L6,NOR,NOR,10,6,5
+L6,RGMII,CSI,2,1,1
+L6,RGMII,RGMII,19,19,8
+L6,ALL,ALL,31,26,14

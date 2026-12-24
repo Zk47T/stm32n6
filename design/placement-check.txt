@@ -1,0 +1,15 @@
+TnK A0   |   76 x 62 x 1.60 mm   |   proposed envelopes in mm
+456 boxes including 8 underside USB stake clearances
+T   282 boxes   smallest gap 0.145 (C160, R173)   nearest mounting center 3.423 (SW3)
+B   174 boxes   smallest gap 0.160 (C229, C230)   nearest mounting center 4.005 (J9)
+J1 projected lands   nearest other envelope F1   gap 0.380
+J2 projected lands   nearest other envelope C191   gap 0.775
+J3 projected lands   nearest other envelope C139   gap 0.295
+J5 projected lands   nearest other envelope R214   gap 2.524
+L1 projected lands   nearest other envelope C219   gap 0.325
+U7 projected lands   nearest other envelope R235   gap 0.325
+J4  clear to edge   gap to J2 4.650   nearest mounting center 4.540
+J5  clear to edge   gap to J6 3.232   nearest mounting center 18.662
+J3  clear to edge   gap to C132 2.210   nearest mounting center 20.197
+PASS for the modeled subset. No full pad, via field, mate, bend, standoff, enclosure,
+tolerance, thermal, electrical, isolation or manufacturing clearance certification.

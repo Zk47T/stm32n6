@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TnK A0 · Mainboard inspection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--background,#fff);color:var(--foreground,#182732);font:14px/1.4 var(--font-sans,system-ui,sans-serif)}
+header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:12px}h1{font-size:17px;margin:0;letter-spacing:-.4px}small{color:var(--muted-foreground,#50616b);font-size:12px}
+input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}label{color:var(--muted-foreground,#485864);cursor:pointer;padding:6px 11px;border:1px solid var(--border,#d9dfe5);border-radius:var(--radius,8px);font-weight:570;font-size:12px}label:hover{background:var(--accent,#e5ebee);color:var(--accent-foreground,#183343)}
+#pair:checked~nav [for=pair],#front:checked~nav [for=front],#back:checked~nav [for=back],#angle:checked~nav [for=angle],#t1:checked~nav [for=t1]{background:var(--primary,#173848);border-color:var(--primary,#173848);color:var(--primary-foreground,#fff)}
+input:focus-visible~nav{outline:2px solid var(--ring,#297c7b);outline-offset:2px}section{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
+figure{margin:0;display:none;min-width:0;grid-column:1 / -1}
+#pair:checked~section .a,#pair:checked~section .b{display:block;grid-column:auto}#front:checked~section .a,#back:checked~section .b,#angle:checked~section .c,#t1:checked~section .d{display:block}
+.photo{position:relative}img{display:block;width:100%;border-radius:var(--radius,8px)}
+.pin{position:absolute;border:2px solid #ffbd48;box-shadow:0 0 0 1px #263538;border-radius:5px;pointer-events:none}
+.a .pin{top:5.8%;left:12.2%;width:15.7%;height:10%}.d .pin{left:9.4%;top:44.1%;width:20.6%;height:27%}
+figcaption{margin:8px 0 2px;color:var(--muted-foreground,#4a5d69);font-size:13px}figcaption b{color:var(--foreground,#152f3c);display:block;margin-bottom:3px}
+footer{border-top:1px solid var(--border,#dadee2);padding:10px 0 0;margin:12px 0 0;display:flex;gap:7px 12px;flex-wrap:wrap;font-size:12px;align-items:center}
+footer strong{font-size:12px;color:var(--foreground,#263d47)}footer span{color:var(--muted-foreground,#4f6574)}#t1:checked~.flex,#t1:not(:checked)~.wire{display:none}
+@media(max-width:510px){section{grid-template-columns:1fr}label{font-size:11px;padding:5px 8px}header{margin-bottom:9px}h1{font-size:15px}}
+</style></head><body>
+<header><h1>TnK A0 &nbsp; / &nbsp; STM32N657</h1><small>76 × 62 mm concept · Rear edge up</small></header>
+<input checked type="radio" name="face" id="pair"><input type="radio" name="face" id="front"><input type="radio" name="face" id="back"><input type="radio" name="face" id="angle"><input type="radio" name="face" id="t1">
+<nav aria-label="Board view"><label for="pair">Both faces</label><label for="front">Top</label><label for="back">Bottom</label><label for="angle">Perspective</label><label for="t1">Earlier T1 version</label></nav>
+<section>
+<figure class="a"><div class="photo"><img src="top.png" alt="Top of mainboard with Ethernet flex at upper left, two memories on right and camera along lower edge"><span class="pin"></span></div><figcaption><b>Top · J4 Ethernet flex in gold</b>The PHY sits below J4. The wider connector at the lower edge is for the camera.</figcaption></figure>
+<figure class="b"><div class="photo"><img src="bottom.png" alt="Bottom of board with 5 volt input, separate Safety socket and the capacitor field beneath the MCU"></div><figcaption><b>Bottom · Flipped left to right</b>J9 takes 5 V from Power. J10 carries SPI and STOP_REQ to Safety.</figcaption></figure>
+<figure class="c"><div class="photo"><img src="angle.png" alt="Oblique view showing the heights of the components and edge access"></div><figcaption><b>Assembly concept · Main only</b>Left-side debug USB-C frees the rear edge for J4. The M12 port, harnesses, enclosure and other boards are outside this model.</figcaption></figure>
+<figure class="d"><div class="photo"><img src="magnetics-on-main.png" alt="Earlier concept with four-pair transformer on Main, highlighted at left center"><span class="pin"></span></div><figcaption><b>Alternative · Isolation on Main</b>The gold outline shows T1. Four twisted pairs run from its isolated side to a passive M12 port. The debug port also changes position in this version.</figcaption></figure>
+</section>
+<footer class="flex"><strong>Ethernet bypass</strong><span>STM32 → PHY → J4 → short 100 Ω flex → magnetics at M12</span></footer>
+<footer class="wire"><strong>Ethernet bypass</strong><span>STM32 → PHY → T1 → four twisted pairs → passive M12</span></footer>
+</body></html>
