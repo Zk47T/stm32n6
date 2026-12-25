@@ -1,16 +1,32 @@
-# TnK A0 · Mainboard placement and Gigabit Ethernet
+# TnK Rev 1 · STM32N657 mainboard placement
 
-[KiCad placement](TNK-A0.kicad_pcb) · [Compare both faces and transformer options](views.html) · [Annotated review, 4 pages](TNK-A0-review.pdf) · [Top](top.png) · [Bottom](bottom.png) · [Perspective](angle.png) · [Blender scene](TNK-A0.blend) · [Earlier transformer option](magnetics-on-main.png)
+[KiCad 10](TNK-Rev1.kicad_pcb) · [Five-page review](TNK-Rev1-review.pdf) · [Interactive inspection](views.html) · [Top](top.png) · [Bottom](bottom.png) · [Perspective](angle.png) · [Blender assembly](TNK-Rev1.blend) · [Placement CSV](placement.csv)
 
-**Start the Main layout on six layers. Keep Gigabit Ethernet independent of the 24 V Power Board.** This is a component placement proposal for the V1.2 brief, with the DK memory interfaces, two USB ports and separate connections for Power and Safety. The model reserves a short Ethernet flex at J4. The final choice depends on the port location, PHY guidance and measurements. No complete schematic, routed Main PCB, connector release or enclosure fit is implied.
+**The product assembly uses one internal USB-C and a dedicated 5 V harness.** Main takes power through J9. The Power Board supplies it in the camera. For independent tests, disconnect Power and attach a current-limited bench lead to J9. J2 is a self-powered USB1 HS device interface for service, with VBUS sensing only. Neither USB port feeds the main rail. These are design requirements for the schematic. This six-layer placement has no netlist, routed copper or production release.
+
+## Changes from [A0](https://github.com/Zk47T/stm32n6/tree/4921233e9d813221f08f31940d7865a806c85ce1/design)
+
+- **Debug and recovery.** Leave J1, the U5 probe group, D3 and SW1–SW3 unpopulated. Retain their positions for qualification. J2 stays fitted until the team proves NOR programming and authorized recovery with USB disconnected. Confirm the onboard probe change against the V1.2 requirements before sign-off. The [power and service review](rev1-review/README.md) covers programming paths, secure boot and the tests needed before locking debug.
+- **Factory contacts.** J7 carries SWD, NRST, VTref, ground and both boot straps. J8 provides target UART access. The [14-contact proposal](fixture.csv) is specific to the keyed pogo fixture. Avoid connecting a standard ARM cable to this pattern. H5 and H6 are unplated guide holes of Ø1.6 and Ø1.4 mm. The stepped fixture outline clears the H3 mounting reserve by 0.300 mm and D1 by 0.150 mm nominally. Check tolerances, pad finish, pin travel and board support before building a jig.
+- **Power and Safety.** J9 now has a six-contact Harwin trial footprint with solderable hold-downs. J10 moves under the microSD area and uses a rear-facing side-entry header. TP8–TP13 move inward to y = 11.6 mm. J4 stays on the independent Gigabit Ethernet path.
 
 ## Edit the placement
 
-Open [TNK-A0.kicad_pcb](TNK-A0.kicad_pcb) directly in KiCad 10. Toggle **F.Fab / B.Fab** for body outlines and projected contacts, **F.CrtYd / B.CrtYd** for envelope limits, and **F.Cu / B.Cu** for trial lands. All 448 components or groups can be selected and moved independently. Four mounting holes are separate footprints. The PCB origin for the CSV is at sheet coordinates (110, 74) mm. The grid and auxiliary origins are set there. KiCad rotation uses the opposite sign from the CSV.
+Open [TNK-Rev1.kicad_pcb](TNK-Rev1.kicad_pcb) in KiCad 10. Toggle **F.Fab / B.Fab** for outlines, **F.CrtYd / B.CrtYd** for envelopes and **F.Cu / B.Cu** for trial lands. **Dwgs.User** marks access to the fixture and J9 and the straight exits of J4, J5 and J10. **Cmts.User** identifies the assembly. These outlines are planning aids. KiCad does not enforce them as routing keepouts.
 
-The board has six copper layers with four named inner layers. U1–U5 and CC1–CC10 have unconnected trial lands, with no paste definition. The other objects reserve space. Both memory packages omit A1 and retain C3. The earlier body-only check missed microSD anchor and regulator clearances. The current placement shifts C132–C135, C217–C219 and R235–R237 and rechecks projected lands in [placement_geometry.py](placement_geometry.py). Changing the board manually does not update the CSV, Blender model or images. The optional generator creates a new file from the saved CSV and refuses to overwrite an existing PCB.
+The [placement CSV](placement.csv) is the source for the generator. The PCB has 454 editable footprints including H1–H4, the four mounting holes generated outside the CSV. The KiCad grid and auxiliary origins are at (110, 74) mm on the sheet. The KiCad rotation sign is opposite to the CSV. A manual edit in KiCad does not update the CSV, Blender scene, images or PDF. Save edits separately before regenerating.
 
-All parts are excluded from BOM and placement exports. Replace the study footprints with the final library parts and reconcile with a schematic before routing. KiCad DRC on this board cannot establish electrical connectivity or validate the eventual stack-up. [Source acknowledgments](NOTICES.md)
+| CSV status | Count | Meaning |
+|---|---:|---|
+| FIT | 354 | Planned components or space reservations, including J2, J9 and J10 |
+| DNP | 78 | KiCad do-not-populate flag set, including 67 provisional passives |
+| PAD | 16 | Two fixture groups and 14 individual test points |
+| GUIDE | 2 | H5 and H6 fixture registration |
+| PROJECTION | 8 | USB shield exits on the opposite face, four per possible receptacle, already represented by J1 or J2 |
+
+The provisional probe support group comprises C161–C190, C302–C316, R177–R190 and R246–R253. These were generic support banks near U5 on A0. Confirm each function in the schematic before removing any part from a production BOM. Never rely on an unfitted probe or button to establish reset or boot defaults.
+
+The 826 pad records include drills and trial lands. U1–U5, CC1–CC10, selected service and harness components and the fixture have trial pads. Other objects reserve space only. USB IDs L1–L24 and J9 IDs A1–B3 are local geometry labels. Both memory packages omit A1 and retain C3. The study excludes all objects from BOM and position exports and defines no paste apertures. Replace trial footprints, assign all nets and reconcile the schematic before routing. [Source acknowledgments](NOTICES.md)
 
 ## What the big 1000BASE-T part does
 
@@ -40,20 +56,23 @@ Use **one** compatible transformer bank. A generic passive M12 cannot replace it
 
 The proposed board lies along **width × depth** in the 100 × 60 × 120 mm *external* envelope. The 62 mm dimension runs along the 120 mm axis. The 60 mm height has to hold the PCB stack and harnesses. With only 76 mm and 62 mm consumed by the PCB, the gross allowances are 24 mm across width and 58 mm along depth **before** walls, optics, seals, standoffs, service plugs and panel hardware. Placing the board across the 60 mm face would fail. Put the rear edge close to the Ethernet port if using A.
 
-[Coordinates](placement.csv) are in millimetres in a common **top projection**. Origin at the upper-left board corner before rounding, +X right, +Y toward optics. Width and depth include the rotation. The angle is a visual hint, unsuitable for assembly machines. The bottom picture uses x′ = 76 − x with the same y. Outline 76 × 62 × 1.6 mm, corner radius 2.5 mm. Proposed Ø2.7 holes at x = 3.6 and 72.4, y = 3.6 and 58.4. The envelope check reserves a 3.1 mm radius around each mounting center. Bare header bodies reach about 4.2 mm on each side. Reserve more height for installed plugs, wire exits, latch tools and thermal interfaces.
+[Coordinates](placement.csv) are in millimetres in a common **top projection**. Origin at the upper-left board corner before rounding, +X right, +Y toward optics. Width and depth include the rotation. The angle is a visual hint, unsuitable for assembly machines. The bottom picture uses x′ = 76 − x with the same y. Outline 76 × 62 × 1.6 mm, corner radius 2.5 mm. Proposed Ø2.7 holes at x = 3.6 and 72.4, y = 3.6 and 58.4. The envelope check reserves a 3.1 mm radius around each mounting center. J6 reaches 4.2 mm on top and bare J9 reaches 6.8 mm on the bottom. The latter projects about 0.6 mm through the PCB on the latch side. Reserve more height for installed plugs, wire exits, latch tools and thermal interfaces.
 
 | Interface | Face | Center x, y in mm | Mechanical action |
 |---|---|---|---|
 | J4 · Ethernet | Top | 13, 4 | Exit toward rear M12, y decreasing. Reserve the path in the Power PCB outline or beside it, with no electrical interposer. Confirm flex bend and connector access. |
 | J2 · native USB / J3 · SD | Top | 28, 3.15 / 45.1, 7.55 | Rear service access. USB shell extends 2.1 mm. Check actual card ejection and interference with M12 assembly. |
-| J1 · probe USB | Top | 3.15, 37.55 | Left exit, 2.1 mm shell overhang. Treat both USB ports as internal service points pending a sealed access design. |
+| J1 · probe USB | Top | 3.15, 37.55 | DNP. A fitted qualification unit needs 2.1 mm of left shell overhang and service plug clearance. |
+| J7 / J8 · pogo fixture | Top | 11.8, 52.6 / 11.8, 58.4 | H5 at 6.3, 51.5 and H6 at 16.35, 59.9. Support the opposite face. |
 | J5 · camera / J6 · LED | Top | 30.6, 58.05 / 46.4, 57.8 | Camera exits toward optics, y increasing. Confirm 22-pin mating orientation, sensor board supply and MCLK. LED header reserves a separate harness. |
-| J9 · power | Bottom | 64, 8.7 | Keyed six-way body for space planning. Agree 5 V and return allocation, hot current rating, drop, inrush, ripple, sequence and backfeed protection. |
-| J10 · Safety | Bottom | 39.6, 10.2 | Keyed twelve-way body for space planning. Agree SPI, dedicated STOP_REQ, ground or isolation, timeout and power-loss behavior. |
+| J9 · power | Bottom | 64, 8.7 | Harwin G125-MS10605L1P. Reserve 8.05 mm maximum to the mated housing plus wire bend, latch access and tolerances. Allow a cutout or offset in Power if needed. |
+| J10 · Safety | Bottom | 43.75, 3.5 | JST GH SM12B-GHS-TB candidate, 12 contacts. Check mating below J3, latch and card removal. Agree SPI, STOP_REQ and isolation. |
 
-The Power Board takes 24 V and supplies Main with 5 V. A separate branch supplies Safety. Freeze the rear M12 axes and connector mounting side, shared XYZ datum, standoffs, stack heights, maximum Power components, switch-node and harness exclusion zones, cable lengths and assembly sequence together. Slides 1 and 2 disagree about rear port count. Reserve room for three pending confirmation. J4 here is local to TnK A0. It has no electrical relationship to NE301 J4.
+The Power Board takes 24 V and supplies Main with 5 V. A separate branch supplies Safety. Freeze the rear M12 axes and connector mounting side, shared XYZ datum, standoffs, stack heights, maximum Power components, switch-node and harness exclusion zones, cable lengths and assembly sequence together. Slides 1 and 2 disagree about rear port count. Reserve room for three pending confirmation. J4 here is local to TnK Rev 1. It has no electrical relationship to NE301 J4.
 
-[Placement check](placement-check.txt) covers 448 representative bodies or pad groups and eight USB stake exits. No same-side box overlaps were found. Closest nominal gaps are 0.145 mm top and 0.160 mm bottom. These checks omit tolerances, detailed courtyards, cables, contact access, connector mates and the enclosure. The Blender scene groups each placement by reference. The DK STEP provided USB, microSD and CSI geometry. KiCad library models represent JST GH, QFN and buttons. Other parts use simplified geometry. Text and lands are illustrative. The parts list includes estimates and reservations. The port PCB, Power and Safety assemblies, cables and external connectors are outside the model.
+[Placement checks](placement-check.txt) found minimum same-side body gaps of 0.145 mm on top and 0.160 mm on the bottom. The modeled J10 exit clears the nearest USB stake by 2.001 mm. The J9 access window clears C240 by 0.280 mm. These nominal 2D checks exclude mated harnesses, tolerances, the enclosure and the other boards.
+
+The Blender assembly groups 448 modeled positions by reference. The DK STEP supplied USB, microSD and CSI geometry. KiCad libraries supplied JST GH and QFN models. J9 and many other parts are simplified. Exposed lands and lettering illustrate the intended assembly. Only the KiCad file defines the trial pad geometry. The BGA via pattern in Blender illustrates the separate breakout exercise below.
 
 ## Four, six or eight layers
 
@@ -76,14 +95,18 @@ Before selecting a stack, complete the netlist and actual escape, including the 
 
 ### Reproduce the checks
 
-Run from the project root using Python 3. The optional [route comparison](route-study/README.md) needs the separate ST manufacturing ZIP. Neither script modifies vendor sources.
+Run from the project root. The placement and generator scripts use Python 3. The native readback requires KiCad 10 Python bindings. The generator refuses to overwrite an existing file.
 
 ```sh
 D=design
 python3 "$D/check_placement.py"
-python3 "$D/escape/escape_study.py" "$D/escape/balls.csv" "$D/escape"
-python3 "$D/escape/plot_escape.py" "$D/escape/geometry.json" > "$D/escape/escape.svg"
-python3 "$D/make_placement.py" /tmp/TNK-A0-check.kicad_pcb
-# Optional with the ST manufacturing ZIP
-python3 "$D/route-study/check_layers.py"
+python3 "$D/check_pcb.py"
+kicad-cli pcb drc --severity-all --exit-code-violations -o /tmp/tnk-rev1-drc.txt "$D/TNK-Rev1.kicad_pcb"
+tmpdir=$(mktemp -d)
+python3 "$D/contacts.py" > "$tmpdir/fixture.csv"
+cmp "$tmpdir/fixture.csv" "$D/fixture.csv"
+python3 "$D/make_placement.py" "$tmpdir/check.kicad_pcb"
+cmp "$tmpdir/check.kicad_pcb" "$D/TNK-Rev1.kicad_pcb"
 ```
+
+To rebuild the PDF from the supplied images and CSVs, run `python3 design/review.py` with ReportLab, Pillow and Lato installed. Set `LATO_DIR` if needed. The independent [layer study](route-study/README.md) uses the ST manufacturing archive. The breakout can be regenerated with [escape_study.py](escape/escape_study.py) and [plot_escape.py](escape/plot_escape.py).

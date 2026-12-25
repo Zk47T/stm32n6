@@ -1,6 +1,6 @@
 """Additional projected land envelopes from the MB1939 C-02 reference, in mm.
-Local offsets are in the common top view, after applying A0 component rotation.
-They reserve space only. The eight USB stake exits are in placement.csv.
+Offsets are in the common top view at the Rev 1 orientations.
+USB contacts carry trial lands. The eight USB stake exits are in placement.csv.
 """
 def land_boxes(ref):
     if ref == "J3":

@@ -1,15 +1,26 @@
-TnK A0   |   76 x 62 x 1.60 mm   |   proposed envelopes in mm
-456 boxes including 8 underside USB stake clearances
-T   282 boxes   smallest gap 0.145 (C160, R173)   nearest mounting center 3.423 (SW3)
-B   174 boxes   smallest gap 0.160 (C229, C230)   nearest mounting center 4.005 (J9)
-J1 projected lands   nearest other envelope F1   gap 0.380
-J2 projected lands   nearest other envelope C191   gap 0.775
-J3 projected lands   nearest other envelope C139   gap 0.295
-J5 projected lands   nearest other envelope R214   gap 2.524
-L1 projected lands   nearest other envelope C219   gap 0.325
-U7 projected lands   nearest other envelope R235   gap 0.325
-J4  clear to edge   gap to J2 4.650   nearest mounting center 4.540
-J5  clear to edge   gap to J6 3.232   nearest mounting center 18.662
-J3  clear to edge   gap to C132 2.210   nearest mounting center 20.197
-PASS for the modeled subset. No full pad, via field, mate, bend, standoff, enclosure,
-tolerance, thermal, electrical, isolation or manufacturing clearance certification.
+TnK Rev 1   |   76 x 62 x 1.60 mm   |   envelope dimensions in mm
+DNP 78   FIT 354   GUIDE 2   PAD 16   PROJECTION 8
+T   minimum body gap 0.145 (C160, R173)   nearest mounting center 3.225 (SW3)
+T J1 projected lands   nearest F1   gap 0.380
+T J2 projected lands   nearest C191   gap 0.775
+T J3 projected lands   nearest C139   gap 0.295
+T J5 projected lands   nearest R214   gap 2.524
+T J9 projected lands   nearest R148   gap 2.025
+T H5 guide hole   nearest J7   gap 1.000
+T H6 guide hole   nearest J8   gap 0.312
+B   minimum body gap 0.160 (C229, C230)   nearest mounting center 4.125 (C237)
+B L1 projected lands   nearest C219   gap 0.325
+B U7 projected lands   nearest R235   gap 0.325
+B H5 guide hole   nearest J1-S2   gap 8.575
+B H6 guide hole   nearest H5   gap 11.272
+J3 to edge   nearest C132   gap 2.210   mounting reserve margin 17.097
+J4 to edge   nearest J2   gap 4.650   mounting reserve margin 1.440
+J5 to edge   nearest J6   gap 3.232   mounting reserve margin 15.562
+J10 to edge   nearest J2-S3   gap 2.001   mounting reserve margin 16.526
+J9 body and lands   nearest C240   gap 0.680
+J9 hold-down copper   nearest SMD land gap 0.262
+J9 access   nearest C240   gap 0.280   mounting reserve margin 0.353
+Fixture   nearest D1   gap 0.150   mounting reserve margin 0.300
+J7 + J8   14 fixture contacts match   minimum pad gap 0.320
+PASS for nominal 2D placement only. Mated heights, bends, cable access outside
+Main, tolerances, full lands, routing, electrical intent and fabrication remain open.

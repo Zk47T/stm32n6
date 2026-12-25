@@ -1,31 +1,179 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TnK A0 · Mainboard inspection</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TnK Rev 1 · STM32N657 Main Board</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:var(--background,#fff);color:var(--foreground,#182732);font:14px/1.4 var(--font-sans,system-ui,sans-serif)}
-header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:12px}h1{font-size:17px;margin:0;letter-spacing:-.4px}small{color:var(--muted-foreground,#50616b);font-size:12px}
-input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}label{color:var(--muted-foreground,#485864);cursor:pointer;padding:6px 11px;border:1px solid var(--border,#d9dfe5);border-radius:var(--radius,8px);font-weight:570;font-size:12px}label:hover{background:var(--accent,#e5ebee);color:var(--accent-foreground,#183343)}
-#pair:checked~nav [for=pair],#front:checked~nav [for=front],#back:checked~nav [for=back],#angle:checked~nav [for=angle],#t1:checked~nav [for=t1]{background:var(--primary,#173848);border-color:var(--primary,#173848);color:var(--primary-foreground,#fff)}
-input:focus-visible~nav{outline:2px solid var(--ring,#297c7b);outline-offset:2px}section{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
-figure{margin:0;display:none;min-width:0;grid-column:1 / -1}
-#pair:checked~section .a,#pair:checked~section .b{display:block;grid-column:auto}#front:checked~section .a,#back:checked~section .b,#angle:checked~section .c,#t1:checked~section .d{display:block}
-.photo{position:relative}img{display:block;width:100%;border-radius:var(--radius,8px)}
-.pin{position:absolute;border:2px solid #ffbd48;box-shadow:0 0 0 1px #263538;border-radius:5px;pointer-events:none}
-.a .pin{top:5.8%;left:12.2%;width:15.7%;height:10%}.d .pin{left:9.4%;top:44.1%;width:20.6%;height:27%}
-figcaption{margin:8px 0 2px;color:var(--muted-foreground,#4a5d69);font-size:13px}figcaption b{color:var(--foreground,#152f3c);display:block;margin-bottom:3px}
-footer{border-top:1px solid var(--border,#dadee2);padding:10px 0 0;margin:12px 0 0;display:flex;gap:7px 12px;flex-wrap:wrap;font-size:12px;align-items:center}
-footer strong{font-size:12px;color:var(--foreground,#263d47)}footer span{color:var(--muted-foreground,#4f6574)}#t1:checked~.flex,#t1:not(:checked)~.wire{display:none}
-@media(max-width:510px){section{grid-template-columns:1fr}label{font-size:11px;padding:5px 8px}header{margin-bottom:9px}h1{font-size:15px}}
-</style></head><body>
-<header><h1>TnK A0 &nbsp; / &nbsp; STM32N657</h1><small>76 × 62 mm concept · Rear edge up</small></header>
-<input checked type="radio" name="face" id="pair"><input type="radio" name="face" id="front"><input type="radio" name="face" id="back"><input type="radio" name="face" id="angle"><input type="radio" name="face" id="t1">
-<nav aria-label="Board view"><label for="pair">Both faces</label><label for="front">Top</label><label for="back">Bottom</label><label for="angle">Perspective</label><label for="t1">Earlier T1 version</label></nav>
-<section>
-<figure class="a"><div class="photo"><img src="top.png" alt="Top of mainboard with Ethernet flex at upper left, two memories on right and camera along lower edge"><span class="pin"></span></div><figcaption><b>Top · J4 Ethernet flex in gold</b>The PHY sits below J4. The wider connector at the lower edge is for the camera.</figcaption></figure>
-<figure class="b"><div class="photo"><img src="bottom.png" alt="Bottom of board with 5 volt input, separate Safety socket and the capacitor field beneath the MCU"></div><figcaption><b>Bottom · Flipped left to right</b>J9 takes 5 V from Power. J10 carries SPI and STOP_REQ to Safety.</figcaption></figure>
-<figure class="c"><div class="photo"><img src="angle.png" alt="Oblique view showing the heights of the components and edge access"></div><figcaption><b>Assembly concept · Main only</b>Left-side debug USB-C frees the rear edge for J4. The M12 port, harnesses, enclosure and other boards are outside this model.</figcaption></figure>
-<figure class="d"><div class="photo"><img src="magnetics-on-main.png" alt="Earlier concept with four-pair transformer on Main, highlighted at left center"><span class="pin"></span></div><figcaption><b>Alternative · Isolation on Main</b>The gold outline shows T1. Four twisted pairs run from its isolated side to a passive M12 port. The debug port also changes position in this version.</figcaption></figure>
-</section>
-<footer class="flex"><strong>Ethernet bypass</strong><span>STM32 → PHY → J4 → short 100 Ω flex → magnetics at M12</span></footer>
-<footer class="wire"><strong>Ethernet bypass</strong><span>STM32 → PHY → T1 → four twisted pairs → passive M12</span></footer>
-</body></html>
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: var(--background,#fff);
+  color: var(--foreground,#142f38);
+  font: 14px/1.5 var(--font-sans,system-ui,sans-serif);
+}
+header, nav, .key, footer, .switch { display:flex; align-items:center; flex-wrap:wrap; gap:8px }
+header, nav, footer { justify-content:space-between }
+h1 { margin:0; font-size:18px; letter-spacing:-.4px }
+h1 span { color:var(--muted-foreground,#51626b); font-weight:480 }
+small, figcaption, footer { font-size:13px; color:var(--muted-foreground,#51626b) }
+nav { margin:12px 0 }
+.switch { gap:4px }
+label, button {
+  display:inline-flex; align-items:center; gap:6px;
+  border:1px solid var(--border,#cddadd);
+  border-radius:var(--radius,7px);
+  color:inherit; background:transparent;
+  font:600 13px/1.4 var(--font-sans,system-ui,sans-serif);
+  padding:7px 10px; cursor:pointer;
+}
+label:hover, button:hover {
+  background:var(--accent,#e7f2f4);
+  color:var(--accent-foreground,#0c3a43);
+}
+input[type=radio] { position:absolute; clip-path:inset(50%); width:1px; height:1px }
+label:has(:focus-visible), button:focus-visible { outline:2px solid var(--ring,#297c7b); outline-offset:2px }
+label:has(:checked[type=radio]), button[aria-pressed=true] {
+  background:var(--primary,#143943);
+  border-color:transparent;
+  color:var(--primary-foreground,#fff);
+}
+#mark { margin:0; accent-color:#147b72; height:15px; width:15px }
+body:has(#perspective:checked) .toggle, body:has(#mark:not(:checked)) :is(.box,.key,.detail) { display:none }
+main { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:18px 14px }
+figure { margin:0; min-width:0 }
+figure[data-view=perspective] { display:none }
+body:has(#perspective:checked) figure[data-view=perspective] { display:block }
+body:has(#perspective:checked) figure:not([data-view=perspective]),
+body:has(#top:checked) figure[data-view=bottom], body:has(#bottom:checked) figure[data-view=top] { display:none }
+body:has(#both:not(:checked)) main { grid-template-columns:1fr }
+.photo { position:relative }
+img { display:block; width:100%; height:auto; border-radius:var(--radius,9px) }
+.box {
+  position:absolute; outline:2px solid var(--hue); pointer-events:none;
+  border-radius:4px; box-shadow:0 0 0 3px #18282ee0, inset 0 0 0 1px #18282ee0;
+}
+.box.dnp { outline-style:dashed }
+.key { margin:9px 0 6px; gap:5px }
+.key button { padding:5px 8px; font-size:12px }
+.key button::before {
+  content:""; background:var(--hue); border:1px solid #162c3345;
+  width:9px; height:9px; border-radius:2px;
+}
+figcaption { margin-top:8px }
+figcaption strong { font-size:14px; color:var(--foreground,#142f38) }
+.detail { margin-top:6px; font-variant-numeric:tabular-nums }
+footer { border-top:1px solid var(--border,#d8e1e4); margin-top:14px; padding:10px 0 4px }
+footer strong { color:var(--foreground,#142f38) }
+@media(max-width:720px) {
+  main { grid-template-columns:1fr }
+  h1 { font-size:16px }
+  nav label { font-size:12px; padding:7px 8px }
+  header { gap:3px }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>TnK Rev 1 <span> / STM32N657 Main Board</span></h1>
+  <small>76 × 62 mm · Six layers · Placement study</small>
+</header>
+<nav aria-label="Inspection">
+  <div class="switch" role="radiogroup" aria-label="Board view">
+    <label><input type="radio" name="view" id="both" checked>Both faces</label>
+    <label><input type="radio" name="view" id="top">Top</label>
+    <label><input type="radio" name="view" id="bottom">Bottom</label>
+    <label><input type="radio" name="view" id="perspective">Angle</label>
+  </div>
+  <label class="toggle"><input type="checkbox" id="mark" checked>Highlights</label>
+</nav>
+<main>
+  <figure data-view="top">
+    <div class="photo"><img src="top.png" width="2400" height="1992"
+      alt="Main Board top with Ethernet at upper left, native USB-C at the rear and gold fixture pads at lower left."></div>
+    <figcaption>
+      <strong>Top · Rear edge up</strong>
+      <div class="key" role="group" aria-label="Highlight a top feature"></div>
+      <div class="detail" aria-live="polite">J2 provides internal USB service. The onboard probe and its USB socket are unpopulated.</div>
+    </figcaption>
+  </figure>
+  <figure data-view="bottom">
+    <div class="photo"><img src="bottom.png" width="2400" height="1992"
+      alt="Underside showing the locking 5 V input on the left, the rear-facing Safety header and the local regulators."></div>
+    <figcaption>
+      <strong>Bottom · Flipped left to right</strong>
+      <div class="key" role="group" aria-label="Highlight a bottom feature"></div>
+      <div class="detail" aria-live="polite">J9 is the only Main supply input. J10 routes the Safety harness toward the rear edge beneath the microSD socket.</div>
+    </figcaption>
+  </figure>
+  <figure data-view="perspective">
+    <div class="photo"><img src="angle.png" width="2400" height="1944"
+      alt="Oblique view of the Main Board with one fitted USB-C socket and no standing debug header."></div>
+    <figcaption><strong>Assembly study</strong> · Check mated plug heights, wire bends and service access with the Power Board and enclosure before release.</figcaption>
+  </figure>
+</main>
+<footer>
+  <strong>Power Board → regulated 5 V → J9 → local rails</strong>
+  <span>Placement only · No routed nets or fabrication release</span>
+</footer>
+<script>
+// From placement.csv. Each entry gives the common top-view centre and envelope in mm.
+// The orthographic camera is centred on the 76 × 62 mm outline. Only X flips on the back.
+const features = {
+  top: [
+    ['J4 Ethernet', '#50e4cc', [[13,4,11.5,6.2]],
+      'J4 carries four Gigabit Ethernet pairs directly to the panel magnetics. Keep this flex separate from the Power Board.'],
+    ['J2 Service', '#ffbf53', [[28,3.15,9.2,10.5]],
+      'The single fitted USB-C socket connects to STM32 USB1 HS for internal programming and recovery. Supply Main through J9.'],
+    ['J7 / J8 Fixture', '#93c6ff', [[11.8,52.6,7.4,3.7],[11.8,58.4,7.4,1.9]],
+      'The keyed fixture contacts J7 for SWD, reset and boot selection, and J8 for UART. VTref senses the target voltage.'],
+    ['Probe DNP', '#ff98a7', [[3.15,37.55,10.5,9.2],[16.25,37.55,10.15,10.15]],
+      'J1 and U5 are reserved for a qualification variant. Leave the onboard probe group unpopulated for the product build.']
+  ],
+  bottom: [
+    ['J9 Main power', '#ffbf53', [[64,8.7,7.7,6.2]],
+      'Use one locking harness from the Power Board or a current-limited 5 V bench lead. Disconnect one source before attaching the other.'],
+    ['J10 Safety', '#50e4cc', [[43.75,3.5,18.45,5.4]],
+      'The side-entry header carries SPI and STOP_REQ. Check rear clearance with the microSD card above it. Safety has its own supply branch.']
+  ]
+};
+const frameWidth = 83.5, frameHeight = frameWidth * 1992 / 2400;
+for (const [view, groups] of Object.entries(features)) {
+  const figure = document.querySelector('figure[data-view="' + view + '"]');
+  const photo = figure.querySelector('.photo'), detail = figure.querySelector('.detail');
+  const summary = detail.textContent;
+  const controls = [];
+  for (const [name, hue, areas, explanation] of groups) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = name;
+    button.style.setProperty('--hue', hue);
+    button.setAttribute('aria-pressed', 'false');
+    figure.querySelector('.key').append(button);
+    const boxes = areas.map(([x,y,w,h]) => {
+      const mark = document.createElement('span');
+      mark.className = name.endsWith('DNP') ? 'box dnp' : 'box';
+      mark.setAttribute('aria-hidden','true');
+      const centre = view === 'bottom' ? 76-x : x;
+      mark.style.setProperty('--hue', hue);
+      mark.style.left = (50 + 100 * (centre - 38 - w/2) / frameWidth) + '%';
+      mark.style.top = (50 + 100 * (y - 31 - h/2) / frameHeight) + '%';
+      mark.style.width = 100 * w / frameWidth + '%';
+      mark.style.height = 100 * h / frameHeight + '%';
+      photo.append(mark);
+      return mark;
+    });
+    controls.push({button, boxes});
+    button.addEventListener('click', () => {
+      const select = button.getAttribute('aria-pressed') !== 'true';
+      for (const entry of controls) {
+        entry.button.setAttribute('aria-pressed', String(select && entry.button === button));
+        for (const box of entry.boxes) box.hidden = select && entry.button !== button;
+      }
+      detail.textContent = select ? explanation : summary;
+    });
+  }
+}
+</script>
+</body>
+</html>

@@ -1,40 +1,39 @@
 # TnK · Main Board STM32N657 cho camera AI công nghiệp
 
-**A0 · Bố trí linh kiện, chưa phát hành để gia công.** Mở [TNK-A0.kicad_pcb](design/TNK-A0.kicad_pcb) bằng KiCad 10 để chỉnh vị trí trực tiếp. Mẫu thử dùng PCB 76 × 62 × 1,6 mm, sáu lớp đồng và bốn lỗ Ø2,7 mm. Cần kiểm tra lại với vỏ, bo nguồn và bo an toàn trước khi chốt kích thước.
+**Rev 1 · Bố trí hướng tới sản phẩm, chưa phát hành để gia công.** Bo 76 × 62 × 1,6 mm, sáu lớp đồng. Khi vận hành, Main nhận 5 V qua J9 từ Power Board. Chỉ lắp một USB-C nội bộ ở J2 để nạp và khôi phục. Vỏ không cần khoét lỗ USB.
 
-[Thư mục thiết kế](design/) · [Bản vẽ có chú thích](design/TNK-A0-review.pdf) · [Mô hình Blender](design/TNK-A0.blend) · [Tọa độ linh kiện](design/placement.csv) · [Phân tích kỹ thuật](design/README.md)
+[Mở PCB bằng KiCad 10](design/TNK-Rev1.kicad_pcb) · [Bản vẽ 5 trang](design/TNK-Rev1-review.pdf) · [Mô hình Blender](design/TNK-Rev1.blend) · [Tọa độ và trạng thái lắp](design/placement.csv) · [Giao diện nguồn và debug](design/rev1-review/README.md)
 
 | Mặt trên | Mặt dưới, lật trái sang phải |
 |:---:|:---:|
-| [![Mặt trên với đầu Ethernet ở góc trên trái và cáp camera ở cạnh dưới](design/top.png)](design/top.png) | [![Mặt dưới với đầu 5 V, đầu Safety và nguồn cục bộ](design/bottom.png)](design/bottom.png) |
+| [![Mặt trên với USB-C nội bộ, vùng ST-LINK để trống và cụm pad cho đồ gá](design/top.png)](design/top.png) | [![Mặt dưới với J9 nhận 5 V bên trái và J10 hướng ra cạnh sau](design/bottom.png)](design/bottom.png) |
 
-Cạnh trên của cả hai ảnh hướng về các cổng M12 phía sau. Cạnh dưới hướng về ống kính. Xem [góc nghiêng](design/angle.png) hoặc mở [views.html](design/views.html) trong trình duyệt sau khi tải thư mục về máy để so sánh hai phương án Ethernet.
+Cạnh trên của ảnh hướng về các cổng M12. Cạnh dưới hướng về ống kính. Xem [góc nghiêng](design/angle.png) hoặc tải thư mục về máy và mở [views.html](design/views.html) để chọn từng đầu nối. Có thể đối chiếu với [bản A0 trong lịch sử Git](https://github.com/Zk47T/stm32n6/tree/4921233e9d813221f08f31940d7865a806c85ce1/design).
 
-## Mở và chỉnh bố trí
+## Giao tiếp trên Rev 1
 
-- Bật **F.Fab** và **B.Fab** để xem thân linh kiện và các vùng tiếp điểm. Chọn từng footprint và nhấn `M` để di chuyển. Dùng **F.CrtYd** và **B.CrtYd** để xem giới hạn diện tích đã dành cho mỗi vị trí.
-- Có 448 vị trí hoặc nhóm linh kiện và bốn lỗ bắt vít. Tệp CSV thêm tám dòng cho chân giữ vỏ USB-C ở mặt dưới. Tọa độ tính bằng mm từ góc trên bên trái khi nhìn từ trên xuống, X sang phải, Y về phía camera.
-- U1–U5 và CC1–CC10 có pad thử. Các vị trí khác dùng hình bao để bố trí. Bo chưa có netlist, đi dây hay footprint sản xuất đầy đủ. Khi sửa trong KiCad, cần cập nhật riêng CSV và mô hình 3D.
-
-## Phân chia giao tiếp
-
-| Đầu nối | Chức năng dự kiến |
+| Vị trí | Chức năng và yêu cầu phối hợp |
 |---|---|
-| J4 · Ethernet | STM32N657X0H3Q → RGMII → PHY Gigabit trên Main → bốn cặp MDI qua flex ngắn 100 Ω → biến áp tại cụm M12 X-coded. Đường mạng đi riêng, không qua Power Board. |
-| J5 và J6 · Quang học | Cáp CSI-2 22 chân cho camera và cảm biến, đầu LED riêng. Cần đối chiếu chân và nguồn của module IMX335 thực tế. |
-| J9 · Power | Nhận 5 V và đường hồi từ bo nguồn 24 V. Main giữ các nguồn cục bộ cho MCU và ngoại vi. |
-| J10 · Safety | SPI và tín hiệu STOP_REQ riêng đến bo an toàn. Sơ đồ chân, mức điện áp và phương án cách ly còn mở. |
-| J1, J2, J3, J7 và J8 · Dịch vụ | USB-C cho debug, USB-C HS, microSD, SWD và UART. |
+| **J9 · Nguồn** | 24 V → Power Board → cáp có khóa → 5 V vào Main. Dự kiến dùng Harwin G125-MS10605L1P với ba tiếp điểm 5 V và ba tiếp điểm hồi. Khi thử riêng, ngắt Power rồi cắm nguồn bàn 5 V có giới hạn dòng vào cùng J9. Không ghép song song hai nguồn. |
+| **J10 · Safety** | Đầu JST GH 12 chân hướng ra cạnh sau, dưới khe microSD. SPI và STOP_REQ đi riêng tới Safety. Power cấp riêng cho Safety. Cần chốt mức logic, cách ly, hướng cáp và khoảng hở khi tháo thẻ. |
+| **J2 · USB-C** | USB1 HS của STM32N6 dùng cho dịch vụ nội bộ. VBUS chỉ dùng để phát hiện kết nối. Giữ J2 đến khi thử thành công cả nạp bộ nhớ NOR và khôi phục sau khi khóa debug. |
+| **J7, J8 · Đồ gá** | [14 pad tiếp xúc](design/fixture.csv) cho SWD, NRST, BOOT0/1, UART và chân dự phòng. H5, H6 định vị đồ gá. VTref chỉ để đo mức điện áp. Sơ đồ chân riêng, chưa chốt để sản xuất. |
+| **J1, U5, D3, SW1–SW3** | Để trống cổng USB-C của ST-LINK, khối probe, LED debug và các nút. Vẫn giữ vị trí cho bản kiểm thử. Cần xác nhận thay đổi so với yêu cầu ST-LINK tích hợp trong V1.2 và đối chiếu 67 linh kiện thụ động tạm xếp vào nhóm này với sơ đồ nguyên lý. |
+| **J4 · Ethernet** | STM32N657X0H3Q → RGMII → PHY Gigabit trên Main → bốn cặp MDI qua flex ngắn 100 Ω → biến áp tại cụm M12 X-coded. Đường mạng đi riêng, không qua bo nguồn. |
+| **J3, J5, J6** | microSD, CSI-2 22 chân và đầu LED riêng. Đối chiếu chân và nguồn của module IMX335 thực tế. |
 
-Cụm Ethernet chỉ cần một bộ biến áp. Nếu không xác nhận được chiều dài và chất lượng flex, [phương án đặt biến áp trên Main](design/magnetics-on-main.png) dùng bốn cặp dây xoắn tới M12 thụ động. Cả hai phương án đều cần kiểm tra nhiễu, cơ khí và tín hiệu trên mẫu thật.
+## Mở và kiểm tra
 
-## Kiểm tra
+Trong KiCad, bật **F.Fab / B.Fab** để xem thân linh kiện, **F.CrtYd / B.CrtYd** để xem vùng chiếm chỗ và **Dwgs.User** để xem lối ra cáp, vùng cắm J9 và đồ gá. Chọn footprint và nhấn `M` để di chuyển. Tọa độ tính từ góc trên bên trái khi nhìn từ trên, X sang phải, Y về phía camera. Sửa PCB không tự cập nhật CSV, hình hay PDF.
 
-Chạy từ thư mục gốc với Python 3 và KiCad CLI 10.
+Bo gồm 448 vị trí linh kiện và nhóm pad, bốn lỗ bắt vít và hai lỗ định vị. CSV có thêm tám dòng mô tả vùng chân giữ vỏ USB. Các trạng thái **FIT** (dự kiến lắp), **DNP** (để trống) và **PAD** (tiếp điểm) dùng để duyệt bố trí. Chưa có netlist, đường mạch hoặc bộ footprint hoàn chỉnh. Cần xác nhận hai rãnh mạ của J9, dòng điện và sụt áp khi nóng, dung sai đồ gá và khoảng hở cáp với bo nguồn và vỏ.
+
+Chạy từ thư mục gốc với Python 3 và KiCad 10. Bước đọc lại PCB cần module Python `pcbnew`.
 
 ```sh
 python3 design/check_placement.py
-kicad-cli pcb drc --exit-code-violations -o /tmp/tnk-a0-drc.txt design/TNK-A0.kicad_pcb
+python3 design/check_pcb.py
+kicad-cli pcb drc --exit-code-violations -o /tmp/tnk-rev1-drc.txt design/TNK-Rev1.kicad_pcb
 ```
 
-[Kiểm tra khoảng hở](design/placement-check.txt) dùng hình bao và một số vùng pad đã đối chiếu. [Khảo sát fanout X0](design/escape/escape.svg) và [phân tích 67 đường tín hiệu trên STM32N6570-DK](design/route-study/README.md) giải thích lựa chọn sáu lớp. Kết quả DRC ở bước bố trí chưa xác nhận kết nối điện, chất lượng tín hiệu hoặc khả năng sản xuất.
+[Kiểm tra khoảng hở](design/placement-check.txt) · [Phân tích kỹ thuật và lựa chọn sáu lớp](design/README.md) · [Khảo sát fanout X0](design/escape/escape.svg) · [67 đường tín hiệu trên STM32N6570-DK](design/route-study/README.md)

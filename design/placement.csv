@@ -1,457 +1,459 @@
-ref,role,type,x_mm,y_mm,width_mm,depth_mm,height_mm,face,rotation_hint_deg,notes
-J1,Probe USB-C,usb,3.15,37.55,10.5,9.2,3.26,T,-90,MB1939 CN6 envelope
-J2,Native HS USB-C,usb,28,3.15,9.2,10.5,3.26,T,0,MB1939 CN18 envelope
-J3,microSD / SDMMC2,sd,45.1,7.55,14.8,14.8,2.0,T,0,MB1939 CN13 envelope
-U1,STM32N657X0H3Q,mcu,37.6,30.8,14,14,1.0,T,0,"A1 NW, direct mount"
-U2,APS256XXN-OBR-BG,ram,57.3,28.45,6.11,8.11,1.24,T,180,"A1 SE, 32 MiB"
-U3,MX66UW1G45GXDI00,nor,57.6,39.5,6.11,8.11,1.24,T,0,"A1 NW, 128 MiB"
-U4,RTL8211F-CG (DK) or RTL8211FI-CG (industrial candidate),phy,13.0,16.15,5.8,5.8,0.8,T,90,"5 x 5 body plus pads, confirm variant and thermal grade"
-J4,Ethernet 4x MDI to panel magnetics,fc15,13.0,4.0,11.5,6.2,2.5,T,0,"FH41-15S size only, rear exit, contact assignment pending"
-U5,STLINK-V3EC reserve,probe,16.25,37.55,10.15,10.15,1.25,T,-90,"F723 area, supply and integration open"
-X1,48 MHz HSE,xtal,36,20.6,1.6,1.2,0.55,T,0,
-X2,32.768 kHz LSE,xtal,27.8,26.65,1.2,2.05,0.6,T,90,
-X3,PHY 25 MHz,xtal,20.9,15.65,2.5,3.2,0.95,T,90,
-X4,Probe 24 MHz,xtal,18.65,29.3,1.6,2,0.7,T,-90,
-J5,22p CSI-2 / sensors,cam,30.6,58.05,17.02,5.76,2.05,T,0,"MB1939 CN14 envelope, pin 1 east"
-J6,Optical LED harness,gh4,46.4,57.8,8.25,4.95,4.2,T,0,4-way space study
-J7,External SWD pads,swd,11.8,52.6,7.4,3.7,0.06,T,0,
-J8,UART pads,uart,11.8,58.4,7.4,1.9,0.06,T,0,
-SW1,Reset,tact,54.8,56.6,4.6,2.8,1.9,T,0,
-SW2,BOOT0,tact,60.75,56.6,4.6,2.8,1.9,T,0,
-SW3,BOOT1,tact,66.7,56.6,4.6,2.8,1.9,T,0,
-D1,Power,led,18.2,51.75,1.8,1.1,0.8,T,0,
-D2,System,led,18.2,55.0,1.8,1.1,0.8,T,0,
-D3,Debug,led,18.2,58.25,1.8,1.1,0.8,T,0,
-J9,5 V from Power,gh6,64,8.7,10.75,4.95,4.2,B,0,"keyed 6-way volume, pin count TBD"
-J10,Safety SPI and STOP_REQ,gh12,39.6,10.2,18.25,4.95,4.2,B,0,"keyed 12-way volume, pin count TBD"
-U6,Local core TPS62088YFP,buck,39.65,41.8,1.2,0.8,0.5,B,0,
-L1,Core 240 nH,ind,39.65,43.8,2.1,1.7,1.2,B,0,
-U7,3V3 ST1S31PUR,ic,61.7,18.0,3.0,3.0,1.0,B,0,
-L2,3V3 2.2 uH,ind,66.55,18,4.1,4.1,2.5,B,0,
-U8,1V8 LD56100,ic,58,21,1.6,1.2,0.45,B,0,
-U9,VDDIO regulator,ic,54.2,13.05,1,1,0.42,B,0,
-U10,AON regulator,ic,54.2,16.45,1,1,0.42,B,0,
-U11,Input protection reserve,ic,68.4,13.55,2.1,2.1,0.63,B,0,
-U12,SD load switch,ic,55.5,12.6,1.6,1.2,0.63,T,0,
-U13,SD IO select,ic,55.5,8.7,1.6,1.2,0.63,T,0,
-U14,Camera enable,ic,41.8,49.5,1.6,1.2,0.63,T,0,
-U15,Probe supply,ic,10.3,44.6,2.1,2.1,0.63,T,-90,
-F1,HS protection,ic,9.68,37.55,1.6,1,0.6,T,-90,
-F2,HS protection,ic,28,10.45,1,1.6,0.6,T,0,
-F3,HS protection,ic,31.9,50.5,1,1.6,0.6,T,0,
-F4,HS protection,ic,33.42,50.5,1,1.6,0.6,T,0,
-F5,HS protection,ic,34.94,50.5,1,1.6,0.6,T,0,
-Q1,LED drive,ic,44.6,52,1.05,1.45,0.63,T,0,
-Q2,LED drive,ic,46.45,52,1.05,1.45,0.63,T,0,
-Q3,LED drive,ic,48.3,52,1.05,1.45,0.63,T,0,
-U16,Debug buffer reserve,ic,11.1,28.65,2.1,3.05,0.63,T,-90,
-U17,Debug buffer reserve,ic,15.0,28.65,2.1,3.05,0.63,T,-90,
-U18,Safety IO reserve,ic,34.5,16.05,4.6,2.5,0.63,B,0,
-U19,Safety IO reserve,ic,44.0,16.05,4.6,2.5,0.63,B,0,
-U20,Interface support reserve,ic,24.9,44.65,1.4,1.9,0.63,T,-90,
-U21,Interface support reserve,ic,24.9,41.55,1.4,1.9,0.63,T,-90,
-U22,Interface support reserve,ic,42.3,17.5,1.9,1.4,0.63,T,0,
-U23,Interface support reserve,ic,47,17.5,1.9,1.4,0.63,T,0,
-U24,Interface support reserve,ic,6.75,15.75,1.4,1.9,0.63,T,90,
-U25,Interface support reserve,ic,44.5,42.4,1.9,1.4,0.63,T,0,
-R101,x16 series,r0201,49.45,25.22,1.0,0.35,0.3,T,0,envelope incl. lands
-R102,x16 series,r0201,49.45,25.91,1.0,0.35,0.3,T,0,envelope incl. lands
-R103,x16 series,r0201,49.45,26.6,1.0,0.35,0.3,T,0,envelope incl. lands
-R104,x16 series,r0201,49.45,27.29,1.0,0.35,0.3,T,0,envelope incl. lands
-R105,x16 series,r0201,49.45,27.98,1.0,0.35,0.3,T,0,envelope incl. lands
-R106,x16 series,r0201,49.45,28.67,1.0,0.35,0.3,T,0,envelope incl. lands
-R107,x16 series,r0201,49.45,29.36,1.0,0.35,0.3,T,0,envelope incl. lands
-R108,x16 series,r0201,49.45,30.05,1.0,0.35,0.3,T,0,envelope incl. lands
-R109,x16 series,r0201,49.45,30.74,1.0,0.35,0.3,T,0,envelope incl. lands
-R110,x16 series,r0201,49.45,31.43,1.0,0.35,0.3,T,0,envelope incl. lands
-R111,x16 series,r0201,50.8,25.22,1.0,0.35,0.3,T,0,envelope incl. lands
-R112,x16 series,r0201,50.8,25.91,1.0,0.35,0.3,T,0,envelope incl. lands
-R113,x16 series,r0201,50.8,26.6,1.0,0.35,0.3,T,0,envelope incl. lands
-R114,x16 series,r0201,50.8,27.29,1.0,0.35,0.3,T,0,envelope incl. lands
-R115,x16 series,r0201,50.8,27.98,1.0,0.35,0.3,T,0,envelope incl. lands
-R116,x16 series,r0201,50.8,28.67,1.0,0.35,0.3,T,0,envelope incl. lands
-R117,x16 series,r0201,50.8,29.36,1.0,0.35,0.3,T,0,envelope incl. lands
-R118,x16 series,r0201,50.8,30.05,1.0,0.35,0.3,T,0,envelope incl. lands
-R119,x16 series,r0201,50.8,30.74,1.0,0.35,0.3,T,0,envelope incl. lands
-R120,x16 series,r0201,50.8,31.43,1.0,0.35,0.3,T,0,envelope incl. lands
-R121,x8 series,r0201,49.45,37.0,1.0,0.35,0.3,T,0,envelope incl. lands
-R122,x8 series,r0201,49.45,37.73,1.0,0.35,0.3,T,0,envelope incl. lands
-R123,x8 series,r0201,49.45,38.46,1.0,0.35,0.3,T,0,envelope incl. lands
-R124,x8 series,r0201,49.45,39.19,1.0,0.35,0.3,T,0,envelope incl. lands
-R125,x8 series,r0201,49.45,39.92,1.0,0.35,0.3,T,0,envelope incl. lands
-R126,x8 series,r0201,49.45,40.65,1.0,0.35,0.3,T,0,envelope incl. lands
-R127,x8 series,r0201,50.8,37.0,1.0,0.35,0.3,T,0,envelope incl. lands
-R128,x8 series,r0201,50.8,37.73,1.0,0.35,0.3,T,0,envelope incl. lands
-R129,x8 series,r0201,50.8,38.46,1.0,0.35,0.3,T,0,envelope incl. lands
-R130,x8 series,r0201,50.8,39.19,1.0,0.35,0.3,T,0,envelope incl. lands
-R131,x8 series,r0201,50.8,39.92,1.0,0.35,0.3,T,0,envelope incl. lands
-R132,RGMII series,r0201,29.47,34.1,1.0,0.35,0.3,T,0,envelope incl. lands
-R133,RGMII series,r0201,29.47,34.83,1.0,0.35,0.3,T,0,envelope incl. lands
-R134,RGMII series,r0201,29.47,35.56,1.0,0.35,0.3,T,0,envelope incl. lands
-R135,RGMII series,r0201,29.47,36.29,1.0,0.35,0.3,T,0,envelope incl. lands
-R136,RGMII series,r0201,29.47,37.02,1.0,0.35,0.3,T,0,envelope incl. lands
-R137,RGMII series,r0201,29.47,37.75,1.0,0.35,0.3,T,0,envelope incl. lands
-C101,support,c0402,54.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C102,support,c0402,55.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C103,support,c0402,56.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C104,support,c0402,57.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C105,support,c0402,58.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C106,support,c0402,62,25.1,1.45,0.6,0.5,T,0,envelope incl. lands
-C107,support,c0402,62,26.45,1.45,0.6,0.5,T,0,envelope incl. lands
-C108,support,c0402,62,27.8,1.45,0.6,0.5,T,0,envelope incl. lands
-C109,support,c0402,62,29.15,1.45,0.6,0.5,T,0,envelope incl. lands
-C110,support,c0402,62,30.5,1.45,0.6,0.5,T,0,envelope incl. lands
-C111,support,c0402,62.25,36.0,1.45,0.6,0.5,T,0,envelope incl. lands
-C112,support,c0402,62.25,37.15,1.45,0.6,0.5,T,0,envelope incl. lands
-C113,support,c0402,62.25,38.3,1.45,0.6,0.5,T,0,envelope incl. lands
-C114,support,c0402,62.25,39.45,1.45,0.6,0.5,T,0,envelope incl. lands
-C115,support,c0402,62.25,40.6,1.45,0.6,0.5,T,0,envelope incl. lands
-C116,support,c0402,62.25,41.75,1.45,0.6,0.5,T,0,envelope incl. lands
-C117,support,c0402,62.25,42.9,1.45,0.6,0.5,T,0,envelope incl. lands
-C118,support,c0402,54.9,45.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C119,support,c0402,55.92,45.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C120,support,c0402,56.94,45.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C121,support,c0402,57.96,45.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C122,support,c0402,58.98,45.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C123,support,c0402,60.0,45.1,0.6,1.45,0.5,T,90,envelope incl. lands
-R138,support,r0402,54.5,33.9,0.6,1.45,0.35,T,90,envelope incl. lands
-R139,support,r0402,55.7,33.9,0.6,1.45,0.35,T,90,envelope incl. lands
-R140,support,r0402,56.9,33.9,0.6,1.45,0.35,T,90,envelope incl. lands
-R141,support,r0402,58.1,33.9,0.6,1.45,0.35,T,90,envelope incl. lands
-C124,support,c0603,65.15,25.15,2.14,0.91,0.8,T,0,envelope incl. lands
-C125,support,c0603,65.15,26.4,2.14,0.91,0.8,T,0,envelope incl. lands
-C126,support,c0603,65.15,27.65,2.14,0.91,0.8,T,0,envelope incl. lands
-C127,support,c0603,65.15,36.3,2.14,0.91,0.8,T,0,envelope incl. lands
-C128,support,c0603,65.15,37.55,2.14,0.91,0.8,T,0,envelope incl. lands
-C129,support,c0603,65.15,38.8,2.14,0.91,0.8,T,0,envelope incl. lands
-R142,support,r0402,45.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R143,support,r0402,46.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R144,support,r0402,47.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R145,support,r0402,48.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R146,support,r0402,49.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R147,support,r0402,50.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands
-C130,support,c0402,42.05,20.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C131,support,c0402,43.05,20.8,0.6,1.45,0.5,T,90,envelope incl. lands
-C132,support,c0603,55.1,2.2,2.14,0.91,0.8,T,0,envelope incl. lands
-C133,support,c0603,55.1,3.62,2.14,0.91,0.8,T,0,envelope incl. lands
-C134,support,c0603,55.1,5.04,2.14,0.91,0.8,T,0,envelope incl. lands
-C135,support,c0603,55.1,6.46,2.14,0.91,0.8,T,0,envelope incl. lands
-R148,support,r0402,58.1,8.14,1.45,0.6,0.35,T,0,envelope incl. lands
-R149,support,r0402,58.1,9.14,1.45,0.6,0.35,T,0,envelope incl. lands
-R150,support,r0402,58.1,10.14,1.45,0.6,0.35,T,0,envelope incl. lands
-C136,support,c0402,58.1,12,1.45,0.6,0.5,T,0,envelope incl. lands
-C137,support,c0402,58.1,13,1.45,0.6,0.5,T,0,envelope incl. lands
-C138,support,c0402,58.1,14,1.45,0.6,0.5,T,0,envelope incl. lands
-R151,support,r0402,48.9,17.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R152,support,r0402,49.84,17.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R153,support,r0402,50.78,17.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R154,support,r0402,51.72,17.1,0.6,1.45,0.35,T,90,envelope incl. lands
-C139,support,c0402,39,17.12,0.6,1.45,0.5,T,90,envelope incl. lands
-C140,support,c0402,40,17.12,0.6,1.45,0.5,T,90,envelope incl. lands
-C141,support,c0402,32.3,20.6,0.6,1.45,0.5,T,90,envelope incl. lands
-C142,support,c0402,33.27,20.6,0.6,1.45,0.5,T,90,envelope incl. lands
-C143,support,c0402,38.65,20.6,0.6,1.45,0.5,T,90,envelope incl. lands
-C144,support,c0402,39.62,20.6,0.6,1.45,0.5,T,90,envelope incl. lands
-C145,support,c0402,27.75,23.9,1.45,0.6,0.5,T,0,envelope incl. lands
-C146,support,c0402,26.2,26.03,1.45,0.6,0.5,T,0,envelope incl. lands
-C147,support,c0402,26.2,27.15,1.45,0.6,0.5,T,0,envelope incl. lands
-R155,support,r0402,25.4,23,0.6,1.45,0.35,T,90,envelope incl. lands
-R156,support,r0402,26.4,23,0.6,1.45,0.35,T,90,envelope incl. lands
-C148,support,c0402,21.75,18.65,0.6,1.45,0.5,T,90,envelope incl. lands
-C149,support,c0402,20.47,18.65,0.6,1.45,0.5,T,90,envelope incl. lands
-C150,support,c0402,21.59,12.6,0.6,1.45,0.5,T,90,envelope incl. lands
-C151,support,c0402,20.35,12.6,0.6,1.45,0.5,T,90,envelope incl. lands
-R157,support,r0402,18.15,13.5,1.45,0.6,0.35,T,180,envelope incl. lands
-R158,support,r0402,18.15,14.5,1.45,0.6,0.35,T,180,envelope incl. lands
-R159,support,r0402,18.15,15.5,1.45,0.6,0.35,T,180,envelope incl. lands
-R160,support,r0402,18.15,16.5,1.45,0.6,0.35,T,180,envelope incl. lands
-R161,support,r0402,18.15,17.5,1.45,0.6,0.35,T,180,envelope incl. lands
-R162,support,r0402,8.7,13.55,1.45,0.6,0.35,T,180,envelope incl. lands
-R163,support,r0402,8.7,14.63,1.45,0.6,0.35,T,180,envelope incl. lands
-R164,support,r0402,8.7,15.71,1.45,0.6,0.35,T,180,envelope incl. lands
-R165,support,r0402,8.7,16.79,1.45,0.6,0.35,T,180,envelope incl. lands
-R166,support,r0402,8.7,17.87,1.45,0.6,0.35,T,180,envelope incl. lands
-R167,support,r0402,8.7,18.95,1.45,0.6,0.35,T,180,envelope incl. lands
-C152,support,c0402,6.35,18.65,1.45,0.6,0.5,T,180,envelope incl. lands
-C153,support,c0402,6.35,19.85,1.45,0.6,0.5,T,180,envelope incl. lands
-C154,support,c0402,6.35,21.05,1.45,0.6,0.5,T,180,envelope incl. lands
-R168,support,r0402,4.9,11.55,1.45,0.6,0.35,T,180,envelope incl. lands
-R169,support,r0402,4.9,12.71,1.45,0.6,0.35,T,180,envelope incl. lands
-R170,support,r0402,4.9,13.87,1.45,0.6,0.35,T,180,envelope incl. lands
-R171,support,r0402,4.9,15.03,1.45,0.6,0.35,T,180,envelope incl. lands
-R172,support,r0402,4.9,16.19,1.45,0.6,0.35,T,180,envelope incl. lands
-C155,support,c0603,25.85,38.95,2.14,0.91,0.8,T,0,envelope incl. lands
-C156,support,c0603,25.85,37.75,2.14,0.91,0.8,T,0,envelope incl. lands
-C157,support,c0603,25.85,36.55,2.14,0.91,0.8,T,0,envelope incl. lands
-C158,support,c0603,25.85,35.35,2.14,0.91,0.8,T,0,envelope incl. lands
-C159,support,c0603,25.85,34.15,2.14,0.91,0.8,T,0,envelope incl. lands
-C160,support,c0603,25.85,32.95,2.14,0.91,0.8,T,0,envelope incl. lands
-R173,support,r0402,25.1,32.05,1.45,0.6,0.35,T,0,envelope incl. lands
-R174,support,r0402,25.1,31.07,1.45,0.6,0.35,T,0,envelope incl. lands
-R175,support,r0402,25.1,30.09,1.45,0.6,0.35,T,0,envelope incl. lands
-R176,support,r0402,25.1,29.11,1.45,0.6,0.35,T,0,envelope incl. lands
-C161,support,c0402,22.75,42.05,1.45,0.6,0.5,T,0,envelope incl. lands
-C162,support,c0402,22.75,41.01,1.45,0.6,0.5,T,0,envelope incl. lands
-C163,support,c0402,22.75,39.97,1.45,0.6,0.5,T,0,envelope incl. lands
-C164,support,c0402,22.75,38.93,1.45,0.6,0.5,T,0,envelope incl. lands
-C165,support,c0402,22.75,37.89,1.45,0.6,0.5,T,0,envelope incl. lands
-C166,support,c0402,22.75,36.85,1.45,0.6,0.5,T,0,envelope incl. lands
-C167,support,c0402,22.75,35.81,1.45,0.6,0.5,T,0,envelope incl. lands
-C168,support,c0402,22.75,34.77,1.45,0.6,0.5,T,0,envelope incl. lands
-C169,support,c0402,22.75,33.73,1.45,0.6,0.5,T,0,envelope incl. lands
-C170,support,c0402,13.0,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-C171,support,c0402,14.07,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-C172,support,c0402,15.14,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-C173,support,c0402,16.21,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-C174,support,c0402,17.28,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-C175,support,c0402,18.35,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-C176,support,c0402,19.42,44.45,0.6,1.45,0.5,T,-90,envelope incl. lands
-R177,support,r0201,11.1,31.4,0.35,1.0,0.3,T,-90,envelope incl. lands
-R178,support,r0201,12.2,31.4,0.35,1.0,0.3,T,-90,envelope incl. lands
-R179,support,r0201,13.3,31.4,0.35,1.0,0.3,T,-90,envelope incl. lands
-R180,support,r0201,14.4,31.4,0.35,1.0,0.3,T,-90,envelope incl. lands
-R181,support,r0201,15.5,31.4,0.35,1.0,0.3,T,-90,envelope incl. lands
-R182,support,r0201,16.6,31.4,0.35,1.0,0.3,T,-90,envelope incl. lands
-C177,support,c0201,18.4,31.3,0.35,1.0,0.3,T,-90,envelope incl. lands
-C178,support,c0201,19.4,31.3,0.35,1.0,0.3,T,-90,envelope incl. lands
-C179,support,c0201,20.4,31.3,0.35,1.0,0.3,T,-90,envelope incl. lands
-C180,support,c0402,20.7,30.15,1.45,0.6,0.5,T,0,envelope incl. lands
-C181,support,c0402,20.7,29.15,1.45,0.6,0.5,T,0,envelope incl. lands
-C182,support,c0402,20.7,28.15,1.45,0.6,0.5,T,0,envelope incl. lands
-R183,support,r0402,9.85,42.7,1.45,0.6,0.35,T,0,envelope incl. lands
-R184,support,r0402,9.85,41.66,1.45,0.6,0.35,T,0,envelope incl. lands
-R185,support,r0402,9.85,40.62,1.45,0.6,0.35,T,0,envelope incl. lands
-R186,support,r0402,9.85,39.58,1.45,0.6,0.35,T,0,envelope incl. lands
-C183,support,c0402,9.85,35.4,1.45,0.6,0.5,T,0,envelope incl. lands
-C184,support,c0402,9.85,34.22,1.45,0.6,0.5,T,0,envelope incl. lands
-C185,support,c0402,9.85,33.04,1.45,0.6,0.5,T,0,envelope incl. lands
-C186,support,c0402,2.75,30.75,0.6,1.45,0.5,T,-90,envelope incl. lands
-C187,support,c0402,3.95,30.75,0.6,1.45,0.5,T,-90,envelope incl. lands
-C188,support,c0402,5.15,30.75,0.6,1.45,0.5,T,-90,envelope incl. lands
-C189,support,c0402,6.35,30.75,0.6,1.45,0.5,T,-90,envelope incl. lands
-C190,support,c0402,7.55,30.75,0.6,1.45,0.5,T,-90,envelope incl. lands
-R187,support,r0402,2.75,28.05,0.6,1.45,0.35,T,-90,envelope incl. lands
-R188,support,r0402,3.95,28.05,0.6,1.45,0.35,T,-90,envelope incl. lands
-R189,support,r0402,5.15,28.05,0.6,1.45,0.35,T,-90,envelope incl. lands
-R190,support,r0402,6.35,28.05,0.6,1.45,0.35,T,-90,envelope incl. lands
-R191,support,r0402,25.0,10,0.6,1.45,0.35,T,90,envelope incl. lands
-R192,support,r0402,26.3,10,0.6,1.45,0.35,T,90,envelope incl. lands
-C191,support,c0402,30.0,10,0.6,1.45,0.5,T,90,envelope incl. lands
-C192,support,c0402,31.02,10,0.6,1.45,0.5,T,90,envelope incl. lands
-C193,support,c0402,32.04,10,0.6,1.45,0.5,T,90,envelope incl. lands
-R193,support,r0402,34.95,3.3,1.45,0.6,0.35,T,0,envelope incl. lands
-R194,support,r0402,34.95,4.43,1.45,0.6,0.35,T,0,envelope incl. lands
-R195,support,r0402,34.95,5.56,1.45,0.6,0.35,T,0,envelope incl. lands
-R196,support,r0402,34.95,6.69,1.45,0.6,0.35,T,0,envelope incl. lands
-R197,support,r0402,34.95,7.82,1.45,0.6,0.35,T,0,envelope incl. lands
-R198,support,r0402,25.1,13.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R199,support,r0402,26.13,13.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R200,support,r0402,27.16,13.2,0.6,1.45,0.35,T,90,envelope incl. lands
-R201,support,r0402,28.19,13.2,0.6,1.45,0.35,T,90,envelope incl. lands
-C194,support,c0402,33.72,12.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C195,support,c0402,34.85,12.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C196,support,c0402,35.98,12.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C197,support,c0402,4.52,47.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C198,support,c0402,5.72,47.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C199,support,c0402,6.92,47.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C200,support,c0402,8.12,47.1,0.6,1.45,0.5,T,90,envelope incl. lands
-C201,support,c0402,9.32,47.1,0.6,1.45,0.5,T,90,envelope incl. lands
-R202,support,r0402,11.2,47.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R203,support,r0402,12.32,47.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R204,support,r0402,13.44,47.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R205,support,r0402,14.56,47.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R206,support,r0402,15.68,47.1,0.6,1.45,0.35,T,90,envelope incl. lands
-R207,support,r0402,23.55,50,0.6,1.45,0.35,T,90,envelope incl. lands
-R208,support,r0402,24.55,50,0.6,1.45,0.35,T,90,envelope incl. lands
-R209,support,r0402,25.55,50,0.6,1.45,0.35,T,90,envelope incl. lands
-R210,support,r0402,26.55,50,0.6,1.45,0.35,T,90,envelope incl. lands
-C202,support,c0402,24.55,52.05,0.6,1.45,0.5,T,90,envelope incl. lands
-C203,support,c0402,25.65,52.05,0.6,1.45,0.5,T,90,envelope incl. lands
-C204,support,c0402,26.75,52.05,0.6,1.45,0.5,T,90,envelope incl. lands
-C205,support,c0402,27.85,52.05,0.6,1.45,0.5,T,90,envelope incl. lands
-C206,support,c0402,28.95,52.05,0.6,1.45,0.5,T,90,envelope incl. lands
-R211,support,r0402,36.87,49.48,1.45,0.6,0.35,T,0,envelope incl. lands
-R212,support,r0402,36.87,50.48,1.45,0.6,0.35,T,0,envelope incl. lands
-R213,support,r0402,36.87,51.48,1.45,0.6,0.35,T,0,envelope incl. lands
-R214,support,r0402,36.87,52.48,1.45,0.6,0.35,T,0,envelope incl. lands
-C207,support,c0402,39.16,50,1.45,0.6,0.5,T,0,envelope incl. lands
-C208,support,c0402,39.16,51,1.45,0.6,0.5,T,0,envelope incl. lands
-C209,support,c0402,39.16,52,1.45,0.6,0.5,T,0,envelope incl. lands
-R215,support,r0402,41.52,52.5,0.6,1.45,0.35,T,90,envelope incl. lands
-R216,support,r0402,42.59,52.5,0.6,1.45,0.35,T,90,envelope incl. lands
-R217,support,r0402,44.5,49.37,0.6,1.45,0.35,T,90,envelope incl. lands
-R218,support,r0402,45.55,49.37,0.6,1.45,0.35,T,90,envelope incl. lands
-R219,support,r0402,46.6,49.37,0.6,1.45,0.35,T,90,envelope incl. lands
-R220,support,r0402,47.65,49.37,0.6,1.45,0.35,T,90,envelope incl. lands
-R221,support,r0402,48.7,49.37,0.6,1.45,0.35,T,90,envelope incl. lands
-C210,support,c0402,53.7,52.7,0.6,1.45,0.5,T,90,envelope incl. lands
-C211,support,c0402,55.15,52.7,0.6,1.45,0.5,T,90,envelope incl. lands
-C212,support,c0402,56.6,52.7,0.6,1.45,0.5,T,90,envelope incl. lands
-R222,support,r0402,60.35,52.7,0.6,1.45,0.35,T,90,envelope incl. lands
-R223,support,r0402,61.8,52.7,0.6,1.45,0.35,T,90,envelope incl. lands
-R224,support,r0402,63.25,52.7,0.6,1.45,0.35,T,90,envelope incl. lands
-R225,support,r0402,66.32,52.7,0.6,1.45,0.35,T,90,envelope incl. lands
-R226,support,r0402,67.77,52.7,0.6,1.45,0.35,T,90,envelope incl. lands
-R227,support,r0402,69.22,52.7,0.6,1.45,0.35,T,90,envelope incl. lands
-CC1,1 uF / L6,c0201,35.6,31.2,0.35,0.9,0.3,B,90,studied pads
-CC2,1 uF / L12,c0201,39.6,32.0,0.35,0.9,0.3,B,90,studied pads
-CC3,1 uF / M7,c0201,35.6,33.6,0.35,0.9,0.3,B,-90,studied pads
-CC4,1 uF / M9,c0201,37.2,33.6,0.35,0.9,0.3,B,-90,studied pads
-CC5,1 uF / M11,c0201,38.8,33.6,0.35,0.9,0.3,B,-90,studied pads
-CC6,1 uF / N8,c0201,36.4,33.6,0.35,0.9,0.3,B,90,studied pads
-CC7,1 uF / N10,c0201,38.0,33.6,0.35,0.9,0.3,B,90,studied pads
-CC8,1 uF / N12,c0201,40.4,33.6,0.35,0.9,0.3,B,90,studied pads
-CC9,1 uF / P11,c0201,39.6,34.4,0.35,0.9,0.3,B,90,studied pads
-CC10,1 uF / R4,c0201,34.0,35.2,0.35,0.9,0.3,B,90,studied pads
-C213,core output,c0603,37.65,46.25,0.91,2.14,0.8,B,90,envelope incl. lands
-C214,core output,c0603,39.0,46.25,0.91,2.14,0.8,B,90,envelope incl. lands
-C215,core output,c0603,40.35,46.25,0.91,2.14,0.8,B,90,envelope incl. lands
-C216,core output,c0603,41.7,46.25,0.91,2.14,0.8,B,90,envelope incl. lands
-C217,support,c0402,37.4,41.2,1.45,0.6,0.5,B,0,envelope incl. lands
-C218,support,c0402,37.4,42.35,1.45,0.6,0.5,B,0,envelope incl. lands
-C219,support,c0402,37.4,43.5,1.45,0.6,0.5,B,0,envelope incl. lands
-R228,support,r0201,41.8,41.07,1.0,0.35,0.3,B,0,envelope incl. lands
-R229,support,r0201,41.8,41.93,1.0,0.35,0.3,B,0,envelope incl. lands
-R230,support,r0201,41.8,42.79,1.0,0.35,0.3,B,0,envelope incl. lands
-R231,support,r0201,41.8,43.65,1.0,0.35,0.3,B,0,envelope incl. lands
-R232,support,r0402,34.79,41.38,1.45,0.6,0.35,B,0,envelope incl. lands
-R233,support,r0402,34.79,42.53,1.45,0.6,0.35,B,0,envelope incl. lands
-R234,support,r0402,34.79,43.68,1.45,0.6,0.35,B,0,envelope incl. lands
-C220,support,c0402,55.9,11.7,1.45,0.6,0.5,B,0,envelope incl. lands
-C221,support,c0402,55.9,12.86,1.45,0.6,0.5,B,0,envelope incl. lands
-C222,support,c0402,55.9,14.02,1.45,0.6,0.5,B,0,envelope incl. lands
-C223,support,c0402,55.9,15.43,1.45,0.6,0.5,B,0,envelope incl. lands
-C224,support,c0402,55.9,16.59,1.45,0.6,0.5,B,0,envelope incl. lands
-C225,support,c0402,55.9,17.75,1.45,0.6,0.5,B,0,envelope incl. lands
-R235,support,r0402,58.9,16.95,1.45,0.6,0.35,B,0,envelope incl. lands
-R236,support,r0402,58.9,17.91,1.45,0.6,0.35,B,0,envelope incl. lands
-R237,support,r0402,58.9,18.87,1.45,0.6,0.35,B,0,envelope incl. lands
-C226,support,c0805,70.9,15.89,2.72,1.42,1.25,B,0,envelope incl. lands
-C227,support,c0805,70.9,17.74,2.72,1.42,1.25,B,0,envelope incl. lands
-C228,support,c0805,70.9,19.59,2.72,1.42,1.25,B,0,envelope incl. lands
-C229,support,c0805,63.4,21.86,1.42,2.72,1.25,B,90,envelope incl. lands
-C230,support,c0805,64.98,21.86,1.42,2.72,1.25,B,90,envelope incl. lands
-C231,support,c0805,66.56,21.86,1.42,2.72,1.25,B,90,envelope incl. lands
-C232,support,c0805,68.14,21.86,1.42,2.72,1.25,B,90,envelope incl. lands
-C233,support,c0402,55.78,20.5,1.45,0.6,0.5,B,0,envelope incl. lands
-C234,support,c0402,55.78,21.58,1.45,0.6,0.5,B,0,envelope incl. lands
-C235,support,c0603,60.5,21.72,0.91,2.14,0.8,B,90,envelope incl. lands
-C236,support,c0603,61.73,21.72,0.91,2.14,0.8,B,90,envelope incl. lands
-C237,support,c0603,71.84,8.18,2.14,0.91,0.8,B,0,envelope incl. lands
-C238,support,c0603,71.84,9.36,2.14,0.91,0.8,B,0,envelope incl. lands
-C239,support,c0603,71.84,10.54,2.14,0.91,0.8,B,0,envelope incl. lands
-C240,support,c0603,63.0,13.55,0.91,2.14,0.8,B,90,envelope incl. lands
-C241,support,c0603,65.2,13.55,0.91,2.14,0.8,B,90,envelope incl. lands
-R238,support,r0402,32.85,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R239,support,r0402,34.03,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R240,support,r0402,35.21,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R241,support,r0402,36.39,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R242,support,r0402,42.1,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R243,support,r0402,43.28,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R244,support,r0402,44.46,19,0.6,1.45,0.35,B,90,envelope incl. lands
-R245,support,r0402,45.64,19,0.6,1.45,0.35,B,90,envelope incl. lands
-C242,support,c0402,39.18,15,1.45,0.6,0.5,B,0,envelope incl. lands
-C243,support,c0402,39.18,16,1.45,0.6,0.5,B,0,envelope incl. lands
-C244,support,c0402,39.18,17,1.45,0.6,0.5,B,0,envelope incl. lands
-C245,support,c0402,30.23,14.9,1.45,0.6,0.5,B,0,envelope incl. lands
-C246,support,c0402,30.23,15.98,1.45,0.6,0.5,B,0,envelope incl. lands
-C247,support,c0402,30.23,17.06,1.45,0.6,0.5,B,0,envelope incl. lands
-C248,support,c0402,48.6,14.9,1.45,0.6,0.5,B,0,envelope incl. lands
-C249,support,c0402,48.6,15.98,1.45,0.6,0.5,B,0,envelope incl. lands
-C250,support,c0402,48.6,17.06,1.45,0.6,0.5,B,0,envelope incl. lands
-C251,support,c0402,29.25,29.25,1.45,0.6,0.5,B,0,envelope incl. lands
-C252,support,c0402,29.25,30.25,1.45,0.6,0.5,B,0,envelope incl. lands
-C253,support,c0402,29.25,31.25,1.45,0.6,0.5,B,0,envelope incl. lands
-C254,support,c0402,29.25,32.25,1.45,0.6,0.5,B,0,envelope incl. lands
-C255,support,c0402,46.17,25.73,1.45,0.6,0.5,B,0,envelope incl. lands
-C256,support,c0402,46.17,26.77,1.45,0.6,0.5,B,0,envelope incl. lands
-C257,support,c0402,46.17,27.81,1.45,0.6,0.5,B,0,envelope incl. lands
-C258,support,c0402,46.17,28.85,1.45,0.6,0.5,B,0,envelope incl. lands
-C259,support,c0402,46.17,29.89,1.45,0.6,0.5,B,0,envelope incl. lands
-C260,support,c0402,46.17,30.93,1.45,0.6,0.5,B,0,envelope incl. lands
-C261,support,c0402,46.17,31.97,1.45,0.6,0.5,B,0,envelope incl. lands
-C262,support,c0402,46.17,34.05,1.45,0.6,0.5,B,0,envelope incl. lands
-C263,support,c0402,46.17,35.09,1.45,0.6,0.5,B,0,envelope incl. lands
-C264,support,c0402,46.17,36.13,1.45,0.6,0.5,B,0,envelope incl. lands
-C265,support,c0402,46.17,37.17,1.45,0.6,0.5,B,0,envelope incl. lands
-C266,support,c0201,32.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C267,support,c0201,33.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C268,support,c0201,34.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C269,support,c0201,35.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C270,support,c0201,36.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C271,support,c0201,39.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C272,support,c0201,40.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C273,support,c0201,41.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C274,support,c0201,42.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C275,support,c0201,43.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands
-C276,support,c0402,58,25.7,1.45,0.6,0.5,B,0,envelope incl. lands
-C277,support,c0402,58,26.74,1.45,0.6,0.5,B,0,envelope incl. lands
-C278,support,c0402,58,27.78,1.45,0.6,0.5,B,0,envelope incl. lands
-C279,support,c0402,58,28.82,1.45,0.6,0.5,B,0,envelope incl. lands
-C280,support,c0402,58,29.86,1.45,0.6,0.5,B,0,envelope incl. lands
-C281,support,c0402,58,30.9,1.45,0.6,0.5,B,0,envelope incl. lands
-C282,support,c0402,58,37.1,1.45,0.6,0.5,B,0,envelope incl. lands
-C283,support,c0402,58,38.14,1.45,0.6,0.5,B,0,envelope incl. lands
-C284,support,c0402,58,39.18,1.45,0.6,0.5,B,0,envelope incl. lands
-C285,support,c0402,58,40.22,1.45,0.6,0.5,B,0,envelope incl. lands
-C286,support,c0402,58,41.26,1.45,0.6,0.5,B,0,envelope incl. lands
-C287,support,c0402,58,42.3,1.45,0.6,0.5,B,0,envelope incl. lands
-C288,support,c0402,60.4,27.5,1.45,0.6,0.5,B,0,envelope incl. lands
-C289,support,c0402,60.4,28.59,1.45,0.6,0.5,B,0,envelope incl. lands
-C290,support,c0402,60.4,29.68,1.45,0.6,0.5,B,0,envelope incl. lands
-C291,support,c0402,60.4,38.8,1.45,0.6,0.5,B,0,envelope incl. lands
-C292,support,c0402,60.4,39.89,1.45,0.6,0.5,B,0,envelope incl. lands
-C293,support,c0402,60.4,40.98,1.45,0.6,0.5,B,0,envelope incl. lands
-C294,support,c0402,15.35,15.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C295,support,c0402,15.35,16.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C296,support,c0402,15.35,17.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C297,support,c0402,15.35,18.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C298,support,c0402,10.52,15.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C299,support,c0402,10.52,16.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C300,support,c0402,10.52,17.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C301,support,c0402,10.52,18.02,1.45,0.6,0.5,B,180,envelope incl. lands
-C302,support,c0402,13.36,38.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C303,support,c0402,13.36,37.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C304,support,c0402,13.36,36.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C305,support,c0402,13.36,35.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C306,support,c0402,19.07,38.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C307,support,c0402,19.07,37.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C308,support,c0402,19.07,36.75,1.45,0.6,0.5,B,0,envelope incl. lands
-C309,support,c0402,19.07,35.75,1.45,0.6,0.5,B,0,envelope incl. lands
-R246,support,r0402,14.45,41.25,0.6,1.45,0.35,B,-90,envelope incl. lands
-R247,support,r0402,15.55,41.25,0.6,1.45,0.35,B,-90,envelope incl. lands
-R248,support,r0402,16.65,41.25,0.6,1.45,0.35,B,-90,envelope incl. lands
-R249,support,r0402,17.75,41.25,0.6,1.45,0.35,B,-90,envelope incl. lands
-C310,support,c0402,14.45,33.15,0.6,1.45,0.5,B,-90,envelope incl. lands
-C311,support,c0402,15.55,33.15,0.6,1.45,0.5,B,-90,envelope incl. lands
-C312,support,c0402,16.65,33.15,0.6,1.45,0.5,B,-90,envelope incl. lands
-C313,support,c0402,17.75,33.15,0.6,1.45,0.5,B,-90,envelope incl. lands
-R250,support,r0402,13.16,27.58,0.6,1.45,0.35,B,-90,envelope incl. lands
-R251,support,r0402,14.28,27.58,0.6,1.45,0.35,B,-90,envelope incl. lands
-R252,support,r0402,15.4,27.58,0.6,1.45,0.35,B,-90,envelope incl. lands
-R253,support,r0402,16.52,27.58,0.6,1.45,0.35,B,-90,envelope incl. lands
-C314,support,c0402,19.42,28.99,1.45,0.6,0.5,B,0,envelope incl. lands
-C315,support,c0402,19.42,27.83,1.45,0.6,0.5,B,0,envelope incl. lands
-C316,support,c0402,19.42,26.67,1.45,0.6,0.5,B,0,envelope incl. lands
-TP1,5V,tp,70,27.1,1.42,1.42,0.04,B,0,
-TP2,IO,tp,70,30.25,1.42,1.42,0.04,B,0,
-TP3,AON,tp,70,33.4,1.42,1.42,0.04,B,0,
-TP4,3V3,tp,70,36.55,1.42,1.42,0.04,B,0,
-TP5,1V8,tp,70,39.7,1.42,1.42,0.04,B,0,
-TP6,GND,tp,70,42.85,1.42,1.42,0.04,B,0,
-TP8,NRST,tp,35.4,2.75,1.22,1.22,0.04,B,0,
-TP9,P_ON,tp,38.82,2.75,1.22,1.22,0.04,B,0,
-TP10,SCK,tp,42.24,2.75,1.22,1.22,0.04,B,0,
-TP11,MISO,tp,45.66,2.75,1.22,1.22,0.04,B,0,
-TP12,MOSI,tp,49.08,2.75,1.22,1.22,0.04,B,0,
-TP13,STOP,tp,52.5,2.75,1.22,1.22,0.04,B,0,
-TP14,CORE,tp,44.3,44.1,1.32,1.32,0.04,B,0,
-TP15,GND,tp,44.3,46.35,1.32,1.32,0.04,B,0,
-J1-S1,shield stake exit,stake,6.24,33.42,1.55,0.89,0.34,B,0,"included in USB, not an extra part"
-J1-S2,shield stake exit,stake,6.24,41.68,1.55,0.89,0.34,B,0,"included in USB, not an extra part"
-J1-S3,shield stake exit,stake,2.79,33.06,1.55,0.89,0.34,B,0,"included in USB, not an extra part"
-J1-S4,shield stake exit,stake,2.79,42.04,1.55,0.89,0.34,B,0,"included in USB, not an extra part"
-J2-S1,shield stake exit,stake,32.13,6.24,0.89,1.55,0.34,B,0,"included in USB, not an extra part"
-J2-S2,shield stake exit,stake,23.87,6.24,0.89,1.55,0.34,B,0,"included in USB, not an extra part"
-J2-S3,shield stake exit,stake,32.49,2.79,0.89,1.55,0.34,B,0,"included in USB, not an extra part"
-J2-S4,shield stake exit,stake,23.51,2.79,0.89,1.55,0.34,B,0,"included in USB, not an extra part"
+ref,role,type,x_mm,y_mm,width_mm,depth_mm,height_mm,face,rotation_hint_deg,notes,assembly
+J1,Unfitted probe USB-C,usb,3.15,37.55,10.5,9.2,3.26,T,-90,"optional qualification build only, shield drill pattern pending",DNP
+J2,Internal USB1 HS device,usb,28,3.15,9.2,10.5,3.26,T,0,"self-powered target, VBUS sense only. No MAIN_5V input",FIT
+J3,microSD / SDMMC2,sd,45.1,7.55,14.8,14.8,2.0,T,0,MB1939 CN13 envelope,FIT
+U1,STM32N657X0H3Q,mcu,37.6,30.8,14,14,1.0,T,0,"A1 NW, direct mount",FIT
+U2,APS256XXN-OBR-BG,ram,57.3,28.45,6.11,8.11,1.24,T,180,"A1 SE, 32 MiB",FIT
+U3,MX66UW1G45GXDI00,nor,57.6,39.5,6.11,8.11,1.24,T,0,"A1 NW, 128 MiB",FIT
+U4,RTL8211F-CG (DK) or RTL8211FI-CG (industrial candidate),phy,13.0,16.15,5.8,5.8,0.8,T,90,"5 x 5 body plus pads, confirm variant and thermal grade",FIT
+J4,Ethernet 4x MDI to panel magnetics,fc15,13.0,4.0,11.5,6.2,2.5,T,0,"FH41-15S size only, rear exit, contact assignment pending",FIT
+U5,STLINK-V3EC reserve,probe,16.25,37.55,10.15,10.15,1.25,T,-90,"F723 area, supply and integration open",DNP
+X1,48 MHz HSE,xtal,36,20.6,1.6,1.2,0.55,T,0,,FIT
+X2,32.768 kHz LSE,xtal,27.8,26.65,1.2,2.05,0.6,T,90,,FIT
+X3,PHY 25 MHz,xtal,20.9,15.65,2.5,3.2,0.95,T,90,,FIT
+X4,Probe 24 MHz,xtal,18.65,29.3,1.6,2,0.7,T,-90,,DNP
+J5,22p CSI-2 / sensors,cam,30.6,58.05,17.02,5.76,2.05,T,0,"MB1939 CN14 envelope, pin 1 east",FIT
+J6,Optical LED harness,gh4,46.4,57.8,8.25,4.95,4.2,T,0,4-way space study,FIT
+J7,"SWD, reset and boot fixture",swd,11.8,52.6,7.4,3.7,0.06,T,0,"2 x 5 round lands at 1.27 mm pitch, custom fixture",PAD
+J8,UART fixture,uart,11.8,58.4,7.4,1.9,0.06,T,0,1 x 4 round lands at 1.64 mm pitch,PAD
+SW1,Reset,tact,54.8,56.6,5,2.8,1.9,T,0,KMR2 trial lands only. Target default pulls remain independent,DNP
+SW2,BOOT0,tact,60.75,56.6,5,2.8,1.9,T,0,KMR2 trial lands only. Target default pulls remain independent,DNP
+SW3,BOOT1,tact,66.7,56.6,5,2.8,1.9,T,0,KMR2 trial lands only. Target default pulls remain independent,DNP
+D1,Power,led,18.2,51.75,1.8,1.1,0.8,T,0,,FIT
+D2,System,led,18.2,55.0,1.8,1.1,0.8,T,0,,FIT
+D3,Debug,led,18.2,58.25,1.8,1.1,0.8,T,0,,DNP
+J9,MAIN_5V and return,gecko6,64,8.7,7.7,6.2,6.8,B,0,"G125-MS10605L1P trial, 3 + 3 allocation pending. Reserve mated housing plus wire bend",FIT
+J10,Safety SPI and STOP_REQ,side12,43.75,3.5,18.45,5.4,4.25,B,180,"JST GH SM12B-GHS-TB side entry, rear exit, lands included. Pinout pending",FIT
+U6,Local core TPS62088YFP,buck,39.65,41.8,1.2,0.8,0.5,B,0,,FIT
+L1,Core 240 nH,ind,39.65,43.8,2.1,1.7,1.2,B,0,,FIT
+U7,3V3 ST1S31PUR,ic,61.7,18.0,3.0,3.0,1.0,B,0,,FIT
+L2,3V3 2.2 uH,ind,66.55,18,4.1,4.1,2.5,B,0,,FIT
+U8,1V8 LD56100,ic,58,21,1.6,1.2,0.45,B,0,,FIT
+U9,VDDIO regulator,ic,54.2,13.05,1,1,0.42,B,0,,FIT
+U10,AON regulator,ic,54.2,16.45,1,1,0.42,B,0,,FIT
+U11,Input protection reserve,ic,68.4,13.55,2.1,2.1,0.63,B,0,,FIT
+U12,SD load switch,ic,55.5,12.6,1.6,1.2,0.63,T,0,,FIT
+U13,SD IO select,ic,55.5,8.7,1.6,1.2,0.63,T,0,,FIT
+U14,Camera enable,ic,41.8,49.5,1.6,1.2,0.63,T,0,,FIT
+U15,Probe supply,ic,10.3,44.6,2.1,2.1,0.63,T,-90,,DNP
+F1,HS protection,ic,9.68,37.55,1.6,1,0.6,T,-90,,DNP
+F2,HS protection,ic,28,10.45,1,1.6,0.6,T,0,,FIT
+F3,HS protection,ic,31.9,50.5,1,1.6,0.6,T,0,,FIT
+F4,HS protection,ic,33.42,50.5,1,1.6,0.6,T,0,,FIT
+F5,HS protection,ic,34.94,50.5,1,1.6,0.6,T,0,,FIT
+Q1,LED drive,ic,44.6,52,1.05,1.45,0.63,T,0,,FIT
+Q2,LED drive,ic,46.45,52,1.05,1.45,0.63,T,0,,FIT
+Q3,LED drive,ic,48.3,52,1.05,1.45,0.63,T,0,,FIT
+U16,Debug buffer reserve,ic,11.1,28.65,2.1,3.05,0.63,T,-90,,DNP
+U17,Debug buffer reserve,ic,15.0,28.65,2.1,3.05,0.63,T,-90,,DNP
+U18,Safety IO reserve,ic,34.5,16.05,4.6,2.5,0.63,B,0,,FIT
+U19,Safety IO reserve,ic,44.0,16.05,4.6,2.5,0.63,B,0,,FIT
+U20,Interface support reserve,ic,24.9,44.65,1.4,1.9,0.63,T,-90,,FIT
+U21,Interface support reserve,ic,24.9,41.55,1.4,1.9,0.63,T,-90,,FIT
+U22,Interface support reserve,ic,42.3,17.5,1.9,1.4,0.63,T,0,,FIT
+U23,Interface support reserve,ic,47,17.5,1.9,1.4,0.63,T,0,,FIT
+U24,Interface support reserve,ic,6.75,15.75,1.4,1.9,0.63,T,90,,FIT
+U25,Interface support reserve,ic,44.5,42.4,1.9,1.4,0.63,T,0,,FIT
+R101,x16 series,r0201,49.45,25.22,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R102,x16 series,r0201,49.45,25.91,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R103,x16 series,r0201,49.45,26.6,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R104,x16 series,r0201,49.45,27.29,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R105,x16 series,r0201,49.45,27.98,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R106,x16 series,r0201,49.45,28.67,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R107,x16 series,r0201,49.45,29.36,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R108,x16 series,r0201,49.45,30.05,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R109,x16 series,r0201,49.45,30.74,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R110,x16 series,r0201,49.45,31.43,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R111,x16 series,r0201,50.8,25.22,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R112,x16 series,r0201,50.8,25.91,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R113,x16 series,r0201,50.8,26.6,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R114,x16 series,r0201,50.8,27.29,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R115,x16 series,r0201,50.8,27.98,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R116,x16 series,r0201,50.8,28.67,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R117,x16 series,r0201,50.8,29.36,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R118,x16 series,r0201,50.8,30.05,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R119,x16 series,r0201,50.8,30.74,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R120,x16 series,r0201,50.8,31.43,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R121,x8 series,r0201,49.45,37.0,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R122,x8 series,r0201,49.45,37.73,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R123,x8 series,r0201,49.45,38.46,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R124,x8 series,r0201,49.45,39.19,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R125,x8 series,r0201,49.45,39.92,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R126,x8 series,r0201,49.45,40.65,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R127,x8 series,r0201,50.8,37.0,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R128,x8 series,r0201,50.8,37.73,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R129,x8 series,r0201,50.8,38.46,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R130,x8 series,r0201,50.8,39.19,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R131,x8 series,r0201,50.8,39.92,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R132,RGMII series,r0201,29.47,34.1,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R133,RGMII series,r0201,29.47,34.83,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R134,RGMII series,r0201,29.47,35.56,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R135,RGMII series,r0201,29.47,36.29,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R136,RGMII series,r0201,29.47,37.02,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+R137,RGMII series,r0201,29.47,37.75,1.0,0.35,0.3,T,0,envelope incl. lands,FIT
+C101,support,c0402,54.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C102,support,c0402,55.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C103,support,c0402,56.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C104,support,c0402,57.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C105,support,c0402,58.75,22.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C106,support,c0402,62,25.1,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C107,support,c0402,62,26.45,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C108,support,c0402,62,27.8,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C109,support,c0402,62,29.15,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C110,support,c0402,62,30.5,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C111,support,c0402,62.25,36.0,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C112,support,c0402,62.25,37.15,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C113,support,c0402,62.25,38.3,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C114,support,c0402,62.25,39.45,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C115,support,c0402,62.25,40.6,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C116,support,c0402,62.25,41.75,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C117,support,c0402,62.25,42.9,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C118,support,c0402,54.9,45.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C119,support,c0402,55.92,45.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C120,support,c0402,56.94,45.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C121,support,c0402,57.96,45.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C122,support,c0402,58.98,45.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C123,support,c0402,60.0,45.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+R138,support,r0402,54.5,33.9,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R139,support,r0402,55.7,33.9,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R140,support,r0402,56.9,33.9,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R141,support,r0402,58.1,33.9,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C124,support,c0603,65.15,25.15,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C125,support,c0603,65.15,26.4,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C126,support,c0603,65.15,27.65,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C127,support,c0603,65.15,36.3,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C128,support,c0603,65.15,37.55,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C129,support,c0603,65.15,38.8,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+R142,support,r0402,45.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R143,support,r0402,46.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R144,support,r0402,47.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R145,support,r0402,48.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R146,support,r0402,49.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R147,support,r0402,50.6,21.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C130,support,c0402,42.05,20.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C131,support,c0402,43.05,20.8,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C132,support,c0603,55.1,2.2,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C133,support,c0603,55.1,3.62,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C134,support,c0603,55.1,5.04,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C135,support,c0603,55.1,6.46,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+R148,support,r0402,58.1,8.14,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R149,support,r0402,58.1,9.14,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R150,support,r0402,58.1,10.14,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+C136,support,c0402,58.1,12,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C137,support,c0402,58.1,13,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C138,support,c0402,58.1,14,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+R151,support,r0402,48.9,17.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R152,support,r0402,49.84,17.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R153,support,r0402,50.78,17.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R154,support,r0402,51.72,17.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C139,support,c0402,39,17.12,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C140,support,c0402,40,17.12,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C141,support,c0402,32.3,20.6,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C142,support,c0402,33.27,20.6,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C143,support,c0402,38.65,20.6,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C144,support,c0402,39.62,20.6,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C145,support,c0402,27.75,23.9,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C146,support,c0402,26.2,26.03,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C147,support,c0402,26.2,27.15,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+R155,support,r0402,25.4,23,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R156,support,r0402,26.4,23,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C148,support,c0402,21.75,18.65,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C149,support,c0402,20.47,18.65,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C150,support,c0402,21.59,12.6,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C151,support,c0402,20.35,12.6,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+R157,support,r0402,18.15,13.5,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R158,support,r0402,18.15,14.5,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R159,support,r0402,18.15,15.5,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R160,support,r0402,18.15,16.5,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R161,support,r0402,18.15,17.5,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R162,support,r0402,8.7,13.55,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R163,support,r0402,8.7,14.63,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R164,support,r0402,8.7,15.71,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R165,support,r0402,8.7,16.79,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R166,support,r0402,8.7,17.87,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R167,support,r0402,8.7,18.95,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+C152,support,c0402,6.35,18.65,1.45,0.6,0.5,T,180,envelope incl. lands,FIT
+C153,support,c0402,6.35,19.85,1.45,0.6,0.5,T,180,envelope incl. lands,FIT
+C154,support,c0402,6.35,21.05,1.45,0.6,0.5,T,180,envelope incl. lands,FIT
+R168,support,r0402,4.9,11.55,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R169,support,r0402,4.9,12.71,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R170,support,r0402,4.9,13.87,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R171,support,r0402,4.9,15.03,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+R172,support,r0402,4.9,16.19,1.45,0.6,0.35,T,180,envelope incl. lands,FIT
+C155,support,c0603,25.85,38.95,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C156,support,c0603,25.85,37.75,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C157,support,c0603,25.85,36.55,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C158,support,c0603,25.85,35.35,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C159,support,c0603,25.85,34.15,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+C160,support,c0603,25.85,32.95,2.14,0.91,0.8,T,0,envelope incl. lands,FIT
+R173,support,r0402,25.1,32.05,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R174,support,r0402,25.1,31.07,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R175,support,r0402,25.1,30.09,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R176,support,r0402,25.1,29.11,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+C161,Probe support candidate,c0402,22.75,42.05,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C162,Probe support candidate,c0402,22.75,41.01,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C163,Probe support candidate,c0402,22.75,39.97,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C164,Probe support candidate,c0402,22.75,38.93,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C165,Probe support candidate,c0402,22.75,37.89,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C166,Probe support candidate,c0402,22.75,36.85,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C167,Probe support candidate,c0402,22.75,35.81,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C168,Probe support candidate,c0402,22.75,34.77,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C169,Probe support candidate,c0402,22.75,33.73,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C170,Probe support candidate,c0402,13.0,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C171,Probe support candidate,c0402,14.07,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C172,Probe support candidate,c0402,15.14,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C173,Probe support candidate,c0402,16.21,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C174,Probe support candidate,c0402,17.28,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C175,Probe support candidate,c0402,18.35,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C176,Probe support candidate,c0402,19.42,44.45,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+R177,Probe support candidate,r0201,11.1,31.4,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+R178,Probe support candidate,r0201,12.2,31.4,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+R179,Probe support candidate,r0201,13.3,31.4,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+R180,Probe support candidate,r0201,14.4,31.4,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+R181,Probe support candidate,r0201,15.5,31.4,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+R182,Probe support candidate,r0201,16.6,31.4,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+C177,Probe support candidate,c0201,18.4,31.3,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+C178,Probe support candidate,c0201,19.4,31.3,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+C179,Probe support candidate,c0201,20.4,31.3,0.35,1.0,0.3,T,-90,provisional grouping by location pending schematic,DNP
+C180,Probe support candidate,c0402,20.7,30.15,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C181,Probe support candidate,c0402,20.7,29.15,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C182,Probe support candidate,c0402,20.7,28.15,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+R183,Probe support candidate,r0402,9.85,42.7,1.45,0.6,0.35,T,0,provisional grouping by location pending schematic,DNP
+R184,Probe support candidate,r0402,9.85,41.66,1.45,0.6,0.35,T,0,provisional grouping by location pending schematic,DNP
+R185,Probe support candidate,r0402,9.85,40.62,1.45,0.6,0.35,T,0,provisional grouping by location pending schematic,DNP
+R186,Probe support candidate,r0402,9.85,39.58,1.45,0.6,0.35,T,0,provisional grouping by location pending schematic,DNP
+C183,Probe support candidate,c0402,9.85,35.4,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C184,Probe support candidate,c0402,9.85,34.22,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C185,Probe support candidate,c0402,9.85,33.04,1.45,0.6,0.5,T,0,provisional grouping by location pending schematic,DNP
+C186,Probe support candidate,c0402,2.75,30.75,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C187,Probe support candidate,c0402,3.95,30.75,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C188,Probe support candidate,c0402,5.15,30.75,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C189,Probe support candidate,c0402,6.35,30.75,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+C190,Probe support candidate,c0402,7.55,30.75,0.6,1.45,0.5,T,-90,provisional grouping by location pending schematic,DNP
+R187,Probe support candidate,r0402,2.75,28.05,0.6,1.45,0.35,T,-90,provisional grouping by location pending schematic,DNP
+R188,Probe support candidate,r0402,3.95,28.05,0.6,1.45,0.35,T,-90,provisional grouping by location pending schematic,DNP
+R189,Probe support candidate,r0402,5.15,28.05,0.6,1.45,0.35,T,-90,provisional grouping by location pending schematic,DNP
+R190,Probe support candidate,r0402,6.35,28.05,0.6,1.45,0.35,T,-90,provisional grouping by location pending schematic,DNP
+R191,support,r0402,25.0,10,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R192,support,r0402,26.3,10,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C191,support,c0402,30.0,10,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C192,support,c0402,31.02,10,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C193,support,c0402,32.04,10,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+R193,support,r0402,34.95,3.3,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R194,support,r0402,34.95,4.43,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R195,support,r0402,34.95,5.56,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R196,support,r0402,34.95,6.69,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R197,support,r0402,34.95,7.82,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R198,support,r0402,25.1,13.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R199,support,r0402,26.13,13.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R200,support,r0402,27.16,13.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R201,support,r0402,28.19,13.2,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C194,support,c0402,33.72,12.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C195,support,c0402,34.85,12.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C196,support,c0402,35.98,12.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C197,support,c0402,4.52,47.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C198,support,c0402,5.72,47.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C199,support,c0402,6.92,47.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C200,support,c0402,8.12,47.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C201,support,c0402,9.32,47.1,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+R202,support,r0402,11.2,47.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R203,support,r0402,12.32,47.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R204,support,r0402,13.44,47.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R205,support,r0402,14.56,47.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R206,support,r0402,15.68,47.1,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R207,support,r0402,23.55,50,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R208,support,r0402,24.55,50,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R209,support,r0402,25.55,50,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R210,support,r0402,26.55,50,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C202,support,c0402,24.55,52.05,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C203,support,c0402,25.65,52.05,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C204,support,c0402,26.75,52.05,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C205,support,c0402,27.85,52.05,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C206,support,c0402,28.95,52.05,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+R211,support,r0402,36.87,49.48,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R212,support,r0402,36.87,50.48,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R213,support,r0402,36.87,51.48,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+R214,support,r0402,36.87,52.48,1.45,0.6,0.35,T,0,envelope incl. lands,FIT
+C207,support,c0402,39.16,50,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C208,support,c0402,39.16,51,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+C209,support,c0402,39.16,52,1.45,0.6,0.5,T,0,envelope incl. lands,FIT
+R215,support,r0402,41.52,52.5,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R216,support,r0402,42.59,52.5,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R217,support,r0402,44.5,49.37,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R218,support,r0402,45.55,49.37,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R219,support,r0402,46.6,49.37,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R220,support,r0402,47.65,49.37,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R221,support,r0402,48.7,49.37,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+C210,support,c0402,53.7,52.7,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C211,support,c0402,55.15,52.7,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+C212,support,c0402,56.6,52.7,0.6,1.45,0.5,T,90,envelope incl. lands,FIT
+R222,support,r0402,60.35,52.7,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R223,support,r0402,61.8,52.7,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R224,support,r0402,63.25,52.7,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R225,support,r0402,66.32,52.7,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R226,support,r0402,67.77,52.7,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+R227,support,r0402,69.22,52.7,0.6,1.45,0.35,T,90,envelope incl. lands,FIT
+CC1,1 uF / L6,c0201,35.6,31.2,0.35,0.9,0.3,B,90,studied pads,FIT
+CC2,1 uF / L12,c0201,39.6,32.0,0.35,0.9,0.3,B,90,studied pads,FIT
+CC3,1 uF / M7,c0201,35.6,33.6,0.35,0.9,0.3,B,-90,studied pads,FIT
+CC4,1 uF / M9,c0201,37.2,33.6,0.35,0.9,0.3,B,-90,studied pads,FIT
+CC5,1 uF / M11,c0201,38.8,33.6,0.35,0.9,0.3,B,-90,studied pads,FIT
+CC6,1 uF / N8,c0201,36.4,33.6,0.35,0.9,0.3,B,90,studied pads,FIT
+CC7,1 uF / N10,c0201,38.0,33.6,0.35,0.9,0.3,B,90,studied pads,FIT
+CC8,1 uF / N12,c0201,40.4,33.6,0.35,0.9,0.3,B,90,studied pads,FIT
+CC9,1 uF / P11,c0201,39.6,34.4,0.35,0.9,0.3,B,90,studied pads,FIT
+CC10,1 uF / R4,c0201,34.0,35.2,0.35,0.9,0.3,B,90,studied pads,FIT
+C213,core output,c0603,37.65,46.25,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C214,core output,c0603,39.0,46.25,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C215,core output,c0603,40.35,46.25,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C216,core output,c0603,41.7,46.25,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C217,support,c0402,37.4,41.2,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C218,support,c0402,37.4,42.35,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C219,support,c0402,37.4,43.5,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+R228,support,r0201,41.8,41.07,1.0,0.35,0.3,B,0,envelope incl. lands,FIT
+R229,support,r0201,41.8,41.93,1.0,0.35,0.3,B,0,envelope incl. lands,FIT
+R230,support,r0201,41.8,42.79,1.0,0.35,0.3,B,0,envelope incl. lands,FIT
+R231,support,r0201,41.8,43.65,1.0,0.35,0.3,B,0,envelope incl. lands,FIT
+R232,support,r0402,34.79,41.38,1.45,0.6,0.35,B,0,envelope incl. lands,FIT
+R233,support,r0402,34.79,42.53,1.45,0.6,0.35,B,0,envelope incl. lands,FIT
+R234,support,r0402,34.79,43.68,1.45,0.6,0.35,B,0,envelope incl. lands,FIT
+C220,support,c0402,55.9,11.7,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C221,support,c0402,55.9,12.86,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C222,support,c0402,55.9,14.02,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C223,support,c0402,55.9,15.43,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C224,support,c0402,55.9,16.59,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C225,support,c0402,55.9,17.75,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+R235,support,r0402,58.9,16.95,1.45,0.6,0.35,B,0,envelope incl. lands,FIT
+R236,support,r0402,58.9,17.91,1.45,0.6,0.35,B,0,envelope incl. lands,FIT
+R237,support,r0402,58.9,18.87,1.45,0.6,0.35,B,0,envelope incl. lands,FIT
+C226,support,c0805,70.9,15.89,2.72,1.42,1.25,B,0,envelope incl. lands,FIT
+C227,support,c0805,70.9,17.74,2.72,1.42,1.25,B,0,envelope incl. lands,FIT
+C228,support,c0805,70.9,19.59,2.72,1.42,1.25,B,0,envelope incl. lands,FIT
+C229,support,c0805,63.4,21.86,1.42,2.72,1.25,B,90,envelope incl. lands,FIT
+C230,support,c0805,64.98,21.86,1.42,2.72,1.25,B,90,envelope incl. lands,FIT
+C231,support,c0805,66.56,21.86,1.42,2.72,1.25,B,90,envelope incl. lands,FIT
+C232,support,c0805,68.14,21.86,1.42,2.72,1.25,B,90,envelope incl. lands,FIT
+C233,support,c0402,55.78,20.5,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C234,support,c0402,55.78,21.58,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C235,support,c0603,60.5,21.72,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C236,support,c0603,61.73,21.72,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C237,support,c0603,71.84,8.18,2.14,0.91,0.8,B,0,envelope incl. lands,FIT
+C238,support,c0603,71.84,9.36,2.14,0.91,0.8,B,0,envelope incl. lands,FIT
+C239,support,c0603,71.84,10.54,2.14,0.91,0.8,B,0,envelope incl. lands,FIT
+C240,support,c0603,63.0,13.55,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+C241,support,c0603,65.2,13.55,0.91,2.14,0.8,B,90,envelope incl. lands,FIT
+R238,support,r0402,32.85,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R239,support,r0402,34.03,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R240,support,r0402,35.21,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R241,support,r0402,36.39,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R242,support,r0402,42.1,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R243,support,r0402,43.28,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R244,support,r0402,44.46,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+R245,support,r0402,45.64,19,0.6,1.45,0.35,B,90,envelope incl. lands,FIT
+C242,support,c0402,39.18,15,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C243,support,c0402,39.18,16,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C244,support,c0402,39.18,17,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C245,support,c0402,30.23,14.9,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C246,support,c0402,30.23,15.98,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C247,support,c0402,30.23,17.06,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C248,support,c0402,48.6,14.9,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C249,support,c0402,48.6,15.98,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C250,support,c0402,48.6,17.06,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C251,support,c0402,29.25,29.25,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C252,support,c0402,29.25,30.25,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C253,support,c0402,29.25,31.25,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C254,support,c0402,29.25,32.25,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C255,support,c0402,46.17,25.73,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C256,support,c0402,46.17,26.77,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C257,support,c0402,46.17,27.81,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C258,support,c0402,46.17,28.85,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C259,support,c0402,46.17,29.89,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C260,support,c0402,46.17,30.93,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C261,support,c0402,46.17,31.97,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C262,support,c0402,46.17,34.05,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C263,support,c0402,46.17,35.09,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C264,support,c0402,46.17,36.13,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C265,support,c0402,46.17,37.17,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C266,support,c0201,32.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C267,support,c0201,33.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C268,support,c0201,34.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C269,support,c0201,35.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C270,support,c0201,36.48,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C271,support,c0201,39.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C272,support,c0201,40.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C273,support,c0201,41.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C274,support,c0201,42.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C275,support,c0201,43.6,22.5,0.35,1.0,0.3,B,90,envelope incl. lands,FIT
+C276,support,c0402,58,25.7,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C277,support,c0402,58,26.74,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C278,support,c0402,58,27.78,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C279,support,c0402,58,28.82,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C280,support,c0402,58,29.86,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C281,support,c0402,58,30.9,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C282,support,c0402,58,37.1,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C283,support,c0402,58,38.14,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C284,support,c0402,58,39.18,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C285,support,c0402,58,40.22,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C286,support,c0402,58,41.26,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C287,support,c0402,58,42.3,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C288,support,c0402,60.4,27.5,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C289,support,c0402,60.4,28.59,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C290,support,c0402,60.4,29.68,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C291,support,c0402,60.4,38.8,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C292,support,c0402,60.4,39.89,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C293,support,c0402,60.4,40.98,1.45,0.6,0.5,B,0,envelope incl. lands,FIT
+C294,support,c0402,15.35,15.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C295,support,c0402,15.35,16.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C296,support,c0402,15.35,17.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C297,support,c0402,15.35,18.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C298,support,c0402,10.52,15.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C299,support,c0402,10.52,16.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C300,support,c0402,10.52,17.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C301,support,c0402,10.52,18.02,1.45,0.6,0.5,B,180,envelope incl. lands,FIT
+C302,Probe support candidate,c0402,13.36,38.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C303,Probe support candidate,c0402,13.36,37.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C304,Probe support candidate,c0402,13.36,36.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C305,Probe support candidate,c0402,13.36,35.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C306,Probe support candidate,c0402,19.07,38.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C307,Probe support candidate,c0402,19.07,37.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C308,Probe support candidate,c0402,19.07,36.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C309,Probe support candidate,c0402,19.07,35.75,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+R246,Probe support candidate,r0402,14.45,41.25,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+R247,Probe support candidate,r0402,15.55,41.25,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+R248,Probe support candidate,r0402,16.65,41.25,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+R249,Probe support candidate,r0402,17.75,41.25,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+C310,Probe support candidate,c0402,14.45,33.15,0.6,1.45,0.5,B,-90,provisional grouping by location pending schematic,DNP
+C311,Probe support candidate,c0402,15.55,33.15,0.6,1.45,0.5,B,-90,provisional grouping by location pending schematic,DNP
+C312,Probe support candidate,c0402,16.65,33.15,0.6,1.45,0.5,B,-90,provisional grouping by location pending schematic,DNP
+C313,Probe support candidate,c0402,17.75,33.15,0.6,1.45,0.5,B,-90,provisional grouping by location pending schematic,DNP
+R250,Probe support candidate,r0402,13.16,27.58,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+R251,Probe support candidate,r0402,14.28,27.58,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+R252,Probe support candidate,r0402,15.4,27.58,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+R253,Probe support candidate,r0402,16.52,27.58,0.6,1.45,0.35,B,-90,provisional grouping by location pending schematic,DNP
+C314,Probe support candidate,c0402,19.42,28.99,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C315,Probe support candidate,c0402,19.42,27.83,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+C316,Probe support candidate,c0402,19.42,26.67,1.45,0.6,0.5,B,0,provisional grouping by location pending schematic,DNP
+TP1,5V,tp,70,27.1,1.42,1.42,0.04,B,0,,PAD
+TP2,IO,tp,70,30.25,1.42,1.42,0.04,B,0,,PAD
+TP3,AON,tp,70,33.4,1.42,1.42,0.04,B,0,,PAD
+TP4,3V3,tp,70,36.55,1.42,1.42,0.04,B,0,,PAD
+TP5,1V8,tp,70,39.7,1.42,1.42,0.04,B,0,,PAD
+TP6,GND,tp,70,42.85,1.42,1.42,0.04,B,0,,PAD
+TP8,NRST,tp,35.4,11.6,1.22,1.22,0.04,B,0,,PAD
+TP9,P_ON,tp,38.82,11.6,1.22,1.22,0.04,B,0,,PAD
+TP10,SCK,tp,42.24,11.6,1.22,1.22,0.04,B,0,,PAD
+TP11,MISO,tp,45.66,11.6,1.22,1.22,0.04,B,0,,PAD
+TP12,MOSI,tp,49.08,11.6,1.22,1.22,0.04,B,0,,PAD
+TP13,STOP,tp,52.5,11.6,1.22,1.22,0.04,B,0,,PAD
+TP14,CORE,tp,44.3,44.1,1.32,1.32,0.04,B,0,,PAD
+TP15,GND,tp,44.3,46.35,1.32,1.32,0.04,B,0,,PAD
+J1-S1,shield stake exit,stake,6.24,33.42,1.55,0.89,0.34,B,0,J1 DNP shield clearance only,PROJECTION
+J1-S2,shield stake exit,stake,6.24,41.68,1.55,0.89,0.34,B,0,J1 DNP shield clearance only,PROJECTION
+J1-S3,shield stake exit,stake,2.79,33.06,1.55,0.89,0.34,B,0,J1 DNP shield clearance only,PROJECTION
+J1-S4,shield stake exit,stake,2.79,42.04,1.55,0.89,0.34,B,0,J1 DNP shield clearance only,PROJECTION
+J2-S1,shield stake exit,stake,32.13,6.24,0.89,1.55,0.34,B,0,"included in USB, not an extra part",PROJECTION
+J2-S2,shield stake exit,stake,23.87,6.24,0.89,1.55,0.34,B,0,"included in USB, not an extra part",PROJECTION
+J2-S3,shield stake exit,stake,32.49,2.79,0.89,1.55,0.34,B,0,"included in USB, not an extra part",PROJECTION
+J2-S4,shield stake exit,stake,23.51,2.79,0.89,1.55,0.34,B,0,"included in USB, not an extra part",PROJECTION
+H5,Fixture guide,guide,6.3,51.5,1.6,1.6,0,T,0,"NPTH, drill tolerance to agree with fixture team",GUIDE
+H6,Fixture guide,guide,16.35,59.9,1.4,1.4,0,T,0,"NPTH, drill tolerance to agree with fixture team",GUIDE
