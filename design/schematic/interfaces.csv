@@ -1,0 +1,76 @@
+reference,pad_id,proposed_net,connection,status
+J9,A1,MAIN_5V,Power 5 V harness,PROPOSED
+J9,A2,MAIN_5V,Power 5 V harness,PROPOSED
+J9,A3,MAIN_5V,Power 5 V harness,PROPOSED
+J9,B1,GND,Power 5 V harness,PROPOSED
+J9,B2,GND,Power 5 V harness,PROPOSED
+J9,B3,GND,Power 5 V harness,PROPOSED
+J10,1,STOP_REQ,Safety SPI and IRQ,PROPOSED
+J10,2,GND,Safety SPI and IRQ,PROPOSED
+J10,3,SPI5_NSS,Safety SPI and IRQ,PROPOSED
+J10,4,GND,Safety SPI and IRQ,PROPOSED
+J10,5,SPI5_SCK,Safety SPI and IRQ,PROPOSED
+J10,6,GND,Safety SPI and IRQ,PROPOSED
+J10,7,SPI5_MOSI,Safety SPI and IRQ,PROPOSED
+J10,8,GND,Safety SPI and IRQ,PROPOSED
+J10,9,SPI5_MISO,Safety SPI and IRQ,PROPOSED
+J10,10,GND,Safety SPI and IRQ,PROPOSED
+J10,11,NC,Safety SPI and IRQ,PROPOSED
+J10,12,NC,Safety SPI and IRQ,PROPOSED
+J4,1,GND,PHY-side flex to magnetics,PROPOSED
+J4,2,MDI0_P,PHY-side flex to magnetics,PROPOSED
+J4,3,MDI0_N,PHY-side flex to magnetics,PROPOSED
+J4,4,GND,PHY-side flex to magnetics,PROPOSED
+J4,5,MDI1_P,PHY-side flex to magnetics,PROPOSED
+J4,6,MDI1_N,PHY-side flex to magnetics,PROPOSED
+J4,7,GND,PHY-side flex to magnetics,PROPOSED
+J4,8,MDI2_P,PHY-side flex to magnetics,PROPOSED
+J4,9,MDI2_N,PHY-side flex to magnetics,PROPOSED
+J4,10,GND,PHY-side flex to magnetics,PROPOSED
+J4,11,MDI3_P,PHY-side flex to magnetics,PROPOSED
+J4,12,MDI3_N,PHY-side flex to magnetics,PROPOSED
+J4,13,GND,PHY-side flex to magnetics,PROPOSED
+J4,14,GND,PHY-side flex to magnetics,PROPOSED
+J4,15,GND,PHY-side flex to magnetics,PROPOSED
+J5,1,GND,Camera and auxiliary sensors,PROPOSED
+J5,2,CSI_D0_N_F,Camera and auxiliary sensors,PROPOSED
+J5,3,CSI_D0_P_F,Camera and auxiliary sensors,PROPOSED
+J5,4,GND,Camera and auxiliary sensors,PROPOSED
+J5,5,CSI_D1_N_F,Camera and auxiliary sensors,PROPOSED
+J5,6,CSI_D1_P_F,Camera and auxiliary sensors,PROPOSED
+J5,7,GND,Camera and auxiliary sensors,PROPOSED
+J5,8,CSI_CK_N_F,Camera and auxiliary sensors,PROPOSED
+J5,9,CSI_CK_P_F,Camera and auxiliary sensors,PROPOSED
+J5,10,GND,Camera and auxiliary sensors,PROPOSED
+J5,11,TOF_LPN,Camera and auxiliary sensors,PROPOSED
+J5,12,TOF_INT,Camera and auxiliary sensors,PROPOSED
+J5,13,GND,Camera and auxiliary sensors,PROPOSED
+J5,14,IMU_INT1,Camera and auxiliary sensors,PROPOSED
+J5,15,IMU_INT2,Camera and auxiliary sensors,PROPOSED
+J5,16,GND,Camera and auxiliary sensors,PROPOSED
+J5,17,CAM_RST_N,Camera and auxiliary sensors,PROPOSED
+J5,18,CAM_EN,Camera and auxiliary sensors,PROPOSED
+J5,19,GND,Camera and auxiliary sensors,PROPOSED
+J5,20,I2C1_SCL,Camera and auxiliary sensors,PROPOSED
+J5,21,I2C1_SDA,Camera and auxiliary sensors,PROPOSED
+J5,22,CAM_3V3,Camera and auxiliary sensors,PROPOSED
+J5,S1,GND,Camera and auxiliary sensors,PROPOSED
+J5,S2,GND,Camera and auxiliary sensors,PROPOSED
+J6,1,V3V3,Optical indicators,PROPOSED
+J6,2,LED_YELLOW_K,Optical indicators,PROPOSED
+J6,3,LED_RED_K,Optical indicators,PROPOSED
+J6,4,LED_GREEN_K,Optical indicators,PROPOSED
+J7,1,VDD_IO,SWD fixture,PROPOSED
+J7,2,SWDIO,SWD fixture,PROPOSED
+J7,3,GND,SWD fixture,PROPOSED
+J7,4,SWCLK,SWD fixture,PROPOSED
+J7,5,GND,SWD fixture,PROPOSED
+J7,6,NC,SWD fixture,PROPOSED
+J7,7,BOOT0,SWD fixture,PROPOSED
+J7,8,BOOT1,SWD fixture,PROPOSED
+J7,9,GND,SWD fixture,PROPOSED
+J7,10,NRST,SWD fixture,PROPOSED
+J8,1,GND,UART fixture,PROPOSED
+J8,2,UART_TX,UART fixture,PROPOSED
+J8,3,UART_RX,UART fixture,PROPOSED
+J8,4,NC,UART fixture,PROPOSED

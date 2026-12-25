@@ -1,8 +1,18 @@
-# TnK Rev 1 · STM32N657 mainboard placement
+# TnK Rev 1 · STM32N657 Main Board
+
+[Requirements](requirements.md) · [14-sheet schematic](schematic/TNK-Rev1.pdf) · [KiCad source and audit](schematic/README.md) · [Contact schedule](schematic/interfaces.csv) · [Assembly and rear panel](stack/README.md) · [High-speed placement trial](schematic/placement/README.md)
+
+[![The three-board proposal with Main above separate Power and Safety boards](stack/system.png)](stack/interfaces.png)
+
+**Start with the assembly.** Main sits above separate Power and Safety boards. J9 carries regulated 5 V and returns. J10 sends STOP_REQ and SPI directly to Safety, which owns both OSSD pairs, EDM and field inputs. The 1 Gbit/s path exits at J4 to a rear M12 magnetics carrier. The [USB service model](stack/service.png) moves the Ethernet carrier to X = 3–28 mm and keeps the J4 landing at X = 21 mm. With the lid off, lower a slim upward-exit J2 plug and slide it 8 mm toward Main. The [service drawing](stack/usb-service.svg) shows 2.25 mm to the adapter and 0.775 mm to the J10 plug reservation. Check actual connector and cable tolerances. All peer dimensions, pinouts and cable bends remain provisional.
+
+The [editable system drawing](stack/TNK-Rev1-stack.kicad_pcb) uses only drawing layers. The [second Main placement](schematic/placement/TNK-Rev1-buses.kicad_pcb) carries selected airwires for 44 high-speed paths. The [native project](schematic/TNK-Rev1.kicad_pro) has a connected schematic. The [reference comparison](schematic/placement-gaps.csv) explains why neither PCB study can be used as its production layout.
+
+## Baseline Main placement
 
 [KiCad 10](TNK-Rev1.kicad_pcb) · [Five-page review](TNK-Rev1-review.pdf) · [Interactive inspection](views.html) · [Top](top.png) · [Bottom](bottom.png) · [Perspective](angle.png) · [Blender assembly](TNK-Rev1.blend) · [Placement CSV](placement.csv)
 
-**The product assembly uses one internal USB-C and a dedicated 5 V harness.** Main takes power through J9. The Power Board supplies it in the camera. For independent tests, disconnect Power and attach a current-limited bench lead to J9. J2 is a self-powered USB1 HS device interface for service, with VBUS sensing only. Neither USB port feeds the main rail. These are design requirements for the schematic. This six-layer placement has no netlist, routed copper or production release.
+**The product assembly uses one internal USB-C and a dedicated 5 V harness.** Main takes power through J9. The Power Board supplies it in the camera. For independent tests, disconnect Power and attach a current-limited bench lead to J9. J2 is a self-powered USB1 HS device interface for service, with VBUS sensing only. Neither USB port feeds the main rail. See schematic sheets 01, 12 and 13 for implementation. This baseline six-layer placement has no pad nets or routed copper.
 
 ## Changes from [A0](https://github.com/Zk47T/stm32n6/tree/4921233e9d813221f08f31940d7865a806c85ce1/design)
 
@@ -60,7 +70,7 @@ The proposed board lies along **width × depth** in the 100 × 60 × 120 mm *ext
 
 | Interface | Face | Center x, y in mm | Mechanical action |
 |---|---|---|---|
-| J4 · Ethernet | Top | 13, 4 | Exit toward rear M12, y decreasing. Reserve the path in the Power PCB outline or beside it, with no electrical interposer. Confirm flex bend and connector access. |
+| J4 · Ethernet | Top | 13, 4 | Exit toward rear M12, y decreasing. The upper flex spans 10.30 mm to the adapter above the lower PCBs. Confirm flex bend and connector access. |
 | J2 · native USB / J3 · SD | Top | 28, 3.15 / 45.1, 7.55 | Rear service access. USB shell extends 2.1 mm. Check actual card ejection and interference with M12 assembly. |
 | J1 · probe USB | Top | 3.15, 37.55 | DNP. A fitted qualification unit needs 2.1 mm of left shell overhang and service plug clearance. |
 | J7 / J8 · pogo fixture | Top | 11.8, 52.6 / 11.8, 58.4 | H5 at 6.3, 51.5 and H6 at 16.35, 59.9. Support the opposite face. |

@@ -1,0 +1,64 @@
+# Rev 1 Main Board · schematic review
+
+[Open the 14-sheet PDF](TNK-Rev1.pdf) · [KiCad project](TNK-Rev1.kicad_pro) · [Main sheet](TNK-Rev1.kicad_sch) · [System requirements](../requirements.md) · [Three-board assembly](../stack/README.md)
+
+**Use this for circuit and interface review.** The first sheet shows both board connections. Click the sheet boxes in KiCad to open the 13 child sheets. The project includes local symbols, captures 289 component references including seven DNP parts and accounts for all 264 MCU balls. Parts are electrically defined to different levels of detail. Footprint fields are deliberately unassigned pending part and assembly verification. No manufacturing BOM, routed board or safety release exists.
+
+| Sheets | Circuit and implementation decision |
+|---|---|
+| 01 | Main accepts regulated 5 V at J9. J10 carries an independent stop request, SPI5 and signal returns directly to Safety. |
+| 02–03 | DK x16 PSRAM and x8 NOR. Preserve the physical mapping and both flash-select series links. The midpoint pull-up and reset diode matter during boot. |
+| 04–06 | External core converter, MCU supply domains, standby regulators, PWR_ON sequencing, VOS selection and bypass. PF4 controls the 0.81 / 0.89 V core setting. |
+| 07–08 | RTL8211F-CG, twelve RGMII lines, management, CLKOUT, straps, 25 MHz crystal and PHY supplies. J4 ends the Main circuit before isolation. |
+| 09–10 | Two CSI-2 lanes and clock, control and sensor lines, three optical LED sink channels and local indicators. Each external LED needs its own current limiter. |
+| 11 | SDMMC2, ESD, 3.3 V card load switch and separate VDDIO5 selector. Scope the actual select and card sequencing. |
+| 12–14 | Clocks, reset, boot defaults, custom fixture, internal USB HS with GPIO presence detector and unused MCU balls. |
+
+## Connect the three boards
+
+The [contact schedule](interfaces.csv) follows Main's local identifiers. It is a **proposal for the two peer designers**. Do not crimp, energize or order cables until each side has a confirmed mating-face drawing. J5 includes S1 and S2. The two J9 mechanical latches are excluded from the signal schedule.
+
+| Main end | Peer and function | What to settle for the demo |
+|---|---|---|
+| J9 A1–A3, B1–B3 | Power supplies three parallel 5 V contacts and three returns. Use one keyed, latched cable. | [Harwin G125-MS10605L1P](https://www.harwin.com/products/G125-MS10605L1P) proposed at both ends with a female-to-female harness. A/B are geometric rows. Check crimp polarity, heat, drop and current sharing. Use a current-limited J9 bench supply with Power disconnected. |
+| J10.1 | PD6 → dedicated interrupt on TMS570 Safety. | Safety must define the asserted state, default receiver bias, broken-wire response and startup inhibit. No OSSD load, test pulse or field wiring on this pin. |
+| J10.3, .5, .7, .9 | PA3 NSS, PE15 SCK, PG2 MOSI, PH8 MISO, in order. Main is the proposed SPI5 controller. | Agree SPI mode/rate, reset state, CRC, packet sequence, heartbeat and timeout. Confirm off-state limits, source damping and interrupt priority with Firmware. |
+| J10.2, .4, .6, .8, .10 | Ground returns, common-reference bench proposal. Pins 11 and 12 remain open. | If the Safety supply requires isolation, replace the direct interface and returns with an appropriately qualified isolation design. Verify unpowered behavior before mating. |
+| J4.2/3, .5/6, .8/9, .11/12 | Four MDI pairs 0–3 in P/N order. Other J4 positions are Main reference conductors. | Qualify the entire 100 Ω differential flex and connector path. Use one isolation stage on the proposed rear X-coded M12 carrier. Keep panel shield and line-side termination distinct from Main ground. |
+
+PWR_ON controls local rails. No synchronized clock between Main and Power is assumed. Establish an input ramp and power-loss contract. If Power must warn Main before shutdown, agree a separate interface and measured hold-up budget. No spare wire in the proposed J9 harness exists for a power-good signal. A flex can carry power if its copper, contacts, temperature rise and fault protection are rated for the load. The J9 cable is easier to validate while current and board spacing are open.
+
+## What the reference checks established
+
+- The [MCU ledger](data/mcu.csv) joins ST DS14791 Rev 12 to the supplied MB1939 and MB1940 C-02 production data. [Notes and decisions](data/mcu-notes.md) include the external SMPS connection, SPI5 alternate functions and mandatory floating B4 and C4. [The Rev 1 comparison](pin-review.csv) adds the actual exported MCU net for each ball.
+- The [DK device ledger](data/peripherals.csv) covers 89 memory and PHY terminals. [Reference circuit notes](data/peripherals.md) explain the strap values, polarities, delay assumptions and reference designators. The [DK](https://www.st.com/en/evaluation-tools/stm32n6570-dk.html) provides the x16 RAM and Gigabit mapping. The [Nucleo](https://www.st.com/en/evaluation-tools/nucleo-n657x0-q.html) has a smaller NOR, no fitted x16 RAM and an RMII 10/100 PHY. Its PF4 is MDIO. Reusing that assignment here conflicts with VOS.
+- [AN5967 Rev 7, tables 5–6](https://www.st.com/resource/en/application_note/an5967-getting-started-with-hardware-development-for-stm32n6-mcus-stmicroelectronics.pdf#page=13) governs unused internal SMPS pins. G2 and J1–J6 form one floating node. The chosen USB device path uses discrete Rd and a proposed inverted PA9 GPIO presence detector. Review [ST AN4879 on VBUS sensing](https://www.st.com/content/st_com/en/technical-documents/an4879-introduction-to-usb-hardware-and-pcb-guidelines-using-stm32-mcus-stmicroelectronics_asset/chunk-003-topic-an4879-vbus-sensing-detection.html) and the N6 implementation before enabling attach. J2 provides no system power.
+
+## Review of the updated circuit
+
+- **J2 has no run-power path.** The separate VBUS sense path goes through R474 to Q5. PA9 reads the inverted result. [ST ES0620 §2.15.1](https://www.st.com/resource/en/errata_sheet/es0620-stm32n6xxxx-device-errata-stmicroelectronics.pdf#page=28) describes why the two dedicated VBUS balls cannot provide this detection. Leave B4 and C4 floating. Confirm attach and detach thresholds with the selected Q5 across supply and temperature limits, including when Main is unpowered. Test the intended recovery firmware independently.
+- **Connector protection on sheet 13.** Place the [ESDA7P120-1U1M](https://www.st.com/resource/en/datasheet/esda7p120-1u1m.pdf#page=4) at D8 with pin 1 on VBUS and pin 2 on return. D9 and D10 use separate bidirectional [ESDZV5-1BF4](https://www.st.com/resource/en/datasheet/esdzv5-1bf4.pdf#page=2) clamps on CC1 and CC2 beside independent 5.1 kΩ Rd resistors. Verify that each steady CC level stays below the minimum 4 V holding voltage. F2 remains on D+ and D−. Confirm actual footprints, ground paths, clamping and IEC testing. This is a fixed 5 V service device with no PD negotiation. These parts do not provide sustained overvoltage protection.
+- **U8 requires validation before release.** R414 sets LCON low for 0.5 A. The [LD56100 datasheet, tables 2 and 5 and §6.4](https://www.st.com/resource/en/datasheet/ld56100.pdf#page=7) gives a 1–22 µF output capacitor range. C444 alone is 10 µF. The exported netlist shows 12.1 µF on the base rail, 9.6 µF at the RAM and 14.4 µF at the NOR through fitted links. That totals 36.1 µF nominal, or 36.3 µF with SD_IO selected. The small-signal load seen by the regulator depends on DC bias, frequency, path impedance and ESR. Check it with the part vendor, then scope cold start, step response, shutdown and hot operation with the actual capacitors. The pass element dissipates approximately 0.75 W at 3.3 V in, 1.8 V out and 0.5 A. Keep the DK bypass network pending that review. A rail or component change requires another load and stability check.
+- **Startup and power loss at J9.** [AN5967 §§3.5.1–3.5.3 and 3.9](https://www.st.com/resource/en/application_note/an5967-getting-started-with-hardware-development-for-stm32n6-mcus-stmicroelectronics.pdf#page=9) requires coordinated sequencing. Verify VDD and VDDA18AON at the MCU, including the 250 µs threshold timing and the 50 mV limit on AON exceeding VDD above 0.6 V. On shutdown, actively discharge the auxiliary domains below 0.6 V while the main group remains in specification. Record abrupt 5 V loss and brownout with J2 and J10 attached and removed. The draft has no proven hold-up or shutdown control. Resolve this with Power before release. With the external core supply, Firmware must clear PWR_CR1.SDEN as early as specified by ST.
+- **Reset and recovery.** The NOR has an NRST diode. The PSRAM lacks a dedicated reset pin. Verify firmware reinitialization on warm reset and test a controlled power cycle. [AN5967 §13, pp. 44–45](https://www.st.com/resource/en/application_note/an5967-getting-started-with-hardware-development-for-stm32n6-mcus-stmicroelectronics.pdf#page=44) discusses removing external memory power for more than 1 ms where RESET# is absent. Confirm actual discharge at both devices. Test card power cycling after UHS-I reset or standby. TP17 needs an external pull-up for core PG readout.
+
+## Open items before hardware
+
+1. **Main power.** This draft assumes a protected, current-limited input. Close the U11 protection and inrush design, supervisor, watchdog, tolerances, startup and discharge, current budget, thermal margin and feedback routing. Check all regulator and diode land assignments against the ordered packages. Recalculate bypass for DC bias, especially the 0201 core trial. Power flags declare the intended sources to ERC at the connector, filter, inductor and switch outputs.
+2. **Safety.** Safety owns both OSSD pairs, EDM and four inputs. Prove OFF with absent Main, reboot, lost power, open or shorted cable, stuck request, missing heartbeat, stale counter and corrupted data on an isolated test bench with loads simulated. Verify independent diagnostics and restart authorization. Measure worst-case decision-to-IRQ latency under load. The slide's sub-100 µs event target cannot establish overall stopping time or a safety rating.
+3. **Ethernet and optics.** The rear carrier magnetics, center taps, shield, surge and ESD circuits need their own drawing. Check industrial PHY grade, isolation, delay readback, link error rate and EMC. J5 follows the DK 22-way interface. Confirm the exact IMX335 adapter, MCLK, voltage translation, camera rail current, sensor addresses, LPn and interrupt levels. Verify LED current, optical safety and glare. Do not plug a bare sensor into J5.
+4. **Service.** The client brief retains STLINK-V3EC onboard. This one-port product proposal omits the probe circuit pending agreement and leaves switches unpopulated. Validate the J7/J8 fixture, both USB orientations, ESD, VBUS attach and detach, power-off leakage, mixed use of USB1 with USB2 unused, provisioning and authorized recovery before restricting debug. Use the [upward-exit service lead](../stack/usb-service.svg) through the open lid. Keep Ethernet installed. Confirm the 0.775 mm J10 clearance with actual hardware.
+5. **PCB.** [Placement comparison](placement-gaps.csv) checks the original 454-footprint study. Only 34 references have the same sets of pad IDs. Many placeholders have no pads. J2 has neutral IDs and J10 has extra mechanical tabs. Compare package pin 1, exposed pads, duplicate grounds, stencil, copper, paste and assembly data before associating footprints. The [bus placement study](placement/README.md) separately trials 44 paths. Do not run Update PCB from Schematic on either trial. Neither is a synchronized PCB.
+
+## Reproduce the review
+
+Run from the repository root with KiCad 10, its Python bindings, Python 3 and Poppler. [Review results and file hashes](review.txt) cover the native schematic, ledgers, review scripts, PDF and baseline placement. The visual checks use rendered SVG strokes. They screen text against other text and straight geometry. They cannot detect every overlap or validate an electrical design.
+
+```sh
+python3 design/schematic/review.py
+kicad-cli sch export netlist --format kicadxml -o /tmp/tnk-rev1.xml design/schematic/TNK-Rev1.kicad_sch
+python3 design/schematic/verify.py /tmp/tnk-rev1.xml
+python3 design/schematic/src/build.py "$(mktemp -d)"
+```
+
+The last command reconstructs the starting sheets, local symbol library and proposed contacts in a new directory. KiCad edits do not flow back into the generator. Keep the native project together and compare regenerated files before replacing any drawing. After edits, inspect the circuit, pin checks and PDF again. Use `review.py --refresh` to replace the derived PDF, tables and review hashes. The local KiCad 10.0.6 Python bindings emit three PROPERTY_ENUM initialization diagnostics on import. Native CLI checks and the separate loaded-board assertions complete successfully.

@@ -1,0 +1,4 @@
+bus,signals,current_crossings,candidate_crossings,current_sum_mm,candidate_sum_mm,current_max_mm,candidate_max_mm
+PSRAM,20,146,30,308.588,298.060,21.295,18.434
+NOR,11,70,5,170.017,165.439,18.246,17.469
+RGMII + CLKOUT,13,66,22,400.016,392.052,38.513,36.665

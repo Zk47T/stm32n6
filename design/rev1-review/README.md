@@ -1,5 +1,9 @@
 # Rev 1 product review · Power and service access
 
+[Provisional three-board stack](../stack/README.md) · [Rev 1 circuit](../schematic/README.md) · [J4–J10 assignments](../schematic/interfaces.csv)
+
+The demo uses a flexible locking harness and a proposed 32.8 mm Main-to-Power face gap. J9 wire exits have only 2 mm axial straight at each end. The separate J10 link runs directly to Safety. The [J2 insertion study](../stack/usb-service.svg) now keeps the rear network adapter installed. Use a lid-off, upward-exit service tool. Its 11.5 × 6 × 14 mm overmold has a nominal 0.775 mm side gap to J10. Verify actual housings and tolerances. The assembly models are provisional.
+
 ## Decisions for Power, Mechanical and Firmware
 
 Supply Main through J9 only. Use a short locking harness while the board spacing is open. Put no USB opening in the enclosure. Use an external probe and a keyed pogo fixture in manufacturing. Retain an internal native USB recovery option on the first build.
@@ -47,7 +51,7 @@ Use three MAIN_5V contacts and three MAIN_RETURN contacts as a **candidate** wit
 
 The [Harwin drawing and product notes](https://www.harwin.com/products/G125-MS10605L1P) allow the through-board barbs to be soldered. This study uses isolated solderable hold-downs MP1 and MP2. At x = 61.5 and 66.5 mm, y = 8.7 mm, the two **finished 1.00 × 1.90 mm plated slots** have proposed 1.30 × 2.20 mm outer lands. That gives a nominal 0.15 mm annular ring and 0.262 mm minimum clearance to the nearest J9 signal land. The top-side copper clears R148 by 2.025 mm. Confirm the finished slot tolerance, plating allowance, annular ring, retention, solder process and approximately 0.6 mm of top protrusion with Harwin and the fabricator. A nonplated version of the same slots failed the default 0.50 mm KiCad copper-to-edge check at 0.412 mm. Re-evaluate the footprint if plating is rejected.
 
-The [Harwin mating profiles](https://content.harwin.com/asset/5d20620f-f6cb-40db-94f8-96acb8c7e178/PC-GECKOWLMATE-Catalog-page-Gecko-with-Latches-Mating-Profiles.pdf) show **8.05 mm maximum to the cable housing before wire bend**. Model both plugs. Offset the boards, provide a cutout or adjust spacing so a cable can exit without pinching. A 7.31 mm nominal face gap applies only to the proposed direct board pair. The Rev 1 assembly uses the harness. No complete Power PCB or enclosure model was available to verify the stack.
+The [Harwin mating profiles](https://content.harwin.com/asset/5d20620f-f6cb-40db-94f8-96acb8c7e178/PC-GECKOWLMATE-Catalog-page-Gecko-with-Latches-Mating-Profiles.pdf) show **8.05 mm maximum to the cable housing before wire bend**. Model both plugs. Offset the boards, provide a cutout or adjust spacing so a cable can exit without pinching. A 7.31 mm nominal face gap applies only to the proposed direct board pair. The Rev 1 assembly uses the harness. The proposed assembly uses provisional Power and enclosure envelopes. Obtain the actual models for final checks.
 
 **J10 now exits horizontally.** The [JST GH SM12B-GHS-TB](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf#page=3) side-entry candidate at (43.75, 3.5) mm replaces the vertical Safety header. Its 4.25 mm bare height and rear-facing exit keep the wires out of the vertical gap. The straight path to the board edge clears J2-S3 by 2.001 mm. Verify the mating housing, retention, strain relief and clearance below the microSD card and around the M12 hardware. TP8–TP13 sit at y = 11.6 mm.
 

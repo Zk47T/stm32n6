@@ -1,0 +1,63 @@
+{
+  "units": "mm",
+  "datum": "Outer left/rear/floor in the Main top view. +X right, +Y toward the lens, +Z toward the lid.",
+  "status": "Packaging proposal only. Only the Main board geometry is defined by the current placement.",
+  "case": {"xyz": [100, 120, 60], "wall_assumption": 2},
+  "boxes_xyz_min_max": {
+    "main": [[8, 28, 39.4], [84, 90, 41]],
+    "safety": [[6, 25, 9], [63, 91, 10.6]],
+    "power": [[66, 25, 5], [94, 91, 6.6]],
+    "ethernet_adapter": [[3, 17, 24], [28, 18.6, 53]],
+    "optics_carrier": [[21, 96, 10], [79, 97.6, 50]]
+  },
+  "panel_reservations_xz": {
+    "ethernet": [15.5, 39],
+    "power_and_io_in": [81, 17],
+    "io_out": [81, 43]
+  },
+  "panel_reservation_diameter": 24,
+  "lens_axis_xz": [50, 30],
+  "main_mount_centers_xy": [[11.6, 31.6], [80.4, 31.6], [11.6, 86.4], [80.4, 86.4]],
+  "ledge_x": [[2, 14.7], [77.4, 98]],
+  "ledge_y": [[27, 36], [82, 91]],
+  "ledge_z": [31, 32.4],
+  "post_radius": 2.5,
+  "j2_service": {
+    "axis_xz": [36, 42.57],
+    "face_y": 25.9,
+    "body_whd": [11.5, 6, 14],
+    "insertion_travel": 8,
+    "cable_diameter": 5,
+    "exit_y_seated": 16.9,
+    "comparison_width": 14,
+    "adapter_socket_width": 11.7,
+    "access": "Lid removed. Drop in an upward-exit service lead and slide toward Main. Ethernet remains fitted."
+  },
+  "j9": {
+    "x": 72,
+    "upper_y": 36.7,
+    "lower_y": 66.7,
+    "mated_exit_height_max": 8.05,
+    "bend_radius_trial": 6.35,
+    "straight_at_each_exit": 2.0,
+    "access_xy": [[67, 32.2], [77, 40.2]]
+  },
+  "j10": {
+    "x": 51.75,
+    "upper_yz": [28.8, 37.275],
+    "lower_yz": [25.8, 12.725],
+    "tangent_y": 18,
+    "bend_radius_trial": 9,
+    "bundle_width_trial": 18,
+    "bundle_thickness_trial": 2.5
+  },
+  "concept_lines_xyz": {
+    "power_to_safety": [[72, 78, 10], [58, 78, 14]],
+    "ethernet_mdi": [[21, 28.9, 42.25], [21, 18.6, 42.25]],
+    "csi": [[38.6, 88.93, 42.2], [38.6, 96, 42.2]],
+    "led": [[54.4, 85.8, 48.3], [54.4, 96, 47]],
+    "field_in_to_power": [[81, 16, 17], [86, 30, 10]],
+    "field_io_in_to_safety": [[81, 16, 17], [88, 34, 15], [86, 51, 14], [58, 51, 14]],
+    "field_io_out_to_safety": [[81, 16, 43], [70, 21, 30], [62, 32, 20], [58, 42, 15]]
+  }
+}

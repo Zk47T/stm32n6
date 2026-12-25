@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188">
+<title>Where the harnesses go</title>
+<rect x="0" y="0" width="1680" height="1188" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="56" y="43" text-anchor="start" font-family="Lato, sans-serif" font-size="18" font-weight="700" fill="#11685e">TnK    /    STM32N657       •       REV 1</text>
+<text x="1624" y="43" text-anchor="end" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#506774">PACKAGING STUDY      /      02 OF 02</text>
+<polyline points="56,60 1624,60" fill="none" stroke="#c4d1d5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="112" text-anchor="start" font-family="Lato, sans-serif" font-size="40" font-weight="700" fill="#122d3a">Where the harnesses go</text>
+<text x="56" y="147" text-anchor="start" font-family="Lato, sans-serif" font-size="20" font-weight="400" fill="#506774">Main receives 5 V at J9. Safety has its own supply and owns the field I/O. Solid paths show power or internal signals. Dashed red paths show proposed I/O.</text>
+<polyline points="56,1119 1624,1119" fill="none" stroke="#c4d1d5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="1153" text-anchor="start" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#506774">A3   /   mm     •     X right, Y toward optics, Z up     •     Outer case datum at left, rear and floor</text>
+<text x="1624" y="1153" text-anchor="end" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#9d5316">PROPOSAL ONLY     /     DO NOT FABRICATE</text>
+<text x="56" y="201" text-anchor="start" font-family="Lato, sans-serif" font-size="18" font-weight="700" fill="#11685e">04</text>
+<text x="102" y="201" text-anchor="start" font-family="Lato, sans-serif" font-size="23" font-weight="700" fill="#122d3a">Lower tier    /    Main lifted</text>
+<rect x="112" y="268" width="630" height="756" rx="5" fill="#edf3f5" stroke="#122d3a" stroke-width="2.3"/>
+<rect x="124.6" y="280.6" width="604.8" height="730.8" rx="2" fill="#ffffff" stroke="#9db0b8" stroke-width="1.4"/>
+<polyline points="112,268 112,245" fill="none" stroke="#c4d1d5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="108,250 116,240" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="742,268 742,245" fill="none" stroke="#c4d1d5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="738,250 746,240" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="112,245 742,245" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="427" y="238" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f">100</text>
+<polyline points="112,268 82,268" fill="none" stroke="#c4d1d5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78,273 86,263" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="112,1024 82,1024" fill="none" stroke="#c4d1d5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="78,1029 86,1019" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82,268 82,1024" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="646" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f" transform="rotate(-90 74 646)">120</text>
+<rect x="134.05" y="268" width="151.2" height="100.8" rx="2" fill="#dfedf7" stroke="#216393" stroke-width="1.5"/>
+<rect x="546.7" y="268" width="151.2" height="100.8" rx="2" fill="#edf3f5" stroke="#58717f" stroke-width="1.5"/>
+<text x="209.65" y="316.79" text-anchor="middle" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#216393">M12-X</text>
+<text x="209.65" y="339.4" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#216393">1 Gb/s</text>
+<text x="622.3" y="316.79" text-anchor="middle" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#2b434f">M12 × 2</text>
+<text x="622.3" y="339.4" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#2b434f">IN  /  OUT</text>
+<text x="427" y="308.25" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#506774">REAR</text>
+<rect x="130.9" y="375.1" width="157.5" height="10.08" rx="2" fill="#dfedf7" stroke="#216393" stroke-width="2.2"/>
+<rect x="244.3" y="872.8" width="365.4" height="10.08" rx="2" fill="#dcefe9" stroke="#11685e" stroke-width="2.2"/>
+<rect x="357.7" y="882.88" width="138.6" height="113.4" rx="2" fill="#edf3f5" stroke="#58717f" stroke-width="1.5"/>
+<polyline points="357.7,904.3 496.3,904.3" fill="none" stroke="#58717f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357.7,916.9 496.3,916.9" fill="none" stroke="#58717f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357.7,929.5 496.3,929.5" fill="none" stroke="#58717f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357.7,973.6 496.3,973.6" fill="none" stroke="#58717f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357.7,986.2 496.3,986.2" fill="none" stroke="#58717f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="427" y="958.06" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#122d3a">LENS</text>
+<text x="549.22" y="865.1" text-anchor="middle" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#11685e">OPTICS CARRIER</text>
+<rect x="149.8" y="425.5" width="359.1" height="415.8" rx="2" fill="#eee5f4" stroke="#6b4981" stroke-width="2.2"/>
+<rect x="527.8" y="425.5" width="176.4" height="415.8" rx="2" fill="#fcebd8" stroke="#9d5316" stroke-width="2.2"/>
+<rect x="162.4" y="444.4" width="478.8" height="390.6" rx="2" fill="none" stroke="#11685e" stroke-width="2.2" stroke-dasharray="8 6"/>
+<circle cx="185.08" cy="467.08" r="19.53" fill="#ffffff" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="185.08" cy="467.08" r="8.505" fill="#edf3f5" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="618.52" cy="467.08" r="19.53" fill="#ffffff" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="618.52" cy="467.08" r="8.505" fill="#edf3f5" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="185.08" cy="812.32" r="19.53" fill="#ffffff" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="185.08" cy="812.32" r="8.505" fill="#edf3f5" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="618.52" cy="812.32" r="19.53" fill="#ffffff" stroke="#11685e" stroke-width="1.2"/>
+<circle cx="618.52" cy="812.32" r="8.505" fill="#edf3f5" stroke="#11685e" stroke-width="1.2"/>
+<polyline points="622.3,368.8 666.4,482.2 653.8,589.3 477.4,589.3" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="622.3,368.8 666.4,482.2 653.8,589.3 477.4,589.3" fill="none" stroke="#8d4551" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<circle cx="477.4" cy="589.3" r="5" fill="#8d4551" stroke="#ffffff" stroke-width="1.3"/>
+<polyline points="622.3,368.8 553,400.3 502.6,469.6 477.4,532.6" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="622.3,368.8 553,400.3 502.6,469.6 477.4,532.6" fill="none" stroke="#8d4551" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<circle cx="477.4" cy="532.6" r="5" fill="#8d4551" stroke="#ffffff" stroke-width="1.3"/>
+<polyline points="622.3,368.8 653.8,457" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="622.3,368.8 653.8,457" fill="none" stroke="#9d5316" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653.8" cy="457" r="5" fill="#9d5316" stroke="#ffffff" stroke-width="1.3"/>
+<polyline points="565.6,759.4 477.4,759.4" fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="565.6,759.4 477.4,759.4" fill="none" stroke="#9d5316" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="477.4" cy="759.4" r="5" fill="#9d5316" stroke="#ffffff" stroke-width="1.3"/>
+<rect x="534.1" y="470.86" width="63" height="50.4" rx="2" fill="none" stroke="#9d5316" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polyline points="565.6,499.21 565.6,688.21" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="565.6,499.21 565.6,688.21" fill="none" stroke="#9d5316" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="541.345" y="479.68" width="48.51" height="39.06" rx="2" fill="#9d5316" stroke="none" stroke-width="1.5"/>
+<rect x="541.345" y="668.68" width="48.51" height="39.06" rx="2" fill="#9d5316" stroke="none" stroke-width="1.5"/>
+<text x="565.6" y="504.11" text-anchor="middle" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#ffffff">J9</text>
+<text x="565.6" y="692.76" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#ffffff">5 V</text>
+<polyline points="393.925,324.7 393.925,450.7" fill="none" stroke="#6b4981" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="409.675,324.7 409.675,450.7" fill="none" stroke="#6b4981" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="425.425,324.7 425.425,450.7" fill="none" stroke="#6b4981" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.625,324.7 450.625,450.7" fill="none" stroke="#6b4981" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="466.375,324.7 466.375,450.7" fill="none" stroke="#6b4981" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="482.125,324.7 482.125,450.7" fill="none" stroke="#6b4981" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="379.907" y="430.54" width="116.235" height="34.02" rx="2" fill="#6b4981" stroke="none" stroke-width="1.5"/>
+<text x="438.025" y="452.45" text-anchor="middle" font-family="Lato, sans-serif" font-size="14" font-weight="700" fill="#ffffff">SAFETY</text>
+<text x="349.195" y="380.35" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#6b4981">J10</text>
+<polyline points="367.15,375.1 393.925,375.1" fill="none" stroke="#6b4981" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="316.75" y="565.85" text-anchor="middle" font-family="Lato, sans-serif" font-size="23" font-weight="700" fill="#6b4981">SAFETY</text>
+<text x="316.75" y="595.6" text-anchor="middle" font-family="Lato, sans-serif" font-size="18" font-weight="700" fill="#6b4981">57 × 66</text>
+<text x="316.75" y="645.65" text-anchor="middle" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#6b4981">TMS570LS3137</text>
+<text x="316.75" y="673.02" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#6b4981">OSSD  /  EDM  /  inputs</text>
+<text x="613.795" y="653.07" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#9d5316">POWER</text>
+<text x="613.795" y="676.38" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#9d5316">28 × 66</text>
+<text x="357.7" y="765" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#9d5316">Separate Safety supply</text>
+<text x="332.5" y="821.35" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#11685e">Main projection</text>
+<text x="209.65" y="404.85" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#216393">Adapter</text>
+<polyline points="158.4,1061 166.4,1051" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="637.2,1061 645.2,1051" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="162.4,1056 641.2,1056" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="401.8" y="1049" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f">Main 76</text>
+<polyline points="769,449.4 777,439.4" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="769,840 777,830" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="773,444.4 773,835" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="765" y="639.7" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f" transform="rotate(-90 765 639.7)">Main 62</text>
+<text x="112" y="1088" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">Lower tier and rear ports are proposed envelopes.</text>
+<text x="850" y="201" text-anchor="start" font-family="Lato, sans-serif" font-size="18" font-weight="700" fill="#11685e">05</text>
+<text x="896" y="201" text-anchor="start" font-family="Lato, sans-serif" font-size="23" font-weight="700" fill="#122d3a">J9 power harness    /    X = 72</text>
+<rect x="864" y="284.8" width="403.2" height="13.44" rx="0" fill="#11685e" stroke="none" stroke-width="1.5"/>
+<rect x="864" y="573.76" width="403.2" height="13.44" rx="0" fill="#9d5316" stroke="none" stroke-width="1.5"/>
+<rect x="911.04" y="298.24" width="52.08" height="67.62" rx="0" fill="#9d5316" stroke="none" stroke-width="1.5"/>
+<rect x="1163.04" y="506.14" width="52.08" height="67.62" rx="0" fill="#9d5316" stroke="none" stroke-width="1.5"/>
+<polyline points="937.08,365.86 937.08,382.66 937.194,386.149 937.536,389.622 938.105,393.066 938.898,396.465 939.911,399.806 941.14,403.072 942.581,406.252 944.226,409.33 946.069,412.294 948.103,415.131 950.317,417.83 952.703,420.377 955.25,422.763 957.949,424.977 960.786,427.011 963.75,428.854 966.828,430.499 970.008,431.94 973.274,433.169 976.615,434.182 980.014,434.975 983.458,435.544 986.931,435.886 990.42,436 1135.74,436 1139.229,436.114 1142.702,436.456 1146.146,437.025 1149.545,437.818 1152.886,438.831 1156.152,440.06 1159.332,441.501 1162.41,443.146 1165.374,444.989 1168.211,447.023 1170.91,449.237 1173.457,451.623 1175.843,454.17 1178.057,456.869 1180.091,459.706 1181.934,462.67 1183.579,465.748 1185.02,468.928 1186.249,472.194 1187.262,475.535 1188.055,478.934 1188.624,482.378 1188.966,485.851 1189.08,489.34 1189.08,506.14" fill="none" stroke="#fcebd8" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="937.08,365.86 937.08,382.66 937.194,386.149 937.536,389.622 938.105,393.066 938.898,396.465 939.911,399.806 941.14,403.072 942.581,406.252 944.226,409.33 946.069,412.294 948.103,415.131 950.317,417.83 952.703,420.377 955.25,422.763 957.949,424.977 960.786,427.011 963.75,428.854 966.828,430.499 970.008,431.94 973.274,433.169 976.615,434.182 980.014,434.975 983.458,435.544 986.931,435.886 990.42,436 1135.74,436 1139.229,436.114 1142.702,436.456 1146.146,437.025 1149.545,437.818 1152.886,438.831 1156.152,440.06 1159.332,441.501 1162.41,443.146 1165.374,444.989 1168.211,447.023 1170.91,449.237 1173.457,451.623 1175.843,454.17 1178.057,456.869 1180.091,459.706 1181.934,462.67 1183.579,465.748 1185.02,468.928 1186.249,472.194 1187.262,475.535 1188.055,478.934 1188.624,482.378 1188.966,485.851 1189.08,489.34 1189.08,506.14" fill="none" stroke="#9d5316" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1116" y="331.9" text-anchor="middle" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#11685e">Main underside</text>
+<text x="981.6" y="547.78" text-anchor="middle" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#9d5316">Power top</text>
+<polyline points="933.08,624.6 941.08,614.6" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1185.08,624.6 1193.08,614.6" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="937.08,619.6 1189.08,619.6" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1063.08" y="612.6" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f">30.0 offset</text>
+<polyline points="1215.12,365.86 1233.6,365.86" fill="none" stroke="#c4d1d5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1229.6,370.86 1237.6,360.86" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1215.12,506.14 1233.6,506.14" fill="none" stroke="#c4d1d5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1229.6,511.14 1237.6,501.14" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1233.6,365.86 1233.6,506.14" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1225.6" y="436" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f" transform="rotate(-90 1225.6 436)">16.7</text>
+<text x="939.6" y="458.98" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#9d5316">R6.35</text>
+<text x="1082.4" y="482.5" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#9d5316">17.3 straight</text>
+<text x="1301" y="287" text-anchor="start" font-family="Lato, sans-serif" font-size="20" font-weight="700" fill="#9d5316">Power sits 4 mm lower</text>
+<text x="1301" y="323" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">32.8 mm face gap, less two</text>
+<text x="1301" y="347" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">8.05 mm housings, leaves</text>
+<text x="1301" y="371" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">16.7 mm between wire exits.</text>
+<text x="1301" y="415" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">Each end has a 2 mm straight</text>
+<text x="1301" y="439" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">before its R6.35 bend. Confirm</text>
+<text x="1301" y="463" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">crimp relief and wire radius. Allow</text>
+<text x="1301" y="487" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">3 mm standoffs below Power.</text>
+<text x="1301" y="536" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#122d3a">41.25 mm outside housings</text>
+<text x="1301" y="564" text-anchor="start" font-family="Lato, sans-serif" font-size="16" font-weight="400" fill="#506774">Confirm cut length with supplier.</text>
+<polyline points="850,632 1624,632" fill="none" stroke="#c4d1d5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="666" text-anchor="start" font-family="Lato, sans-serif" font-size="18" font-weight="700" fill="#11685e">06</text>
+<text x="896" y="666" text-anchor="start" font-family="Lato, sans-serif" font-size="23" font-weight="700" fill="#122d3a">J10 Safety loop    /    X = 51.75</text>
+<rect x="864" y="691" width="17.8" height="320.4" rx="0" fill="#edf3f5" stroke="none" stroke-width="1.5"/>
+<rect x="1113.2" y="708.8" width="142.4" height="14.24" rx="0" fill="#11685e" stroke="none" stroke-width="1.5"/>
+<rect x="1086.5" y="979.36" width="169.1" height="14.24" rx="0" fill="#6b4981" stroke="none" stroke-width="1.5"/>
+<rect x="1120.32" y="723.04" width="48.06" height="37.825" rx="0" fill="#6b4981" stroke="none" stroke-width="1.5"/>
+<rect x="1093.62" y="941.535" width="48.06" height="37.825" rx="0" fill="#6b4981" stroke="none" stroke-width="1.5"/>
+<rect x="1114.535" y="691" width="131.72" height="17.8" rx="0" fill="#2b434f" stroke="none" stroke-width="1.5"/>
+<polyline points="1120.32,741.952 1024.2,741.952 1018.961,742.124 1013.745,742.638 1008.573,743.492 1003.469,744.682 998.453,746.203 993.547,748.05 988.773,750.213 984.15,752.684 979.699,755.452 975.438,758.505 971.386,761.83 967.561,765.413 963.978,769.239 960.652,773.291 957.599,777.551 954.831,782.003 952.36,786.625 950.197,791.4 948.351,796.305 946.829,801.321 945.639,806.426 944.785,811.597 944.272,816.814 944.1,822.053 944.1,880.347 944.272,885.586 944.785,890.803 945.639,895.974 946.829,901.079 948.351,906.095 950.197,911 952.36,915.775 954.831,920.398 957.599,924.849 960.652,929.109 963.978,933.161 967.561,936.987 971.386,940.57 975.438,943.895 979.699,946.948 984.15,949.716 988.773,952.187 993.547,954.35 998.453,956.197 1003.469,957.718 1008.573,958.908 1013.745,959.762 1018.961,960.276 1024.2,960.447 1093.62,960.447" fill="none" stroke="#eee5f4" stroke-width="22.25" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1120.32,741.952 1024.2,741.952 1018.961,742.124 1013.745,742.638 1008.573,743.492 1003.469,744.682 998.453,746.203 993.547,748.05 988.773,750.213 984.15,752.684 979.699,755.452 975.438,758.505 971.386,761.83 967.561,765.413 963.978,769.239 960.652,773.291 957.599,777.551 954.831,782.003 952.36,786.625 950.197,791.4 948.351,796.305 946.829,801.321 945.639,806.426 944.785,811.597 944.272,816.814 944.1,822.053 944.1,880.347 944.272,885.586 944.785,890.803 945.639,895.974 946.829,901.079 948.351,906.095 950.197,911 952.36,915.775 954.831,920.398 957.599,924.849 960.652,929.109 963.978,933.161 967.561,936.987 971.386,940.57 975.438,943.895 979.699,946.948 984.15,949.716 988.773,952.187 993.547,954.35 998.453,956.197 1003.469,957.718 1008.573,958.908 1013.745,959.762 1018.961,960.276 1024.2,960.447 1093.62,960.447" fill="none" stroke="#6b4981" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1060.69" y="706.18" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#2b434f">J3 microSD</text>
+<polyline points="1100.74,701.68 1114.535,701.68" fill="none" stroke="#2b434f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1202.2" y="784.8" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#11685e">Main</text>
+<text x="1193.3" y="936.1" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#6b4981">Safety</text>
+<text x="1015.3" y="811.2" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#6b4981">R9</text>
+<text x="1015.3" y="900.2" text-anchor="middle" font-family="Lato, sans-serif" font-size="15" font-weight="700" fill="#6b4981">R9</text>
+<polyline points="1091.4,746.952 1099.4,736.952" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1091.4,965.447 1099.4,955.447" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1095.4,741.952 1095.4,960.447" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1087.4" y="851.2" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f" transform="rotate(-90 1087.4 851.2)">24.55</text>
+<polyline points="877.8,1025.5 885.8,1015.5" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="928.975,1025.5 936.975,1015.5" fill="none" stroke="#58717f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="881.8,1020.5 932.975,1020.5" fill="none" stroke="#58717f" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907.388" y="1013.5" text-anchor="middle" font-family="Lato, sans-serif" font-size="16" font-weight="700" fill="#58717f">5.75</text>
+<text x="1301" y="702" text-anchor="start" font-family="Lato, sans-serif" font-size="20" font-weight="700" fill="#6b4981">Rear-facing harness</text>
+<text x="1301" y="739" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">Side-entry JST GH headers align</text>
+<text x="1301" y="763" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">on X = 51.75. Allow 18 × 2.5 mm</text>
+<text x="1301" y="787" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">for the illustrative wire bundle.</text>
+<text x="1301" y="831" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">Check both plugs, latches and</text>
+<text x="1301" y="855" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">pull relief at the tangent points.</text>
+<text x="1301" y="879" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">Load the card and mate the cable</text>
+<text x="1301" y="903" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="400" fill="#506774">before fitting the rear panel.</text>
+<text x="1301" y="953" text-anchor="start" font-family="Lato, sans-serif" font-size="17" font-weight="700" fill="#122d3a">53.42 mm between faces</text>
+<text x="1301" y="981" text-anchor="start" font-family="Lato, sans-serif" font-size="16" font-weight="400" fill="#506774">Includes both plug regions.</text>
+<text x="851" y="1089" text-anchor="start" font-family="Lato, sans-serif" font-size="16" font-weight="400" fill="#506774">All centerlines and envelopes are proposals. Check radius, exit length, cable travel and heat.</text>
+</svg>

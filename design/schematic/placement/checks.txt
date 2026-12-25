@@ -1,0 +1,6 @@
+Placement study only. KiCad DRC found 0 geometric violations and 90 unconnected items.
+No tracks, zones, production footprints or complete PCB netlist. Do not fabricate.
+Trial PCB read back with 456 footprints. All 179 assigned pads match the 89 selected nets.
+PSRAM: 30 projected crossings and 298.060 mm total through series centres
+NOR: 5 projected crossings and 165.440 mm total through series centres
+RGMII + CLKOUT: 21 projected crossings and 351.059 mm total through series centres

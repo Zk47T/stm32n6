@@ -1,0 +1,57 @@
+TnK  /  REV 1  /  PROPOSED ENVELOPES AND CABLE CENTERLINES
+
+All section dimensions are nominal. Negative clearances stop the geometry build.
+J2 service requires lid removal. Lower the plug inside the rear wall, then slide toward Main.
+Ethernet stays fitted. Check the actual up-exit tool, shell, latch and cable tolerances.
+The J10 plug reservation uses header width. The 14 mm comparison fails this J10 screen.
+
+J9 lower header to left Power board edge                2.150 mm
+Nominal Power standoff                                  3.000 mm
+Nominal Safety standoff                                 7.000 mm
+Main support posts above ledge                          7.000 mm
+Ledge outside J9-nearest post                           0.500 mm
+Power to Safety board-edge spacing in plan              3.000 mm
+Face gap from Main to Power                            32.800 mm
+Face gap from Main to Safety                           28.800 mm
+Main top face to inner lid                             17.000 mm
+J9 free Z between housing exits                        16.700 mm
+J9 straight Y between bends                            17.300 mm
+J9 axial straight at each exit                          2.000 mm
+Power panel margin below 1.5 mm trial features          1.500 mm
+J9 centerline to field IN crossing in Z                 9.000 mm
+J9 model centerline outside housings                   41.249 mm
+J9 access to rear right ledge along X                   0.400 mm
+J10 central vertical tangent                            6.550 mm
+J10 loop to inner rear wall, with bundle thickness      5.750 mm
+J10 model centerline between header faces              53.424 mm
+J10 to Ethernet adapter, transverse edge gap           14.525 mm
+J10 to right M12 columns, transverse edge gap           8.025 mm
+J10 to Safety right PCB edge at header                  2.025 mm
+J4 to adapter face, Y span only                        10.300 mm
+J5 to optics face, Y span only                          7.070 mm
+Right M12 reservation-to-reservation gap                2.000 mm
+Minimum M12 reservation to inner wall                   1.500 mm
+J2 drop-in body to inside of rear panel, Y              1.900 mm
+J2 body to Ethernet adapter, X                          2.250 mm
+J2 body to M12-X reservation, X                         2.750 mm
+J2 body to J4 flex width reservation, X                 3.500 mm
+J2 body to adapter socket, X                            3.400 mm
+J2 body to J10 plug width reservation, X                0.775 mm
+J2 body to J10 cable reservation, X                     1.000 mm
+J2 lead to rear panel during insertion, Y               4.400 mm
+J2 lead to adapter, X                                   5.500 mm
+J2 lead to J10 plug width reservation, X                4.025 mm
+J2 lead to J10 cable reservation, X                     4.250 mm
+Lead contained by plug along X                          3.250 mm
+Lead contained by plug fore and aft                     2.500 mm
+M12-X reservation to left inner wall, X                 1.500 mm
+Adapter PCB to left inner wall, X                       1.000 mm
+J4 adapter socket to right PCB edge, X                  1.150 mm
+J4 adapter socket to left PCB edge, X                  12.150 mm
+Comparison plug to Ethernet adapter only, X             1.000 mm
+
+6 adverse variants rejected (adapter, wide plug, travel, J10 bundle, socket, M12 axis).
+
+This screen checks selected board windows and centerlines only.
+No tolerance stack, connector-body fit, bend approval, electrical sign-off,
+mechanical strength, thermal, ingress or safety validation is implied.

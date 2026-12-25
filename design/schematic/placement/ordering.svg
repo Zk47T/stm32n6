@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1280" viewBox="0 0 1440 1280">
+<title>Rev 1 projected bus paths, existing versus candidate resistor positions</title>
+<rect width="1440" height="1280" fill="#fff"/>
+<text x="48" y="44" font-family="Lato, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#106b64">TnK     /     REV 1     •     SCHEMATIC TO PLACEMENT</text>
+<text x="48" y="92" font-family="Lato, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#173344">Signal crossings at the series resistors</text>
+<text x="48" y="127" font-family="Lato, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#173344">Straight segments through available centres. Each row uses one scale. All distances are in millimetres.</text>
+<text x="1392" y="45" font-family="Lato, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#984e16">PROJECTION  /  NO COPPER</text>
+<text x="48" y="175" font-family="Lato, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#395a81">Current slots</text>
+<text x="745" y="175" font-family="Lato, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#106b64">Candidate order</text>
+<path d="M48 195 L1392 195" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<path d="M720 207 L720 514" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<text x="48" y="229" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#173344">PSRAM   /   20</text>
+<text x="693" y="229" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#395a81">146 crossings    •    308.59 mm</text>
+<polyline points="195.36,364.03 341.23,257.50 551.34,317.19" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D0 via R101</title></polyline>
+<polyline points="173.95,385.44 341.23,275.97 578.11,317.19" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D1 via R102</title></polyline>
+<polyline points="195.36,406.85 341.23,294.44 524.58,343.95" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D2 via R103</title></polyline>
+<polyline points="173.95,406.85 341.23,312.90 524.58,317.19" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D3 via R104</title></polyline>
+<polyline points="152.54,385.44 341.23,331.37 497.81,317.19" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D4 via R105</title></polyline>
+<polyline points="131.13,406.85 341.23,349.84 551.34,290.42" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D5 via R106</title></polyline>
+<polyline points="173.95,364.03 341.23,368.31 578.11,290.42" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D6 via R107</title></polyline>
+<polyline points="152.54,364.03 341.23,386.78 604.87,290.42" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D7 via R108</title></polyline>
+<polyline points="173.95,449.68 341.23,405.24 578.11,343.95" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D8 via R109</title></polyline>
+<polyline points="131.13,492.50 341.23,423.71 604.87,370.72" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D9 via R110</title></polyline>
+<polyline points="152.54,492.50 377.37,257.50 578.11,397.48" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D10 via R111</title></polyline>
+<polyline points="152.54,449.68 377.37,275.97 524.58,397.48" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D11 via R112</title></polyline>
+<polyline points="152.54,406.85 377.37,294.44 497.81,397.48" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D12 via R113</title></polyline>
+<polyline points="131.13,428.26 377.37,312.90 524.58,370.72" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D13 via R114</title></polyline>
+<polyline points="195.36,449.68 377.37,331.37 497.81,370.72" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D14 via R115</title></polyline>
+<polyline points="195.36,385.44 377.37,349.84 497.81,343.95" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_D15 via R116</title></polyline>
+<polyline points="195.36,471.09 377.37,423.71 551.34,397.48" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>RAM_CE_N via R120</title></polyline>
+<polyline points="195.36,428.26 377.37,368.31 551.34,343.95" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>RAM_DQS0 via R117</title></polyline>
+<polyline points="173.95,471.09 377.37,386.78 551.34,370.72" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>RAM_DQS1 via R118</title></polyline>
+<polyline points="173.95,492.50 377.37,405.24 578.11,370.72" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>RAM_CLK via R119</title></polyline>
+<circle cx="195.36" cy="364.03" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.G17</title></circle>
+<circle cx="551.34" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D3</title></circle>
+<rect x="338.13" y="255.15" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R101</title></rect>
+<circle cx="173.95" cy="385.44" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.H16</title></circle>
+<circle cx="578.11" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D2</title></circle>
+<rect x="338.13" y="273.62" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R102</title></rect>
+<circle cx="195.36" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J17</title></circle>
+<circle cx="524.58" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C4</title></circle>
+<rect x="338.13" y="292.09" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R103</title></rect>
+<circle cx="173.95" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J16</title></circle>
+<circle cx="524.58" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D4</title></circle>
+<rect x="338.13" y="310.55" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R104</title></rect>
+<circle cx="152.54" cy="385.44" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.H15</title></circle>
+<circle cx="497.81" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D5</title></circle>
+<rect x="338.13" y="329.02" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R105</title></rect>
+<circle cx="131.13" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J14</title></circle>
+<circle cx="551.34" cy="290.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.E3</title></circle>
+<rect x="338.13" y="347.49" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R106</title></rect>
+<circle cx="173.95" cy="364.03" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.G16</title></circle>
+<circle cx="578.11" cy="290.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.E2</title></circle>
+<rect x="338.13" y="365.96" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R107</title></rect>
+<circle cx="152.54" cy="364.03" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.G15</title></circle>
+<circle cx="604.87" cy="290.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.E1</title></circle>
+<rect x="338.13" y="384.43" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R108</title></rect>
+<circle cx="173.95" cy="449.68" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L16</title></circle>
+<circle cx="578.11" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C2</title></circle>
+<rect x="338.13" y="402.89" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R109</title></rect>
+<circle cx="131.13" cy="492.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N14</title></circle>
+<circle cx="604.87" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B1</title></circle>
+<rect x="338.13" y="421.36" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R110</title></rect>
+<circle cx="152.54" cy="492.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N15</title></circle>
+<circle cx="578.11" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A2</title></circle>
+<rect x="374.27" y="255.15" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R111</title></rect>
+<circle cx="152.54" cy="449.68" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L15</title></circle>
+<circle cx="524.58" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A4</title></circle>
+<rect x="374.27" y="273.62" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R112</title></rect>
+<circle cx="152.54" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J15</title></circle>
+<circle cx="497.81" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A5</title></circle>
+<rect x="374.27" y="292.09" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R113</title></rect>
+<circle cx="131.13" cy="428.26" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.K14</title></circle>
+<circle cx="524.58" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B4</title></circle>
+<rect x="374.27" y="310.55" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R114</title></rect>
+<circle cx="195.36" cy="449.68" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L17</title></circle>
+<circle cx="497.81" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B5</title></circle>
+<rect x="374.27" y="329.02" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R115</title></rect>
+<circle cx="195.36" cy="385.44" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.H17</title></circle>
+<circle cx="497.81" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C5</title></circle>
+<rect x="374.27" y="347.49" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R116</title></rect>
+<circle cx="195.36" cy="428.26" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.K17</title></circle>
+<circle cx="551.34" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C3</title></circle>
+<rect x="374.27" y="365.96" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R117</title></rect>
+<circle cx="173.95" cy="471.09" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.M16</title></circle>
+<circle cx="551.34" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B3</title></circle>
+<rect x="374.27" y="384.43" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R118</title></rect>
+<circle cx="173.95" cy="492.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N16</title></circle>
+<circle cx="578.11" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B2</title></circle>
+<rect x="374.27" y="402.89" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R119</title></rect>
+<circle cx="195.36" cy="471.09" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.M17</title></circle>
+<circle cx="551.34" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A3</title></circle>
+<rect x="374.27" y="421.36" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R120</title></rect>
+<text x="48" y="511" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4f6576">U1 to U2    /    16 data + 2 strobes + CLK + CE</text>
+<text x="693" y="511" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4f6576">Longest projection  21.29 mm</text>
+<text x="745" y="229" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#173344">PSRAM   /   20</text>
+<text x="1390" y="229" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#106b64">30 crossings    •    298.06 mm</text>
+<polyline points="892.36,364.03 1038.23,275.97 1248.34,317.19" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D0 via R101</title></polyline>
+<polyline points="870.95,385.44 1074.37,294.44 1275.11,317.19" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D1 via R102</title></polyline>
+<polyline points="892.36,406.85 1074.37,331.37 1221.58,343.95" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D2 via R103</title></polyline>
+<polyline points="870.95,406.85 1074.37,312.90 1221.58,317.19" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D3 via R104</title></polyline>
+<polyline points="849.54,385.44 1038.23,294.44 1194.81,317.19" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D4 via R105</title></polyline>
+<polyline points="828.13,406.85 1074.37,275.97 1248.34,290.42" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D5 via R106</title></polyline>
+<polyline points="870.95,364.03 1038.23,257.50 1275.11,290.42" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D6 via R107</title></polyline>
+<polyline points="849.54,364.03 1074.37,257.50 1301.87,290.42" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D7 via R108</title></polyline>
+<polyline points="870.95,449.68 1074.37,349.84 1275.11,343.95" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D8 via R109</title></polyline>
+<polyline points="828.13,492.50 1038.23,405.24 1301.87,370.72" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D9 via R110</title></polyline>
+<polyline points="849.54,492.50 1074.37,423.71 1275.11,397.48" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D10 via R111</title></polyline>
+<polyline points="849.54,449.68 1038.23,386.78 1221.58,397.48" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D11 via R112</title></polyline>
+<polyline points="849.54,406.85 1038.23,368.31 1194.81,397.48" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D12 via R113</title></polyline>
+<polyline points="828.13,428.26 1038.23,331.37 1221.58,370.72" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D13 via R114</title></polyline>
+<polyline points="892.36,449.68 1074.37,368.31 1194.81,370.72" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D14 via R115</title></polyline>
+<polyline points="892.36,385.44 1038.23,312.90 1194.81,343.95" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_D15 via R116</title></polyline>
+<polyline points="892.36,471.09 1038.23,423.71 1248.34,397.48" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>RAM_CE_N via R120</title></polyline>
+<polyline points="892.36,428.26 1038.23,349.84 1248.34,343.95" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>RAM_DQS0 via R117</title></polyline>
+<polyline points="870.95,471.09 1074.37,386.78 1248.34,370.72" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>RAM_DQS1 via R118</title></polyline>
+<polyline points="870.95,492.50 1074.37,405.24 1275.11,370.72" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>RAM_CLK via R119</title></polyline>
+<circle cx="892.36" cy="364.03" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.G17</title></circle>
+<circle cx="1248.34" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D3</title></circle>
+<rect x="1035.13" y="273.62" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R101</title></rect>
+<circle cx="870.95" cy="385.44" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.H16</title></circle>
+<circle cx="1275.11" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D2</title></circle>
+<rect x="1071.27" y="292.09" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R102</title></rect>
+<circle cx="892.36" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J17</title></circle>
+<circle cx="1221.58" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C4</title></circle>
+<rect x="1071.27" y="329.02" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R103</title></rect>
+<circle cx="870.95" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J16</title></circle>
+<circle cx="1221.58" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D4</title></circle>
+<rect x="1071.27" y="310.55" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R104</title></rect>
+<circle cx="849.54" cy="385.44" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.H15</title></circle>
+<circle cx="1194.81" cy="317.19" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.D5</title></circle>
+<rect x="1035.13" y="292.09" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R105</title></rect>
+<circle cx="828.13" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J14</title></circle>
+<circle cx="1248.34" cy="290.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.E3</title></circle>
+<rect x="1071.27" y="273.62" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R106</title></rect>
+<circle cx="870.95" cy="364.03" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.G16</title></circle>
+<circle cx="1275.11" cy="290.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.E2</title></circle>
+<rect x="1035.13" y="255.15" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R107</title></rect>
+<circle cx="849.54" cy="364.03" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.G15</title></circle>
+<circle cx="1301.87" cy="290.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.E1</title></circle>
+<rect x="1071.27" y="255.15" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R108</title></rect>
+<circle cx="870.95" cy="449.68" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L16</title></circle>
+<circle cx="1275.11" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C2</title></circle>
+<rect x="1071.27" y="347.49" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R109</title></rect>
+<circle cx="828.13" cy="492.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N14</title></circle>
+<circle cx="1301.87" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B1</title></circle>
+<rect x="1035.13" y="402.89" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R110</title></rect>
+<circle cx="849.54" cy="492.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N15</title></circle>
+<circle cx="1275.11" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A2</title></circle>
+<rect x="1071.27" y="421.36" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R111</title></rect>
+<circle cx="849.54" cy="449.68" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L15</title></circle>
+<circle cx="1221.58" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A4</title></circle>
+<rect x="1035.13" y="384.43" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R112</title></rect>
+<circle cx="849.54" cy="406.85" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.J15</title></circle>
+<circle cx="1194.81" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A5</title></circle>
+<rect x="1035.13" y="365.96" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R113</title></rect>
+<circle cx="828.13" cy="428.26" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.K14</title></circle>
+<circle cx="1221.58" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B4</title></circle>
+<rect x="1035.13" y="329.02" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R114</title></rect>
+<circle cx="892.36" cy="449.68" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L17</title></circle>
+<circle cx="1194.81" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B5</title></circle>
+<rect x="1071.27" y="365.96" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R115</title></rect>
+<circle cx="892.36" cy="385.44" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.H17</title></circle>
+<circle cx="1194.81" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C5</title></circle>
+<rect x="1035.13" y="310.55" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R116</title></rect>
+<circle cx="892.36" cy="428.26" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.K17</title></circle>
+<circle cx="1248.34" cy="343.95" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.C3</title></circle>
+<rect x="1035.13" y="347.49" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R117</title></rect>
+<circle cx="870.95" cy="471.09" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.M16</title></circle>
+<circle cx="1248.34" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B3</title></circle>
+<rect x="1071.27" y="384.43" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R118</title></rect>
+<circle cx="870.95" cy="492.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N16</title></circle>
+<circle cx="1275.11" cy="370.72" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.B2</title></circle>
+<rect x="1071.27" y="402.89" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R119</title></rect>
+<circle cx="892.36" cy="471.09" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.M17</title></circle>
+<circle cx="1248.34" cy="397.48" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U2.A3</title></circle>
+<rect x="1035.13" y="421.36" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R120</title></rect>
+<text x="745" y="511" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4f6576">U1 to U2    /    16 data + 2 strobes + CLK + CE</text>
+<text x="1390" y="511" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4f6576">Longest projection  18.43 mm</text>
+<path d="M48 531 L1392 531" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<path d="M720 543 L720 850" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<text x="48" y="565" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#173344">NOR   /   11</text>
+<text x="693" y="565" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#395a81">70 crossings    •    170.02 mm</text>
+<polyline points="148.67,668.70 319.43,687.50 574.80,797.17" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D0 via R121</title></polyline>
+<polyline points="98.53,643.63 319.43,710.37 543.47,797.17" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D1 via R122</title></polyline>
+<polyline points="148.67,593.50 319.43,733.25 606.13,765.83" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D2 via R123</title></polyline>
+<polyline points="123.60,643.63 319.43,756.12 606.13,797.17" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D3 via R124</title></polyline>
+<polyline points="123.60,618.57 319.43,778.99 637.47,797.17" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D4 via R125</title></polyline>
+<polyline points="98.53,668.70 319.43,801.87 574.80,828.50" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D5 via R126</title></polyline>
+<polyline points="98.53,693.77 361.73,687.50 543.47,828.50" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D6 via R127</title></polyline>
+<polyline points="123.60,693.77 361.73,710.37 512.13,828.50" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_D7 via R128</title></polyline>
+<polyline points="148.67,643.63 361.73,778.99 543.47,765.83" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>NOR_CS_N via R131</title></polyline>
+<polyline points="148.67,618.57 361.73,733.25 574.80,765.83" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>NOR_DQS via R129</title></polyline>
+<polyline points="98.53,618.57 361.73,756.12 543.47,734.50" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>NOR_CLK via R130</title></polyline>
+<circle cx="148.67" cy="668.70" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.T17</title></circle>
+<circle cx="574.80" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D3</title></circle>
+<rect x="316.33" y="685.15" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R121</title></rect>
+<circle cx="98.53" cy="643.63" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R15</title></circle>
+<circle cx="543.47" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D2</title></circle>
+<rect x="316.33" y="708.02" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R122</title></rect>
+<circle cx="148.67" cy="593.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N17</title></circle>
+<circle cx="606.13" cy="765.83" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.C4</title></circle>
+<rect x="316.33" y="730.90" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R123</title></rect>
+<circle cx="123.60" cy="643.63" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R16</title></circle>
+<circle cx="606.13" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D4</title></circle>
+<rect x="316.33" y="753.77" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R124</title></rect>
+<circle cx="123.60" cy="618.57" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P16</title></circle>
+<circle cx="637.47" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D5</title></circle>
+<rect x="316.33" y="776.64" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R125</title></rect>
+<circle cx="98.53" cy="668.70" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.T15</title></circle>
+<circle cx="574.80" cy="828.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.E3</title></circle>
+<rect x="316.33" y="799.52" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R126</title></rect>
+<circle cx="98.53" cy="693.77" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.U15</title></circle>
+<circle cx="543.47" cy="828.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.E2</title></circle>
+<rect x="358.63" y="685.15" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R127</title></rect>
+<circle cx="123.60" cy="693.77" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.U16</title></circle>
+<circle cx="512.13" cy="828.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.E1</title></circle>
+<rect x="358.63" y="708.02" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R128</title></rect>
+<circle cx="148.67" cy="618.57" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P17</title></circle>
+<circle cx="574.80" cy="765.83" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.C3</title></circle>
+<rect x="358.63" y="730.90" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R129</title></rect>
+<circle cx="98.53" cy="618.57" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P15</title></circle>
+<circle cx="543.47" cy="734.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.B2</title></circle>
+<rect x="358.63" y="753.77" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R130</title></rect>
+<circle cx="148.67" cy="643.63" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R17</title></circle>
+<circle cx="543.47" cy="765.83" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.C2</title></circle>
+<rect x="358.63" y="776.64" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R131</title></rect>
+<text x="48" y="847" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4f6576">U1 to U3    /    CS includes R131 only</text>
+<text x="693" y="847" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4f6576">Longest projection  18.25 mm</text>
+<text x="745" y="565" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#173344">NOR   /   11</text>
+<text x="1390" y="565" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#106b64">5 crossings    •    165.44 mm</text>
+<polyline points="845.67,668.70 1058.73,756.12 1271.80,797.17" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D0 via R121</title></polyline>
+<polyline points="795.53,643.63 1016.43,756.12 1240.47,797.17" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D1 via R122</title></polyline>
+<polyline points="845.67,593.50 1058.73,687.50 1303.13,765.83" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D2 via R123</title></polyline>
+<polyline points="820.60,643.63 1016.43,733.25 1303.13,797.17" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D3 via R124</title></polyline>
+<polyline points="820.60,618.57 1058.73,733.25 1334.47,797.17" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D4 via R125</title></polyline>
+<polyline points="795.53,668.70 1058.73,778.99 1271.80,828.50" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D5 via R126</title></polyline>
+<polyline points="795.53,693.77 1016.43,801.87 1240.47,828.50" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D6 via R127</title></polyline>
+<polyline points="820.60,693.77 1016.43,778.99 1209.13,828.50" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_D7 via R128</title></polyline>
+<polyline points="845.67,643.63 1016.43,710.37 1240.47,765.83" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>NOR_CS_N via R131</title></polyline>
+<polyline points="845.67,618.57 1058.73,710.37 1271.80,765.83" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>NOR_DQS via R129</title></polyline>
+<polyline points="795.53,618.57 1016.43,687.50 1240.47,734.50" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>NOR_CLK via R130</title></polyline>
+<circle cx="845.67" cy="668.70" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.T17</title></circle>
+<circle cx="1271.80" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D3</title></circle>
+<rect x="1055.63" y="753.77" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R121</title></rect>
+<circle cx="795.53" cy="643.63" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R15</title></circle>
+<circle cx="1240.47" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D2</title></circle>
+<rect x="1013.33" y="753.77" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R122</title></rect>
+<circle cx="845.67" cy="593.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N17</title></circle>
+<circle cx="1303.13" cy="765.83" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.C4</title></circle>
+<rect x="1055.63" y="685.15" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R123</title></rect>
+<circle cx="820.60" cy="643.63" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R16</title></circle>
+<circle cx="1303.13" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D4</title></circle>
+<rect x="1013.33" y="730.90" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R124</title></rect>
+<circle cx="820.60" cy="618.57" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P16</title></circle>
+<circle cx="1334.47" cy="797.17" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.D5</title></circle>
+<rect x="1055.63" y="730.90" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R125</title></rect>
+<circle cx="795.53" cy="668.70" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.T15</title></circle>
+<circle cx="1271.80" cy="828.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.E3</title></circle>
+<rect x="1055.63" y="776.64" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R126</title></rect>
+<circle cx="795.53" cy="693.77" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.U15</title></circle>
+<circle cx="1240.47" cy="828.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.E2</title></circle>
+<rect x="1013.33" y="799.52" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R127</title></rect>
+<circle cx="820.60" cy="693.77" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.U16</title></circle>
+<circle cx="1209.13" cy="828.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.E1</title></circle>
+<rect x="1013.33" y="776.64" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R128</title></rect>
+<circle cx="845.67" cy="618.57" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P17</title></circle>
+<circle cx="1271.80" cy="765.83" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.C3</title></circle>
+<rect x="1055.63" y="708.02" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R129</title></rect>
+<circle cx="795.53" cy="618.57" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P15</title></circle>
+<circle cx="1240.47" cy="734.50" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.B2</title></circle>
+<rect x="1013.33" y="685.15" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R130</title></rect>
+<circle cx="845.67" cy="643.63" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R17</title></circle>
+<circle cx="1240.47" cy="765.83" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U3.C2</title></circle>
+<rect x="1013.33" y="708.02" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R131</title></rect>
+<text x="745" y="847" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4f6576">U1 to U3    /    CS includes R131 only</text>
+<text x="1390" y="847" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4f6576">Longest projection  17.47 mm</text>
+<path d="M48 867 L1392 867" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<path d="M720 879 L720 1186" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<text x="48" y="901" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#173344">RGMII + CLKOUT   /   13</text>
+<text x="693" y="901" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#395a81">66 crossings    •    400.02 mm</text>
+<polyline points="480.90,1135.91 448.63,1136.20 265.28,968.75" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_TX_EN via R133</title></polyline>
+<polyline points="465.39,1151.42 448.63,1143.28 265.28,964.87" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_TXD0 via R134</title></polyline>
+<polyline points="473.14,1143.66 448.63,1150.35 265.28,960.99" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_TXD1 via R135</title></polyline>
+<polyline points="465.39,1143.66 448.63,1157.43 265.28,957.12" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_TXD2 via R136</title></polyline>
+<polyline points="473.14,1135.91 448.63,1164.50 265.28,953.24" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_TXD3 via R137</title></polyline>
+<polyline points="488.65,1112.65 338.93,939.19 290.96,978.92" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_RX_DV via R158</title></polyline>
+<polyline points="473.14,1128.16 338.93,948.88 287.08,978.92" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_RXD0 via R159</title></polyline>
+<polyline points="465.39,1128.16 338.93,958.57 283.21,978.92" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_RXD1 via R160</title></polyline>
+<polyline points="480.90,1128.16 338.93,968.26 279.33,978.92" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_RXD2 via R161</title></polyline>
+<polyline points="465.39,1135.91 247.35,929.98 275.45,978.92" fill="none" stroke="#395a81" stroke-width="1.5" opacity="0.73"><title>ETH_RXD3 via R162</title></polyline>
+<polyline points="480.90,1143.66 448.63,1129.13 265.28,972.62" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>ETH_GTX_CLK via R132</title></polyline>
+<polyline points="465.39,1120.41 338.93,929.50 294.84,978.92" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>ETH_RX_CLK via R157</title></polyline>
+<polyline points="488.65,1128.16 247.35,940.45 312.76,957.12" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>ETH_CLK125 via R163</title></polyline>
+<circle cx="480.90" cy="1143.66" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R3</title></circle>
+<circle cx="265.28" cy="972.62" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.20</title></circle>
+<rect x="445.53" y="1126.78" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R132</title></rect>
+<circle cx="480.90" cy="1135.91" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P3</title></circle>
+<circle cx="265.28" cy="968.75" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.19</title></circle>
+<rect x="445.53" y="1133.85" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R133</title></rect>
+<circle cx="465.39" cy="1151.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.T1</title></circle>
+<circle cx="265.28" cy="964.87" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.18</title></circle>
+<rect x="445.53" y="1140.93" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R134</title></rect>
+<circle cx="473.14" cy="1143.66" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R2</title></circle>
+<circle cx="265.28" cy="960.99" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.17</title></circle>
+<rect x="445.53" y="1148.00" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R135</title></rect>
+<circle cx="465.39" cy="1143.66" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R1</title></circle>
+<circle cx="265.28" cy="957.12" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.16</title></circle>
+<rect x="445.53" y="1155.08" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R136</title></rect>
+<circle cx="473.14" cy="1135.91" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P2</title></circle>
+<circle cx="265.28" cy="953.24" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.15</title></circle>
+<rect x="445.53" y="1162.15" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R137</title></rect>
+<circle cx="465.39" cy="1120.41" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.M1</title></circle>
+<circle cx="294.84" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.27</title></circle>
+<rect x="335.83" y="927.15" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R157</title></rect>
+<circle cx="488.65" cy="1112.65" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L4</title></circle>
+<circle cx="290.96" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.26</title></circle>
+<rect x="335.83" y="936.84" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R158</title></rect>
+<circle cx="473.14" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N2</title></circle>
+<circle cx="287.08" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.25</title></circle>
+<rect x="335.83" y="946.53" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R159</title></rect>
+<circle cx="465.39" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N1</title></circle>
+<circle cx="283.21" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.24</title></circle>
+<rect x="335.83" y="956.22" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R160</title></rect>
+<circle cx="480.90" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N3</title></circle>
+<circle cx="279.33" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.23</title></circle>
+<rect x="335.83" y="965.91" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R161</title></rect>
+<circle cx="465.39" cy="1135.91" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P1</title></circle>
+<circle cx="275.45" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.22</title></circle>
+<rect x="244.25" y="927.63" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R162</title></rect>
+<circle cx="488.65" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N4</title></circle>
+<circle cx="312.76" cy="957.12" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.35</title></circle>
+<rect x="244.25" y="938.10" width="6.2" height="4.7" fill="white" stroke="#395a81" stroke-width="1.4"><title>R163</title></rect>
+<text x="48" y="1183" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4f6576">U1 to U4    /    6 TX + 6 RX + 125 MHz</text>
+<text x="693" y="1183" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4f6576">Longest projection  38.51 mm</text>
+<text x="745" y="901" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#173344">RGMII + CLKOUT   /   13</text>
+<text x="1390" y="901" font-family="Lato, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#106b64">22 crossings    •    392.05 mm</text>
+<polyline points="1177.90,1135.91 1145.63,1136.20 962.28,968.75" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_TX_EN via R133</title></polyline>
+<polyline points="1162.39,1151.42 1145.63,1157.43 962.28,964.87" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_TXD0 via R134</title></polyline>
+<polyline points="1170.14,1143.66 1145.63,1150.35 962.28,960.99" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_TXD1 via R135</title></polyline>
+<polyline points="1162.39,1143.66 1145.63,1143.28 962.28,957.12" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_TXD2 via R136</title></polyline>
+<polyline points="1170.14,1135.91 1145.63,1129.13 962.28,953.24" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_TXD3 via R137</title></polyline>
+<polyline points="1185.65,1112.65 1035.93,929.50 987.96,978.92" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_RX_DV via R158</title></polyline>
+<polyline points="1170.14,1128.16 1035.93,958.57 984.08,978.92" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_RXD0 via R159</title></polyline>
+<polyline points="1162.39,1128.16 944.35,929.98 980.21,978.92" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_RXD1 via R160</title></polyline>
+<polyline points="1177.90,1128.16 1035.93,948.88 976.33,978.92" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_RXD2 via R161</title></polyline>
+<polyline points="1162.39,1135.91 944.35,940.45 972.45,978.92" fill="none" stroke="#106b64" stroke-width="1.5" opacity="0.73"><title>ETH_RXD3 via R162</title></polyline>
+<polyline points="1177.90,1143.66 1145.63,1164.50 962.28,972.62" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>ETH_GTX_CLK via R132</title></polyline>
+<polyline points="1162.39,1120.41 1035.93,968.26 991.84,978.92" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>ETH_RX_CLK via R157</title></polyline>
+<polyline points="1185.65,1128.16 1035.93,939.19 1009.76,957.12" fill="none" stroke="#b85517" stroke-width="2.1" opacity="0.94"><title>ETH_CLK125 via R163</title></polyline>
+<circle cx="1177.90" cy="1143.66" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R3</title></circle>
+<circle cx="962.28" cy="972.62" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.20</title></circle>
+<rect x="1142.53" y="1162.15" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R132</title></rect>
+<circle cx="1177.90" cy="1135.91" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P3</title></circle>
+<circle cx="962.28" cy="968.75" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.19</title></circle>
+<rect x="1142.53" y="1133.85" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R133</title></rect>
+<circle cx="1162.39" cy="1151.42" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.T1</title></circle>
+<circle cx="962.28" cy="964.87" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.18</title></circle>
+<rect x="1142.53" y="1155.08" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R134</title></rect>
+<circle cx="1170.14" cy="1143.66" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R2</title></circle>
+<circle cx="962.28" cy="960.99" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.17</title></circle>
+<rect x="1142.53" y="1148.00" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R135</title></rect>
+<circle cx="1162.39" cy="1143.66" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.R1</title></circle>
+<circle cx="962.28" cy="957.12" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.16</title></circle>
+<rect x="1142.53" y="1140.93" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R136</title></rect>
+<circle cx="1170.14" cy="1135.91" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P2</title></circle>
+<circle cx="962.28" cy="953.24" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.15</title></circle>
+<rect x="1142.53" y="1126.78" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R137</title></rect>
+<circle cx="1162.39" cy="1120.41" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.M1</title></circle>
+<circle cx="991.84" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.27</title></circle>
+<rect x="1032.83" y="965.91" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R157</title></rect>
+<circle cx="1185.65" cy="1112.65" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.L4</title></circle>
+<circle cx="987.96" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.26</title></circle>
+<rect x="1032.83" y="927.15" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R158</title></rect>
+<circle cx="1170.14" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N2</title></circle>
+<circle cx="984.08" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.25</title></circle>
+<rect x="1032.83" y="956.22" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R159</title></rect>
+<circle cx="1162.39" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N1</title></circle>
+<circle cx="980.21" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.24</title></circle>
+<rect x="941.25" y="927.63" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R160</title></rect>
+<circle cx="1177.90" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N3</title></circle>
+<circle cx="976.33" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.23</title></circle>
+<rect x="1032.83" y="946.53" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R161</title></rect>
+<circle cx="1162.39" cy="1135.91" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.P1</title></circle>
+<circle cx="972.45" cy="978.92" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.22</title></circle>
+<rect x="941.25" y="938.10" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R162</title></rect>
+<circle cx="1185.65" cy="1128.16" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U1.N4</title></circle>
+<circle cx="1009.76" cy="957.12" r="2.35" fill="#142f42" stroke="white" stroke-width=".55"><title>U4.35</title></circle>
+<rect x="1032.83" y="936.84" width="6.2" height="4.7" fill="white" stroke="#106b64" stroke-width="1.4"><title>R163</title></rect>
+<text x="745" y="1183" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#4f6576">U1 to U4    /    6 TX + 6 RX + 125 MHz</text>
+<text x="1390" y="1183" font-family="Lato, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#4f6576">Longest projection  36.67 mm</text>
+<path d="M48 1204 L1392 1204" fill="none" stroke="#c4d6d9" stroke-width="1.2"/>
+<text x="48" y="1244" font-family="Lato, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#173344">Dark dots   /   device pads</text>
+<text x="358" y="1244" font-family="Lato, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#173344">Open boxes   /   resistor centres</text>
+<text x="759" y="1244" font-family="Lato, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#b85517">Orange   /   CLK and DQS</text>
+<text x="1392" y="1244" font-family="Lato, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#173344">View from Main top</text>
+</svg>

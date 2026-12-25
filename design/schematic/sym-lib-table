@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+  (lib (name "TNK")(type "KiCad")(uri "${KIPRJMOD}/TNK.kicad_sym")(options "")(descr "TnK Rev 1 review symbols")))
