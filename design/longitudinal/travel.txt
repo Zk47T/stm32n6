@@ -1,0 +1,7 @@
+Checked 636 inboard solids through 0–120 mm of straight withdrawal.
+Smallest nominal sleeve margin 1.000 mm at Transverse shoe.
+Minimum radial margin to inscribed front opening 5.416 mm.
+Fixed light pipes to moving parts 0.615 mm minimum.
+Optical cover to moving lens 0.860 mm minimum.
+At 80 mm withdrawal, 5 service tool objects clear the lip by at least 30.000 mm.
+Envelope check only. No tolerance stack, fastener removal, seal, latch or mating verification.

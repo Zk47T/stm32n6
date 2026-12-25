@@ -1,0 +1,30 @@
+{
+  "status": "Rev 1 longitudinal packaging study. Proposed envelopes in mm. No fabrication data.",
+  "datum": "Outer left rear floor. X across case, Y from rear to lens, Z upward. Component coordinates are Y,Z at the board face.",
+  "case": {"xyz": [100,120,60], "wall": 2, "end_depth": 4, "lens_xz": [50,30]},
+  "boxes": {
+    "Safety": [[15,24,7],[16.6,94,53]],
+    "Main": [[48.4,24,7],[50,94,53]],
+    "Power": [[83.4,24,7],[85,94,53]],
+    "Ethernet": [[37.5,17,29],[62.5,18.6,55]],
+    "Optics": [[21,97,10],[79,98.6,50]]
+  },
+  "rear_xz": {"OUT": [17,42], "ETH": [50,42], "IN": [83,42]},
+  "rear_diameter": 24,
+  "main_yz": {
+    "J2": [47,49.85], "J3": [67,45.45], "J4": [28,39.7], "J5": [90.05,32.5],
+    "J6": [89.8,16.7], "J7": [82,45.4], "J8": [82,41.5], "J9": [34,17], "J10": [27.5,18.8],
+    "U1": [55.3,26.8], "U2": [75,29.15], "U3": [75.3,18.1], "U4": [37,39.7]
+  },
+  "main_rotation": {"J4": -90, "J5": -90, "J6": -90, "J9": -90, "J10": -90},
+  "plus_x": ["J9"],
+  "j9": {"mate_yz": [64,17], "paired_height": 8.05, "bend": 6.35, "bundle_yz": [3,5]},
+  "j10": {"mate_yz": [27.5,18.8], "turn_y": 16.5, "bend": 9, "bundle_yz": [2.5,18]},
+  "service_travel": 80,
+  "j2_tool": {"width_y": 14, "depth_x": 7, "height_z": 18, "stroke": 8, "axis_x": 46.83},
+  "paths": {
+    "J4": [[47.15,24.9,39.7],[47.15,18.6,39.7]],
+    "J5": [[47.2,92.93,32.5],[47.2,97,32.5]],
+    "J6": [[42.8,89.8,16.7],[42.8,97,16.7]]
+  }
+}

@@ -1,0 +1,18 @@
+TnK Rev 1   /   Longitudinal Main   /   INCOMPLETE PLACEMENT ONLY
+70 x 46 x 1.6 mm. Six copper layers. No mounting holes, tracks or zones.
+Board origin at case Y=24, Z=53. Board x=Y-24, y=53-Z. F.Cu faces Safety.
+69 references reloaded. All 13 layout.json anchors and both faces checked.
+U1-U4, 46 resistors and CC1-CC10 retain all local pad sizes, angles and positions.
+44 paths, 89 nets and 179 assigned pads match TNK-Rev1-buses.kicad_pcb.
+No power assignment or full schematic parity. CC1-CC10 remain electrically unassigned.
+F minimum same-face courtyard box gap 0.300 mm (R157, R158).
+B minimum same-face courtyard box gap 0.450 mm (CC4, CC6).
+J9 plated slot copper to front J10 courtyard 2.200 mm along board X.
+J4/J10 exit drawings reach rear edge. J5 reaches front. Allow roof rail relief for J2.
+KiCad CLI DRC on this subset only: 0 violations, 90 unconnected items expected.
+J2 and J3 exit at top. J2 shell projects 2.10 mm. J4 and J10 exit left, J5 right.
+J6 mates out of plane. J6 and J10 use trial GH land geometry. J10 pin 1 is uppermost.
+J9 faces Power. Slots, latch and housing tolerances need supplier review.
+J3, J4 and J5 are envelope footprints without copper pads. J2 and J9 pad IDs are provisional.
+J7/J8 have trial fixture pads. No fixture guides or legacy corner holes are assumed.
+No manufacturing release. Review remaining circuitry, package lands, rails and cable access.

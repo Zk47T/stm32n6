@@ -1,14 +1,14 @@
 # Rev 1 product review · Power and service access
 
-[Provisional three-board stack](../stack/README.md) · [Rev 1 circuit](../schematic/README.md) · [J4–J10 assignments](../schematic/interfaces.csv)
+[Three-board cartridge](../longitudinal/README.md) · [Rev 1 circuit](../schematic/README.md) · [J4–J10 assignments](../schematic/interfaces.csv)
 
-The demo uses a flexible locking harness and a proposed 32.8 mm Main-to-Power face gap. J9 wire exits have only 2 mm axial straight at each end. The separate J10 link runs directly to Safety. The [J2 insertion study](../stack/usb-service.svg) now keeps the rear network adapter installed. Use a lid-off, upward-exit service tool. Its 11.5 × 6 × 14 mm overmold has a nominal 0.775 mm side gap to J10. Verify actual housings and tolerances. The assembly models are provisional.
+The three boards slide together along the camera axis. Main faces Safety across 31.8 mm and Power across 33.4 mm. J9 uses a locking cable with 2.3 mm of straight wire at each exit in the current study. J10 connects directly to Safety below the rear Ethernet carrier. [J2 is accessible at the upper edge](../longitudinal/service.svg) after the powered-down cartridge is pulled back. The earlier lid access and 32.8 mm face gap are superseded. Check actual housings, tolerances and service travel.
 
 ## Decisions for Power, Mechanical and Firmware
 
 Supply Main through J9 only. Use a short locking harness while the board spacing is open. Put no USB opening in the enclosure. Use an external probe and a keyed pogo fixture in manufacturing. Retain an internal native USB recovery option on the first build.
 
-The [Rev 1 placement](../README.md) implements the mechanical changes. All electrical functions below still require a schematic, routing and testing. The team brief V1.2, slide 2, asks for both onboard STLINK-V3EC with USB-C and native HS USB-C, plus SWD, UART and boot access. Get agreement on the assembly variants before deleting either function. Keep a fully populated validation variant available if those requirements stand. Verify procurement of a legitimate programmed ST-LINK implementation before relying on U5.
+The [longitudinal placement](../longitudinal/README.md) covers selected components. Complete the schematic-to-PCB mapping, routing and physical validation. The original placement details below describe the earlier 76 × 62 mm board. The team brief V1.2, slide 2, asks for both onboard STLINK-V3EC with USB-C and native HS USB-C, plus SWD, UART and boot access. Get agreement on the assembly variants before deleting either function. Keep a fully populated validation variant available if those requirements stand. Verify procurement of a legitimate programmed ST-LINK implementation before relying on U5.
 
 ## What gets fitted
 
@@ -45,7 +45,11 @@ Use three MAIN_5V contacts and three MAIN_RETURN contacts as a **candidate** wit
 | Rev 1 installed harness | Same male on Power and [a female-to-female assembly](https://www.harwin.com/products/G125-FC10605L0-0150F) | The linked 150 mm lead illustrates mating. Select actual length for the bend and strain relief. Protect and de-energize the source end during assembly. |
 | Direct stack option | [G125-FS10605L0R](https://www.harwin.com/products/G125-FS10605L0R) on Power | Retains the Main connector. Requires a nominal 7.31 mm face gap, independent standoffs, tolerance analysis, latch access and a clear J10 exit. |
 
-### Mechanical coordination
+### Longitudinal cartridge
+
+On the [70 × 46 mm study](../longitudinal/board.csv), J9 sits at (10, 36) on the Power side and J10 at (3.5, 34.2) on the Safety side. J10 opens toward the rear plate. The J9 slot lands clear the J10 courtyard by 2.20 mm. Both the J9 retaining features and the J10 latch need a physical fit test. Verify pin 1 and the harness drawing after the J10 side change.
+
+### Original 76 × 62 mm placement for comparison
 
 [Rev 1 placement checks](../placement-check.txt) use a common top projection. At J9 (64, 8.7) mm, the 7.70 × 6.20 mm body and land envelope clears C240 by **0.680 mm**. The 10 × 8 mm access rectangle is offset 0.5 mm toward the rear and clears C240 by 0.280 mm. Check the actual plug, latch movement, pull relief and tool access.
 
@@ -53,7 +57,7 @@ The [Harwin drawing and product notes](https://www.harwin.com/products/G125-MS10
 
 The [Harwin mating profiles](https://content.harwin.com/asset/5d20620f-f6cb-40db-94f8-96acb8c7e178/PC-GECKOWLMATE-Catalog-page-Gecko-with-Latches-Mating-Profiles.pdf) show **8.05 mm maximum to the cable housing before wire bend**. Model both plugs. Offset the boards, provide a cutout or adjust spacing so a cable can exit without pinching. A 7.31 mm nominal face gap applies only to the proposed direct board pair. The Rev 1 assembly uses the harness. The proposed assembly uses provisional Power and enclosure envelopes. Obtain the actual models for final checks.
 
-**J10 now exits horizontally.** The [JST GH SM12B-GHS-TB](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf#page=3) side-entry candidate at (43.75, 3.5) mm replaces the vertical Safety header. Its 4.25 mm bare height and rear-facing exit keep the wires out of the vertical gap. The straight path to the board edge clears J2-S3 by 2.001 mm. Verify the mating housing, retention, strain relief and clearance below the microSD card and around the M12 hardware. TP8–TP13 sit at y = 11.6 mm.
+**Original rear exit.** The [JST GH SM12B-GHS-TB](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf#page=3) side-entry candidate at (43.75, 3.5) mm replaces the vertical Safety header. Its 4.25 mm bare height and rear-facing exit keep the wires out of the vertical gap. The straight path to the board edge clears J2-S3 by 2.001 mm. Verify the mating housing, retention, strain relief and clearance below the microSD card and around the M12 hardware. TP8–TP13 sit at y = 11.6 mm.
 
 ### Current and voltage drop
 

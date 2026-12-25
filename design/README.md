@@ -1,12 +1,14 @@
 # TnK Rev 1 · STM32N657 Main Board
 
-[Requirements](requirements.md) · [14-sheet schematic](schematic/TNK-Rev1.pdf) · [KiCad source and audit](schematic/README.md) · [Contact schedule](schematic/interfaces.csv) · [Assembly and rear panel](stack/README.md) · [High-speed placement trial](schematic/placement/README.md)
+[Requirements](requirements.md) · [14-sheet schematic](schematic/TNK-Rev1.pdf) · [KiCad source and audit](schematic/README.md) · [Contact schedule](schematic/interfaces.csv) · [Assembly and rear panel](longitudinal/README.md) · [High-speed placement trial](schematic/placement/README.md)
 
-[![The three-board proposal with Main above separate Power and Safety boards](stack/system.png)](stack/interfaces.png)
+[![Three upright cards sliding with the rear plate along the optical axis](longitudinal/tube.png)](longitudinal/cassette.png)
 
-**Start with the assembly.** Main sits above separate Power and Safety boards. J9 carries regulated 5 V and returns. J10 sends STOP_REQ and SPI directly to Safety, which owns both OSSD pairs, EDM and field inputs. The 1 Gbit/s path exits at J4 to a rear M12 magnetics carrier. The [USB service model](stack/service.png) moves the Ethernet carrier to X = 3–28 mm and keeps the J4 landing at X = 21 mm. With the lid off, lower a slim upward-exit J2 plug and slide it 8 mm toward Main. The [service drawing](stack/usb-service.svg) shows 2.25 mm to the adapter and 0.775 mm to the J10 plug reservation. Check actual connector and cable tolerances. All peer dimensions, pinouts and cable bends remain provisional.
+**The three boards slide together.** [Mainboard-Team slides 1 and 2](requirements.md) describe the tubular enclosure and electrical partition. The chosen arrangement puts Main between Safety and Power along the 120 mm lens axis. The rear plate, card supports, Ethernet adapter and front optics travel together. See the [mechanical review](longitudinal/README.md), [A3 drawings](longitudinal/TNK-Rev1-cartridge.pdf) and [Blender scenes](longitudinal/cassette.blend).
 
-The [editable system drawing](stack/TNK-Rev1-stack.kicad_pcb) uses only drawing layers. The [second Main placement](schematic/placement/TNK-Rev1-buses.kicad_pcb) carries selected airwires for 44 high-speed paths. The [native project](schematic/TNK-Rev1.kicad_pro) has a connected schematic. The [reference comparison](schematic/placement-gaps.csv) explains why neither PCB study can be used as its production layout.
+[The 70 × 46 mm KiCad Main](longitudinal/TNK-Rev1-longitudinal.kicad_pcb) is an incomplete placement of 69 references with 44 selected bus paths. Check the [physical clearances](longitudinal/checks.txt) and [unrouted items](longitudinal/board-checks.txt). J2 and J3 move to the upper service edge. Disconnect external cables and withdraw the cartridge before [connecting USB](longitudinal/usb.png). J4 goes directly to the rear Ethernet carrier. J9 and J10 face their respective peers. Verify both short flex assemblies and the heat path to the tube.
+
+The [original horizontal stack](stack/README.md), [76 × 62 mm placement](TNK-Rev1.kicad_pcb) and [bus ordering trial](schematic/placement/README.md) remain available for comparison. Their lid access and mounting dimensions do not carry over. The [native schematic](schematic/TNK-Rev1.kicad_pro) remains the circuit reference. No PCB here has full schematic parity or a manufacturing release.
 
 ## Baseline Main placement
 

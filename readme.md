@@ -4,23 +4,29 @@
 
 [Yêu cầu theo slide V1.2](design/requirements.md) · [Sơ đồ PDF 14 trang](design/schematic/TNK-Rev1.pdf) · [Dự án KiCad](design/schematic/TNK-Rev1.kicad_pro) · [Bảng chân J4–J10](design/schematic/interfaces.csv) · [Kết quả kiểm tra](design/schematic/review.txt)
 
-[![Main ở trên, Safety và Power đặt cạnh nhau ở dưới](design/stack/system.png)](design/stack/interfaces.png)
+[![Cụm ba bo trượt ra cùng tấm sau theo trục ống kính](design/longitudinal/tube.png)](design/longitudinal/cassette.png)
 
-[Bản vẽ lắp ráp A3](design/stack/TNK-Rev1-stack.pdf) · [Mô hình cụm máy Blender](design/stack/system.blend) · [Hình chiếu KiCad](design/stack/TNK-Rev1-stack.kicad_pcb) · [Cổng sau và dây nối](design/stack/interfaces.png)
+[Ba bo và cụm quang học](design/longitudinal/README.md) · [Bản vẽ A3](design/longitudinal/TNK-Rev1-cartridge.pdf) · [Blender](design/longitudinal/cassette.blend) · [Main 70 × 46 mm trong KiCad](design/longitudinal/TNK-Rev1-longitudinal.kicad_pcb) · [Kiểm tra hành trình](design/longitudinal/travel.txt)
 
-**Bố trí dự kiến.** Main nằm phía trên Safety 57 × 66 mm và Power 28 × 66 mm. Cả hai bo dưới và chân cắm đang dùng kích thước, vị trí và sơ đồ chân tạm. J9 nhận 5 V qua dây có khóa. J10 nối trực tiếp tới Safety bằng SPI5 và STOP_REQ tới ngắt riêng. Safety đảm nhiệm hai cặp OSSD, EDM và bốn đầu vào. J4 đưa bốn cặp MDI tới cụm M12 có biến áp cách ly. Cụm Ethernet đã dời sang trái. Không cần tháo cụm này khi dùng J2 theo phương án mới.
+**Hướng lắp Rev 1.** Ba bo Safety, Main và Power dựng đứng, song song với trục ống kính và trượt cùng nhau theo chiều sâu 120 mm. Main ở giữa để nối thẳng tới hai bo bên cạnh. Cụm quang học, cụm Ethernet, ba bo và tấm sau cùng di chuyển. Khung trước và thân ống giữ nguyên vị trí.
 
-**Bảo trì USB-C.** [Xem hình 3D](design/stack/service.png) · [Bản vẽ kiểm tra khe hở](design/stack/usb-service.svg). Ngắt nguồn, mở nắp trên, hạ đầu cắm có dây đi lên rồi trượt 8 mm về phía Main. Giữ nguyên mặt sau, J4 và dây Safety. Thân đầu cắm thử rộng 11,5 mm, cao 6 mm và sâu 14 mm, cách bo Ethernet 2,25 mm và cách vùng đầu cắm J10 ít nhất 0,775 mm theo mô hình. Đầu cắm rộng 14 mm vẫn lấn sang vùng J10. Cần thử đầu cắm thực tế và kiểm tra dung sai trước khi chốt vỏ. USB chỉ dùng để bảo trì, nguồn vận hành vẫn qua J9.
+**Đối chiếu tài liệu.** Hình tách cụm ở slide 1 ghi ba phần vỏ gồm khung trước, thân dạng ống và tấm sau. Kích thước ngoài là 100 × 60 × 120 mm. Slide 2 phân chia chức năng điện giữa ba bo. Nhóm đã chọn hướng trượt dọc. Kích thước tạm 70 × 46 × 1,6 mm mỗi bo, thứ tự ba bo và vị trí đầu nối vẫn cần duyệt. Slide 1 vẽ hai cổng M12, slide 2 yêu cầu ba. Bản thử dành chỗ cho ba cổng.
 
-**Các điểm cần xác nhận.** Slide 1 minh họa hai cổng M12, slide 2 yêu cầu ba cổng. Mô hình tạm theo slide 2. Phương án một USB-C bỏ probe STLINK-V3EC tích hợp cần được duyệt. Chưa chốt cách ly giữa hai bo, trạng thái an toàn khi mất nguồn, watchdog và mạch bảo vệ. Mục tiêu dưới 100 µs áp dụng cho báo sự kiện, chưa có số đo thời gian dừng máy.
+| Cụm bo nhìn từ phía ống kính | Mặt linh kiện của Main khi ẩn hai bo bên |
+|:---:|:---:|
+| [![Cả ba bo trên cùng giá trượt](design/longitudinal/cassette.png)](design/longitudinal/plan.svg) | [![Main với Ethernet bên trái và camera bên phải](design/longitudinal/main.png)](design/longitudinal/board.csv) |
 
-[Bố trí thử theo 44 đường tín hiệu](design/schematic/placement/TNK-Rev1-buses.kicad_pcb) · [So sánh vị trí điện trở](design/schematic/placement/README.md) · [Đối chiếu sơ đồ và PCB cũ](design/schematic/placement-gaps.csv)
+**Bảo trì.** [Xem USB-C sau khi kéo cụm bo ra](design/longitudinal/usb.png) · [Bản vẽ lối cắm](design/longitudinal/service.svg). Ngắt nguồn và cáp ngoài, đỡ giá trượt rồi kéo tấm sau ra 80 mm. Cắm J2 từ cạnh trên. Cụm Ethernet và dây Safety vẫn gắn trên giá. J2 chỉ dùng để bảo trì, nguồn chạy qua J9. Trong mô hình, đầu USB cách mép ống 30 mm, còn mép khe thẻ cách 9,6 mm. Phải thử với đầu cắm, ray và gioăng thực tế.
 
-Bản thử mới có 89 net chọn lọc, 179 pad được gán và 90 kết nối chưa đi dây. PCB cũ bên dưới vẫn dùng để so sánh cơ khí. Chưa đồng bộ footprint toàn bộ sơ đồ. Không dùng hai bản này để xuất Gerber.
+**Điểm cần duyệt.** Khoảng hở danh định nhỏ nhất giữa giá trượt và thân ống là 1 mm. Khoảng cách từ miệng J4 và J5 đến bo đối diện lần lượt là 6,30 và 4,07 mm trước khi trừ đầu nối. Cần kiểm tra cáp, chốt và tiếp xúc tản nhiệt. Safety đảm nhiệm hai cặp OSSD, EDM và bốn đầu vào. Chưa chốt cách ly, watchdog và phản ứng khi mất nguồn. Mục tiêu dưới 100 µs áp dụng cho báo sự kiện. Phương án bỏ probe STLINK-V3EC tích hợp vẫn cần duyệt.
+
+**Trạng thái PCB.** [Bản thử mới](design/longitudinal/board-checks.txt) có 69 vị trí, 89 net chọn lọc, 179 pad đã gán và 90 kết nối chưa đi dây. Diện tích Main giảm 31,7% so với bản 76 × 62 mm. Cần bố trí phần còn lại của mạch và đồng bộ footprint trước khi đánh giá khả năng đi dây. Chưa xuất Gerber. [So sánh vị trí điện trở trên bo ban đầu](design/schematic/placement/README.md) · [Đối chiếu sơ đồ và PCB ban đầu](design/schematic/placement-gaps.csv)
 
 **Rà soát sơ đồ.** Đã kiểm tra 14 trang, 289 linh kiện kể cả 7 vị trí DNP và 264 chân MCU. ERC không báo lỗi hay cảnh báo. Trang 13 bổ sung D8–D10 để bảo vệ VBUS và hai đường CC. U8 đang chọn chế độ 0,5 A. Cần kiểm tra nhiệt, dòng khởi động và độ ổn định của nguồn 1,8 V với tổng điện dung danh định 36,1 µF trước khi cho phép sản xuất. [Chi tiết đối chiếu và các điểm còn mở](design/schematic/README.md).
 
-## Bố trí Main ban đầu
+## Bố trí Main ban đầu để đối chiếu
+
+Các hình 76 × 62 mm bên dưới và [phương án xếp ngang cũ](design/stack/README.md) chỉ dùng làm tài liệu tham khảo. Bo này không thể dựng đứng trong thân ống cao 60 mm.
 
 Bo 76 × 62 × 1,6 mm, sáu lớp đồng. Khi vận hành, Main nhận 5 V qua J9 từ Power Board. Chỉ lắp một USB-C nội bộ ở J2 để nạp và khôi phục. Vỏ không cần khoét lỗ USB.
 
@@ -37,14 +43,14 @@ Cạnh trên của ảnh hướng về các cổng M12. Cạnh dưới hướng 
 | Vị trí | Chức năng và yêu cầu phối hợp |
 |---|---|
 | **J9 · Nguồn** | 24 V → Power Board → cáp có khóa → 5 V vào Main. Dự kiến dùng Harwin G125-MS10605L1P với ba tiếp điểm 5 V và ba tiếp điểm hồi. Khi thử riêng, ngắt Power rồi cắm nguồn bàn 5 V có giới hạn dòng vào cùng J9. Không ghép song song hai nguồn. |
-| **J10 · Safety** | Đầu JST GH 12 chân hướng ra cạnh sau, dưới khe microSD. SPI và STOP_REQ đi riêng tới Safety. Power cấp riêng cho Safety. Cần chốt mức logic, cách ly, hướng cáp và khoảng hở khi tháo thẻ. |
+| **J10 · Safety** | Đầu JST GH 12 chân hướng ra cạnh sau, trên mặt Main hướng về Safety. SPI và STOP_REQ đi riêng tới Safety. Power cấp riêng cho Safety. Cần chốt mức logic, cách ly, hướng cáp và khoảng hở khi tháo thẻ. |
 | **J2 · USB-C** | USB1 HS của STM32N6 dùng cho dịch vụ nội bộ. VBUS chỉ dùng để phát hiện kết nối. Giữ J2 đến khi thử thành công cả nạp bộ nhớ NOR và khôi phục sau khi khóa debug. |
 | **J7, J8 · Đồ gá** | [14 pad tiếp xúc](design/fixture.csv) cho SWD, NRST, BOOT0/1, UART và chân dự phòng. H5, H6 định vị đồ gá. VTref chỉ để đo mức điện áp. Sơ đồ chân riêng, chưa chốt để sản xuất. |
 | **J1, U5, D3, SW1–SW3** | Để trống cổng USB-C của ST-LINK, khối probe, LED debug và các nút. Vẫn giữ vị trí cho bản kiểm thử. Cần xác nhận thay đổi so với yêu cầu ST-LINK tích hợp trong V1.2 và đối chiếu 67 linh kiện thụ động tạm xếp vào nhóm này với sơ đồ nguyên lý. |
 | **J4 · Ethernet** | STM32N657X0H3Q → RGMII → PHY Gigabit trên Main → bốn cặp MDI qua flex ngắn 100 Ω → biến áp tại cụm M12 X-coded. Đường mạng đi riêng, không qua bo nguồn. |
 | **J3, J5, J6** | microSD, CSI-2 22 chân và đầu LED riêng. Đối chiếu chân và nguồn của module IMX335 thực tế. |
 
-## Mở và kiểm tra
+## Mở và kiểm tra bản Main 76 × 62 mm ban đầu
 
 Trong KiCad, bật **F.Fab / B.Fab** để xem thân linh kiện, **F.CrtYd / B.CrtYd** để xem vùng chiếm chỗ và **Dwgs.User** để xem lối ra cáp, vùng cắm J9 và đồ gá. Chọn footprint và nhấn `M` để di chuyển. Tọa độ tính từ góc trên bên trái khi nhìn từ trên, X sang phải, Y về phía camera. Sửa PCB không tự cập nhật CSV, hình hay PDF.
 

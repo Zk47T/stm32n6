@@ -1,0 +1,39 @@
+5 PCB envelopes and 13 Main part envelopes checked in the straight tube.
+Main edge-on package 70 x 46 mm. Component dimensions taken from ../placement.csv.
+Gap between Safety and Main faces                                  31.800 mm
+Gap between Main and Power faces                                   33.400 mm
+Card top to inner wall, excluding hardware                          5.000 mm
+J2 fitted receptacle to inner wall                                  2.900 mm
+Main front edge to optics PCB                                       3.000 mm
+OUT rear reservation to tube bore                                   3.000 mm
+ETH rear reservation to tube bore                                   4.000 mm
+IN rear reservation to tube bore                                    3.000 mm
+OUT to ETH rear reservation                                         9.000 mm
+OUT to IN rear reservation                                         42.000 mm
+ETH to IN rear reservation                                          9.000 mm
+J4 mouth to partner PCB, before socket or stiffener                 6.300 mm
+J5 mouth to partner PCB, before socket or stiffener                 4.070 mm
+J9 between two mated profiles                                      17.300 mm
+J9 straight allowance at each exit for two trial bends              2.300 mm
+J9 span between bend tangencies                                    17.300 mm
+J10 transverse straight between two R9 turns                        9.550 mm
+J10 straight run from each header to turn                           8.300 mm
+J10 bundle to inner rear plate                                      2.250 mm
+J10 bundle below Ethernet carrier                                   1.200 mm
+J10 bundle below rear M12 reservations                              2.200 mm
+J2 plug edge to microSD body in Y                                   5.600 mm
+J2 plug envelope reaches lip at this withdrawal                    50.000 mm
+J3 socket width reaches lip at this withdrawal                     70.400 mm
+J2 plug to tube lip at trial withdrawal                            30.000 mm
+J3 edge to tube lip at trial withdrawal                             9.600 mm
+Seated closed housing blocks USB access as intended.
+Nominal checks exclude engagement, strain relief, latch reach, tolerances,
+rail hardware, protruding fasteners, thermal interfaces and cable qualification.
+The J4 and J5 spans need real mating hardware. No electrical or sealing claim.
+Rejected test case  /  closed sleeve
+Rejected test case  /  partial stroke
+Rejected test case  /  old board height
+Rejected test case  /  J10 / Ethernet
+Rejected test case  /  two M12s collide
+Rejected test case  /  oversize J9
+Rejected test case  /  J3 / J2

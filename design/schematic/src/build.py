@@ -462,7 +462,7 @@ s.notes(14,177,['Use a regular GPIO input on PA9 with inverted polarity. Attach 
    'B4 and C4 on U1 must float. Unused UCPD and USB2 tuning and ID pins stay open. Check unused USB2 grounding in mixed operation with ST.',
    'Place F2 and D8–D10 at J2 with short return paths. D8 cathode is pin 1 on VBUS. Validate clamp limits, ESD and 90 ohm differential routing.',
    'ES0620 section 2.15.1 rules out the dedicated VBUS balls. Prove GPIO attach and detach with target power absent, ramping and stable.',
-   'Remove lid, lower the slim upward-exit lead and slide it into J2. Keep the Ethernet carrier fitted. VBUS never powers Main.'])
+   'Power down and withdraw the rear cartridge before using J2 on the upper edge. Keep J4 attached. VBUS never powers Main.'])
 s=page('14-reserved','Unused balls','Unused GPIOs    /    deliberate open circuits',
       'Every VFBGA264 ball appears once across the U1 units    •    verify ROM behavior, firmware initialization and any future SKU before reassigning')
 spare=sorted([b for b in mcu if b not in taken],key=lambda b:mcu[b]['pin'])
