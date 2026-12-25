@@ -1,0 +1,35 @@
+REV 1  /  PLACEMENT COMPARISON  /  mm
+Test an unchanged turn in plan. Same port faces, card spacing and 46 mm height.
+70 × 46 boards. Trial sleeve bore 96 × 56 before rails, hardware and tolerance.
+A 60 mm card is a width-only screen. Parts and harnesses would need re-placement.
+
+Across 70 × 46, X 15..85  |  area 3220 mm²  |  J10 to left wall -4.75  |  right board edge to wall 13.00
+Across 70 × 46, X 22..92  |  area 3220 mm²  |  J10 to left wall +2.25  |  right board edge to wall 6.00
+Across 60 × 46, X 20..80  |  area 2760 mm²  |  J10 to left wall +0.25  |  right board edge to wall 18.00
+
+Turned cards, X offset +0 mm
+Power Y 24.0..25.6
+Main Y 59.0..60.6
+Safety Y 92.4..94.0
+J4 mouth to unchanged partner PCB point  |  lengthwise 6.30  |  turned 53.36  |  turned chord intersects Main, Power
+J5 mouth to unchanged partner PCB point  |  lengthwise 4.07  |  turned 50.87  |  turned chord intersects Safety
+
+Turned cards, X offset +7 mm
+Power Y 24.0..25.6
+Main Y 59.0..60.6
+Safety Y 92.4..94.0
+J4 mouth to unchanged partner PCB point  |  lengthwise 6.30  |  turned 49.58  |  turned chord intersects Main, Power
+J5 mouth to unchanged partner PCB point  |  lengthwise 4.07  |  turned 56.14  |  turned chord intersects Safety
+These distances describe the geometry only. Neither obstructed line can serve as a cable path.
+The rotated calculation omits mating bodies, clips, bend radii, outer shields and the new support system.
+
+TEMPORARY PLACEMENT ALTERNATIVE  /  Existing 70 × 46 Main outline
+Disposable KiCad copy. Active CAD unchanged. Connector copper and latch sweeps remain open.
+KiCad subset DRC 0 geometric violations, 90 unrouted connections. 69 references checked.
+J4  trial board xy ( 6.00, 13.30)    nearest same-face box U4 at 1.000
+J5  trial board xy (61.05, 20.50)    nearest same-face box J8 at 1.540
+J7  trial board xy (58.00,  5.60)    nearest same-face box J8 at 1.100
+J8  trial board xy (58.00,  9.50)    nearest same-face box J7 at 1.100
+J4 exposed span, 1.48 trial socket: 4.82 -> 6.82
+J5 exposed span, 1.48 trial socket: 2.59 -> 7.59
+Body spacing only. Redraw fixture and edge exits before adoption. No FPC length qualification.

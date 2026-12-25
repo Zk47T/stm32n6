@@ -2,11 +2,13 @@
 
 [Requirements](requirements.md) · [14-sheet schematic](schematic/TNK-Rev1.pdf) · [KiCad source and audit](schematic/README.md) · [Contact schedule](schematic/interfaces.csv) · [Assembly and rear panel](longitudinal/README.md) · [High-speed placement trial](schematic/placement/README.md)
 
-[![Three upright cards sliding with the rear plate along the optical axis](longitudinal/tube.png)](longitudinal/cassette.png)
+[![Three upright cards sliding with the rear plate along the optical axis](../img/tube.png)](../img/cassette.png)
+
+[Design gallery](../img/) · [Mounting comparison](../img/orientation.svg) · [EU/EEA assessment and pre-compliance tests](longitudinal/approval.md)
 
 **The three boards slide together.** [Mainboard-Team slides 1 and 2](requirements.md) describe the tubular enclosure and electrical partition. The chosen arrangement puts Main between Safety and Power along the 120 mm lens axis. The rear plate, card supports, Ethernet adapter and front optics travel together. See the [mechanical review](longitudinal/README.md), [A3 drawings](longitudinal/TNK-Rev1-cartridge.pdf) and [Blender scenes](longitudinal/cassette.blend).
 
-[The 70 × 46 mm KiCad Main](longitudinal/TNK-Rev1-longitudinal.kicad_pcb) is an incomplete placement of 69 references with 44 selected bus paths. Check the [physical clearances](longitudinal/checks.txt) and [unrouted items](longitudinal/board-checks.txt). J2 and J3 move to the upper service edge. Disconnect external cables and withdraw the cartridge before [connecting USB](longitudinal/usb.png). J4 goes directly to the rear Ethernet carrier. J9 and J10 face their respective peers. Verify both short flex assemblies and the heat path to the tube.
+[The 70 × 46 mm KiCad Main](longitudinal/TNK-Rev1-longitudinal.kicad_pcb) is an incomplete placement of 69 references with 44 selected bus paths. Check the [physical clearances](longitudinal/checks.txt) and [unrouted items](longitudinal/board-checks.txt). J2 and J3 move to the upper service edge. Disconnect external cables and withdraw the cartridge before [connecting USB](../img/usb.png). J4 goes directly to the rear Ethernet carrier. J9 and J10 face their respective peers. Verify both short flex assemblies and the heat path to the tube.
 
 The [original horizontal stack](stack/README.md), [76 × 62 mm placement](TNK-Rev1.kicad_pcb) and [bus ordering trial](schematic/placement/README.md) remain available for comparison. Their lid access and mounting dimensions do not carry over. The [native schematic](schematic/TNK-Rev1.kicad_pro) remains the circuit reference. No PCB here has full schematic parity or a manufacturing release.
 

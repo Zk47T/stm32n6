@@ -4,9 +4,13 @@
 
 [Yêu cầu theo slide V1.2](design/requirements.md) · [Sơ đồ PDF 14 trang](design/schematic/TNK-Rev1.pdf) · [Dự án KiCad](design/schematic/TNK-Rev1.kicad_pro) · [Bảng chân J4–J10](design/schematic/interfaces.csv) · [Kết quả kiểm tra](design/schematic/review.txt)
 
-[![Cụm ba bo trượt ra cùng tấm sau theo trục ống kính](design/longitudinal/tube.png)](design/longitudinal/cassette.png)
+[![Cụm ba bo trượt ra cùng tấm sau theo trục ống kính](img/tube.png)](img/cassette.png)
 
 [Ba bo và cụm quang học](design/longitudinal/README.md) · [Bản vẽ A3](design/longitudinal/TNK-Rev1-cartridge.pdf) · [Blender](design/longitudinal/cassette.blend) · [Main 70 × 46 mm trong KiCad](design/longitudinal/TNK-Rev1-longitudinal.kicad_pcb) · [Kiểm tra hành trình](design/longitudinal/travel.txt)
+
+[Thư mục ảnh thiết kế](img/) · [So sánh hai hướng lắp](img/orientation.svg) · [Đánh giá cho EU/EEA](design/longitudinal/approval.md)
+
+**Đề xuất cho bản thử EU/EEA.** Giữ ba bo 70 × 46 mm chạy dọc thân máy. Xoay ngang vẫn vừa lòng ống nếu chỉ tính PCB. Với cách đi dây hiện tại, dây J10 lấn vào thành ống 4,75 mm. Dịch cả cụm 7 mm khắc phục được điểm này, nhưng đường thẳng từ Main đến cụm Ethernet và camera vẫn bị chắn. Cần thử cáp thật, lối thoát nhiệt và EMC trên máy lắp kín. Chưa xác định chức năng bảo vệ người. Không dùng mẫu thử để bảo đảm an toàn cho người vận hành máy.
 
 **Hướng lắp Rev 1.** Ba bo Safety, Main và Power dựng đứng, song song với trục ống kính và trượt cùng nhau theo chiều sâu 120 mm. Main ở giữa để nối thẳng tới hai bo bên cạnh. Cụm quang học, cụm Ethernet, ba bo và tấm sau cùng di chuyển. Khung trước và thân ống giữ nguyên vị trí.
 
@@ -14,9 +18,9 @@
 
 | Cụm bo nhìn từ phía ống kính | Mặt linh kiện của Main khi ẩn hai bo bên |
 |:---:|:---:|
-| [![Cả ba bo trên cùng giá trượt](design/longitudinal/cassette.png)](design/longitudinal/plan.svg) | [![Main với Ethernet bên trái và camera bên phải](design/longitudinal/main.png)](design/longitudinal/board.csv) |
+| [![Cả ba bo trên cùng giá trượt](img/cassette.png)](design/longitudinal/plan.svg) | [![Main với Ethernet bên trái và camera bên phải](img/main.png)](design/longitudinal/board.csv) |
 
-**Bảo trì.** [Xem USB-C sau khi kéo cụm bo ra](design/longitudinal/usb.png) · [Bản vẽ lối cắm](design/longitudinal/service.svg). Ngắt nguồn và cáp ngoài, đỡ giá trượt rồi kéo tấm sau ra 80 mm. Cắm J2 từ cạnh trên. Cụm Ethernet và dây Safety vẫn gắn trên giá. J2 chỉ dùng để bảo trì, nguồn chạy qua J9. Trong mô hình, đầu USB cách mép ống 30 mm, còn mép khe thẻ cách 9,6 mm. Phải thử với đầu cắm, ray và gioăng thực tế.
+**Bảo trì.** [Xem USB-C sau khi kéo cụm bo ra](img/usb.png) · [Bản vẽ lối cắm](design/longitudinal/service.svg). Ngắt nguồn và cáp ngoài, đỡ giá trượt rồi kéo tấm sau ra 80 mm. Cắm J2 từ cạnh trên. Cụm Ethernet và dây Safety vẫn gắn trên giá. J2 chỉ dùng để bảo trì, nguồn chạy qua J9. Trong mô hình, đầu USB cách mép ống 30 mm, còn mép khe thẻ cách 9,6 mm. Phải thử với đầu cắm, ray và gioăng thực tế.
 
 **Điểm cần duyệt.** Khoảng hở danh định nhỏ nhất giữa giá trượt và thân ống là 1 mm. Khoảng cách từ miệng J4 và J5 đến bo đối diện lần lượt là 6,30 và 4,07 mm trước khi trừ đầu nối. Cần kiểm tra cáp, chốt và tiếp xúc tản nhiệt. Safety đảm nhiệm hai cặp OSSD, EDM và bốn đầu vào. Chưa chốt cách ly, watchdog và phản ứng khi mất nguồn. Mục tiêu dưới 100 µs áp dụng cho báo sự kiện. Phương án bỏ probe STLINK-V3EC tích hợp vẫn cần duyệt.
 

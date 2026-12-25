@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080">
+<rect x="0" y="0" width="1600" height="1080" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="66" y="50" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="start" transform="rotate(0 66 50)">TnK    /    REV 1      •      MOUNTING STUDY</text>
+<text x="1534" y="50" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="end" transform="rotate(0 1534 50)">PLAN VIEW     /     SAME SCALE</text>
+<text x="66" y="112" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="44" text-anchor="start" transform="rotate(0 66 112)">How the three boards fit inside the camera</text>
+<text x="66" y="158" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="23" text-anchor="start" transform="rotate(0 66 158)">Both layouts use 70 × 46 mm cards. Lens and Ethernet landings stay fixed. The tube measures 100 × 60 × 120 mm outside.</text>
+<text x="89" y="225" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="27" text-anchor="start" transform="rotate(0 89 225)">A    Lengthwise   /   current design</text>
+<rect x="89.0" y="288.0" width="660.0" height="550.0" rx="7" fill="#dde6e9" stroke="#42535d" stroke-width="2"/>
+<rect x="111.0" y="299.0" width="616.0" height="528.0" rx="0" fill="#f4f7f8" stroke="#97aab3" stroke-width="1"/>
+<rect x="727.0" y="288.0" width="22.0" height="550.0" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="89.0" y="288.0" width="22.0" height="550.0" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="182.5" y="480.5" width="24.20000000000003" height="165.0" rx="2" fill="#42535d" stroke="#44606b" stroke-width="1.5"/>
+<rect x="138.5" y="486.0" width="44.0" height="154.0" rx="2" fill="#122c39" stroke="#44606b" stroke-width="1.5"/>
+<rect x="94.5" y="491.5" width="44.0" height="143.0" rx="2" fill="#122c39" stroke="#44606b" stroke-width="1.5"/>
+<path d="M138.5 497.0 L138.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M133.0 497.0 L133.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M127.5 497.0 L127.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M122.0 497.0 L122.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M116.5 497.0 L116.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M111.0 497.0 L111.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M105.5 497.0 L105.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M100.0 497.0 L100.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<rect x="646.7" y="494.25" width="8.800000000000008" height="137.5" rx="0" fill="#007568" stroke="none" stroke-width="1"/>
+<rect x="206.70000000000005" y="403.5" width="8.799999999999969" height="319.0" rx="0" fill="#69418a" stroke="none" stroke-width="1"/>
+<rect x="661.0" y="332.0" width="66.0" height="99.0" rx="4" fill="#e2ebef" stroke="#8299a3" stroke-width="1.4"/>
+<text x="694.0" y="387.5" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="14" text-anchor="middle" transform="rotate(0 694.0 387.5)">OUT</text>
+<rect x="661.0" y="513.5" width="66.0" height="99.0" rx="4" fill="#e2ebef" stroke="#8299a3" stroke-width="1.4"/>
+<text x="694.0" y="569.0" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="14" text-anchor="middle" transform="rotate(0 694.0 569.0)">ETH</text>
+<rect x="661.0" y="695.0" width="66.0" height="99.0" rx="4" fill="#e2ebef" stroke="#8299a3" stroke-width="1.4"/>
+<text x="694.0" y="750.5" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="14" text-anchor="middle" transform="rotate(0 694.0 750.5)">IN</text>
+<rect x="232.0" y="370.5" width="385.0" height="8.800000000000008" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<rect x="232.0" y="554.2" width="385.0" height="8.800000000000008" rx="0" fill="#007568" stroke="none" stroke-width="1"/>
+<rect x="232.0" y="746.7" width="385.0" height="8.799999999999969" rx="0" fill="#a84c15" stroke="none" stroke-width="1"/>
+<polyline points="612.60,390.99 658.25,390.99 660.84,391.06 663.42,391.26 665.99,391.60 668.54,392.07 671.06,392.67 673.55,393.41 675.99,394.28 678.38,395.27 680.72,396.38 683.00,397.62 685.21,398.97 687.35,400.44 689.40,402.02 691.37,403.70 693.25,405.49 695.04,407.37 696.72,409.34 698.30,411.39 699.76,413.53 701.12,415.74 702.35,418.01 703.47,420.35 704.46,422.75 705.33,425.19 706.06,427.68 706.67,430.20 707.14,432.74 707.48,435.31 707.68,437.90 707.75,440.49 707.75,493.01 707.68,495.60 707.48,498.19 707.14,500.76 706.67,503.30 706.06,505.82 705.33,508.31 704.46,510.75 703.47,513.15 702.35,515.49 701.12,517.76 699.76,519.97 698.30,522.11 696.72,524.16 695.04,526.13 693.25,528.01 691.37,529.80 689.40,531.48 687.35,533.06 685.21,534.53 683.00,535.88 680.72,537.12 678.38,538.23 675.99,539.22 673.55,540.09 671.06,540.83 668.54,541.43 665.99,541.90 663.42,542.24 660.84,542.44 658.25,542.51 612.60,542.51" fill="none" stroke="#165583" stroke-width="13.75" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="582.9" y="379.3" width="29.699999999999992" height="23.375" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<rect x="582.9" y="530.825" width="29.699999999999992" height="23.375" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<polyline points="612.05,547.33 646.70,547.33" fill="none" stroke="#007568" stroke-width="5" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="612.05" cy="547.325" r="5.5" stroke="#007568" stroke-width="3" fill="#ffffff"/>
+<polyline points="237.88,547.60 215.50,547.60" fill="none" stroke="#007568" stroke-width="5" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="237.88499999999996" cy="547.6" r="5.5" stroke="#007568" stroke-width="3" fill="#ffffff"/>
+<polyline points="562.00,563.00 562.00,619.92 559.25,633.40 551.77,644.62 540.44,652.10 527.08,654.85 431.93,654.85 418.45,657.60 407.23,665.08 399.75,676.41 397.00,689.77 397.00,746.70" fill="none" stroke="#a84c15" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="424.5" y="349.0" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(0 424.5 349.0)">SAFETY</text>
+<text x="424.5" y="530.5" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(0 424.5 530.5)">MAIN</text>
+<text x="424.5" y="794.5" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(0 424.5 794.5)">POWER</text>
+<text x="589.5" y="464.5" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 589.5 464.5)">J10</text>
+<text x="606.0" y="602.0" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 606.0 602.0)">J4</text>
+<text x="248.5" y="602.0" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 248.5 602.0)">J5</text>
+<text x="391.5" y="437.0" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(0 391.5 437.0)">STOP_REQ  +  SPI5</text>
+<text x="485.0" y="684.5" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 485.0 684.5)">J9   /   5 V</text>
+<text x="89" y="873" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="start" transform="rotate(0 89 873)">LENS</text>
+<text x="419" y="873" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 419 873)">120 mm optical axis</text>
+<text x="749" y="873" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="end" transform="rotate(0 749 873)">REAR PLATE</text>
+<text x="851" y="225" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="27" text-anchor="start" transform="rotate(0 851 225)">B    Crosswise   /   centred rotation</text>
+<rect x="851.0" y="288.0" width="660.0" height="550.0" rx="7" fill="#dde6e9" stroke="#42535d" stroke-width="2"/>
+<rect x="873.0" y="299.0" width="616.0" height="528.0" rx="0" fill="#f4f7f8" stroke="#97aab3" stroke-width="1"/>
+<rect x="1489.0" y="288.0" width="22.0" height="550.0" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="851.0" y="288.0" width="22.0" height="550.0" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="944.5" y="480.5" width="24.20000000000003" height="165.0" rx="2" fill="#42535d" stroke="#44606b" stroke-width="1.5"/>
+<rect x="900.5" y="486.0" width="44.0" height="154.0" rx="2" fill="#122c39" stroke="#44606b" stroke-width="1.5"/>
+<rect x="856.5" y="491.5" width="44.0" height="143.0" rx="2" fill="#122c39" stroke="#44606b" stroke-width="1.5"/>
+<path d="M900.5 497.0 L900.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M895.0 497.0 L895.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M889.5 497.0 L889.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M884.0 497.0 L884.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M878.5 497.0 L878.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M873.0 497.0 L873.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M867.5 497.0 L867.5 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<path d="M862.0 497.0 L862.0 629.0" fill="none" stroke="#44606b" stroke-width="1" stroke-dasharray="none"/>
+<rect x="1408.7" y="494.25" width="8.800000000000008" height="137.5" rx="0" fill="#007568" stroke="none" stroke-width="1"/>
+<rect x="968.7" y="403.5" width="8.799999999999969" height="319.0" rx="0" fill="#69418a" stroke="none" stroke-width="1"/>
+<rect x="1423.0" y="332.0" width="66.0" height="99.0" rx="4" fill="#e2ebef" stroke="#8299a3" stroke-width="1.4"/>
+<text x="1456.0" y="387.5" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="14" text-anchor="middle" transform="rotate(0 1456.0 387.5)">OUT</text>
+<rect x="1423.0" y="513.5" width="66.0" height="99.0" rx="4" fill="#e2ebef" stroke="#8299a3" stroke-width="1.4"/>
+<text x="1456.0" y="569.0" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="14" text-anchor="middle" transform="rotate(0 1456.0 569.0)">ETH</text>
+<rect x="1423.0" y="695.0" width="66.0" height="99.0" rx="4" fill="#e2ebef" stroke="#8299a3" stroke-width="1.4"/>
+<text x="1456.0" y="750.5" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="14" text-anchor="middle" transform="rotate(0 1456.0 750.5)">IN</text>
+<rect x="994.0" y="370.5" width="8.799999999999969" height="385.0" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<rect x="1177.7" y="370.5" width="8.800000000000008" height="385.0" rx="0" fill="#007568" stroke="none" stroke-width="1"/>
+<rect x="1370.2" y="370.5" width="8.799999999999969" height="385.0" rx="0" fill="#a84c15" stroke="none" stroke-width="1"/>
+<polyline points="1014.49,374.90 1014.49,329.25 1014.56,326.66 1014.76,324.08 1015.10,321.51 1015.57,318.96 1016.17,316.44 1016.91,313.95 1017.78,311.51 1018.77,309.12 1019.88,306.78 1021.12,304.50 1022.47,302.29 1023.94,300.15 1025.52,298.10 1027.20,296.13 1028.99,294.25 1030.87,292.46 1032.84,290.78 1034.89,289.20 1037.03,287.74 1039.24,286.38 1041.51,285.15 1043.85,284.03 1046.25,283.04 1048.69,282.17 1051.18,281.44 1053.70,280.83 1056.24,280.36 1058.81,280.02 1061.40,279.82 1063.99,279.75 1116.51,279.75 1119.10,279.82 1121.69,280.02 1124.26,280.36 1126.80,280.83 1129.32,281.44 1131.81,282.17 1134.25,283.04 1136.65,284.03 1138.99,285.15 1141.26,286.38 1143.47,287.74 1145.61,289.20 1147.66,290.78 1149.63,292.46 1151.51,294.25 1153.30,296.13 1154.98,298.10 1156.56,300.15 1158.03,302.29 1159.38,304.50 1160.62,306.78 1161.73,309.12 1162.72,311.51 1163.59,313.95 1164.33,316.44 1164.93,318.96 1165.40,321.51 1165.74,324.08 1165.94,326.66 1166.01,329.25 1166.01,374.90" fill="none" stroke="#b5362a" stroke-width="13.75" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="1002.8" y="374.9" width="23.375" height="29.70000000000003" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<rect x="1154.325" y="374.9" width="23.37499999999996" height="29.70000000000003" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<polyline points="1170.83,375.45 1408.70,547.33" fill="none" stroke="#b5362a" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<circle cx="1170.825" cy="375.45000000000005" r="5.5" stroke="#b5362a" stroke-width="3" fill="#ffffff"/>
+<circle cx="1374.6" cy="522.6862716763005" r="12" stroke="#b5362a" stroke-width="2" fill="#ffffff"/>
+<path d="M1369.6 527.6862716763005 L1379.6 517.6862716763005" fill="none" stroke="#b5362a" stroke-width="3" stroke-dasharray="none"/>
+<path d="M1369.6 517.6862716763005 L1379.6 527.6862716763005" fill="none" stroke="#b5362a" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="1171.10,749.62 977.50,547.60" fill="none" stroke="#b5362a" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<circle cx="1171.1" cy="749.615" r="5.5" stroke="#b5362a" stroke-width="3" fill="#ffffff"/>
+<circle cx="998.4" cy="569.4084375" r="12" stroke="#b5362a" stroke-width="2" fill="#ffffff"/>
+<path d="M993.4 574.4084375 L1003.4 564.4084375" fill="none" stroke="#b5362a" stroke-width="3" stroke-dasharray="none"/>
+<path d="M993.4 564.4084375 L1003.4 574.4084375" fill="none" stroke="#b5362a" stroke-width="3" stroke-dasharray="none"/>
+<polyline points="1186.50,425.50 1243.42,425.50 1256.90,428.25 1268.12,435.73 1275.60,447.06 1278.35,460.42 1278.35,555.58 1281.10,569.05 1288.58,580.27 1299.91,587.75 1313.28,590.50 1370.20,590.50" fill="none" stroke="#a84c15" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="1269.0" y="398.5" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 1269.0 398.5)">J9</text>
+<text x="1032.5" y="470.0" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(-90 1032.5 470.0)">SAFETY</text>
+<text x="1214.0" y="569.0" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(-90 1214.0 569.0)">MAIN</text>
+<text x="1346.0" y="679.0" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(-90 1346.0 679.0)">POWER</text>
+<text x="1115.0" y="349.0" fill="#b5362a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 1115.0 349.0)">J10</text>
+<text x="1137.0" y="404.0" fill="#b5362a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 1137.0 404.0)">J4</text>
+<text x="1164.5" y="789.0" fill="#b5362a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 1164.5 789.0)">J5</text>
+<text x="1324.0" y="811.0" fill="#b5362a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 1324.0 811.0)">Blocked spans</text>
+<text x="851" y="873" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="start" transform="rotate(0 851 873)">LENS</text>
+<text x="1181" y="873" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 1181 873)">120 mm optical axis</text>
+<text x="1511" y="873" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="end" transform="rotate(0 1511 873)">REAR PLATE</text>
+<path d="M66 898 L1534 898" fill="none" stroke="#dde6e9" stroke-width="2" stroke-dasharray="none"/>
+<text x="89" y="943" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="25" text-anchor="start" transform="rotate(0 89 943)">Direct links to both ends</text>
+<text x="89" y="981" fill="#122c39" font-family="Lato, sans-serif" font-weight="400" font-size="21" text-anchor="start" transform="rotate(0 89 981)">J4 and J5 reach the two carriers without crossing a board.</text>
+<text x="89" y="1015" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="21" text-anchor="start" transform="rotate(0 89 1015)">Check the short flexes and the central heat path.</text>
+<text x="851" y="943" fill="#b5362a" font-family="Lato, sans-serif" font-weight="700" font-size="25" text-anchor="start" transform="rotate(0 851 943)">J10 overlaps the inner wall by 4.75 mm</text>
+<text x="851" y="981" fill="#122c39" font-family="Lato, sans-serif" font-weight="400" font-size="21" text-anchor="start" transform="rotate(0 851 981)">A 7 mm offset clears J10. Both dashed lines still hit boards.</text>
+<text x="851" y="1015" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="21" text-anchor="start" transform="rotate(0 851 1015)">Dashed lines show direct distances through solid boards.</text>
+</svg>

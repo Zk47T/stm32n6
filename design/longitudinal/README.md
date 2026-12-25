@@ -2,9 +2,11 @@
 
 [Assembly and service drawings · A3 PDF](TNK-Rev1-cartridge.pdf) · [Five Blender views](cassette.blend) · [KiCad Main study](TNK-Rev1-longitudinal.kicad_pcb) · [Placement CSV](board.csv) · [Interface assignments](../schematic/interfaces.csv) · [Checks](checks.txt)
 
-[![The rear plate and three cards partly withdrawn from the continuous sleeve](tube.png)](tube.png)
+[![The rear plate and three cards partly withdrawn from the continuous sleeve](../../img/tube.png)](../../img/tube.png)
 
 **All three boards run parallel to the 120 mm optical axis and slide together.** The rear plate carries the three M12 positions. The internal carriage supports Safety, Main, Power and the front optics. The short Ethernet and camera flexes travel with their endpoints. The front frame, cover and indicator light pipes stay with the sleeve. The current model is a trial for mechanical coordination. The contacts, housing internals and peer boards still need approval.
+
+[All five renders](../../img/) · [Lengthwise and crosswise comparison](../../img/orientation.svg) · [EU/EEA assessment](approval.md)
 
 ## What came from the brief
 
@@ -15,7 +17,7 @@
 
 ## Mechanical coordination
 
-[![Open assembly, viewed from the lens end](cassette.png)](plan.svg)
+[![Open assembly, viewed from the lens end](../../img/cassette.png)](plan.svg)
 
 All coordinates use millimetres. X runs across the housing, Y runs from rear to lens and Z runs upward from the floor. See the [top view and panel coordinates](plan.svg) and [geometry input](layout.json). The sleeve runs from Y 4 to 116 with 2 mm trial walls and 3.5 mm inner corner chamfers. Rear connector noses and external plugs extend beyond the 120 mm body. Confirm the installed envelope separately.
 
@@ -41,7 +43,7 @@ The two short flex distances are geometric spans. They cannot be used as purchas
 
 ## Upper-edge service
 
-[![J2 service tool after withdrawal with the Ethernet adapter retained](usb.png)](service.svg)
+[![J2 service tool after withdrawal with the Ethernet adapter retained](../../img/usb.png)](service.svg)
 
 1. Isolate the machine, power down and disconnect all external field cables. Support the assembly, release the rear retention and pull the complete cartridge straight back. Never pull on a flex or harness.
 2. At **80 mm withdrawal**, a 14 × 7 × 18 mm trial USB overmold clears the sleeve lip by 30 mm. The J3 socket edge clears by 9.6 mm. Fit J2 from above with Ethernet and Safety still attached. Check actual cable strain relief and card handling. J2 is internal and its VBUS is sense-only. Use J9 for controlled bench power.
@@ -51,7 +53,7 @@ The [saved-model check](travel.txt) tests straight translation through the nomin
 
 ## Main placement
 
-[![Component side of the upright Main with the two peer cards hidden](main.png)](TNK-Rev1-longitudinal.kicad_pcb)
+[![Component side of the upright Main with the two peer cards hidden](../../img/main.png)](TNK-Rev1-longitudinal.kicad_pcb)
 
 In KiCad, left is rear and right is lens. Board x = Y − 24 and board y = 53 − Z. F.Cu faces Safety. B.Cu faces Power. Toggle F.Fab, B.Fab, Dwgs.User and Cmts.User for component bodies, clearances and notes. The 2.10 mm J2 overhang leaves 2.90 mm to the closed sleeve. Leave the entire upper service edge accessible after withdrawal.
 
@@ -70,4 +72,4 @@ python3 design/longitudinal/board.py --check
 blender --background --factory-startup --python-exit-code 1 --python design/longitudinal/travel.py
 ```
 
-Omit `--check` to regenerate the KiCad study, CSV and report from the bus placement and [layout.json](layout.json). To rebuild the renders and model, run `TNK_SAMPLES=22 blender --background --factory-startup --python-exit-code 1 --python design/longitudinal/model.py` before the travel check. The [source notices](../NOTICES.md) cover the reference assets and fonts.
+Omit `--check` to regenerate the KiCad study, CSV and report from the bus placement and [layout.json](layout.json). To rebuild the renders and model, run `TNK_SAMPLES=22 blender --background --factory-startup --python-exit-code 1 --python design/longitudinal/model.py` before the travel check. Default output places the five PNG views in [img](../../img/) and the Blender file here. Set `TNK_OUT` to redirect both to a scratch directory. The [source notices](../NOTICES.md) cover the reference assets and fonts.

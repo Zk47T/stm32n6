@@ -19,6 +19,8 @@ from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parent
 OUT = Path(os.getenv("TNK_OUT", ROOT))
+IMAGES = Path(os.getenv("TNK_OUT", ROOT.parents[1] / "img"))
+IMAGES.mkdir(parents=True, exist_ok=True)
 DRAFT = bool(os.getenv("DRAFT"))
 OUT.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -947,13 +949,11 @@ for sc in (cam1, cam2, cam3, cam4):
     )
 S.collection.children.unlink(case)
 B.collections.remove(case)
-jobs = [(cam1, "cassette"), (cam2, "tube"), (cam4, "usb"), (cam5, "main")]
-if DRAFT:
-    jobs.append((cam3, "closed"))
+jobs = [(cam1, "cassette"), (cam2, "tube"), (cam3, "closed"), (cam4, "usb"), (cam5, "main")]
 for sc, key in jobs:
     if os.getenv("VIEW") and os.getenv("VIEW") != key:
         continue
-    sc.render.filepath = str(OUT / (key + ".png"))
+    sc.render.filepath = str(IMAGES / (key + ".png"))
     bpy.ops.render.render(write_still=True, scene=sc.name)
 for sc in (cam1, cam2, cam3, cam4, cam5):
     sc.cycles.device = "CPU"
