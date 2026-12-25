@@ -183,13 +183,16 @@ def check(root, interfaces):
     c.package('U4', map(str, range(1, 42)))
     c.package('J4', map(str, range(1, 16)))
     c.package('J9', ['A1','A2','A3','B1','B2','B3','MP1','MP2'])
-    c.package('J10', map(str, range(1, 13)))
+    j10_spare = [str(i) for i in range(11, 21)] + [f'P{i}' for i in range(1, 5)]
+    c.package('J10', [str(i) for i in range(1, 11)] + j10_spare)
+    for ref, value in [('J10','FX23L-20P-0.5SV12'), ('J9','Keyed 2x3 right-angle SMT')]:
+        require(c.parts[ref].findtext('value') == value, f'Review transverse connector {ref}')
     c.package('J7', map(str, range(1, 11)))
     c.package('J8', map(str, range(1, 5)))
     print('Physical pin coverage passes for U1 (264), U2/U3 (24 each), U4 (41), J4, J7–J10.')
 
     c.isolated('U1.B4','U1.C4','U3.A2','U3.A3','U3.B1','U3.B5','U3.C5',
-               'J9.MP1','J9.MP2','J10.11','J10.12')
+               'J9.MP1','J9.MP2', *('J10.'+pin for pin in j10_spare))
     def cpu(*functions):
         return ['U1.'+pad for pad, fn in balls.items() if fn in functions]
     gnd = c.tied('U1.A17', *cpu('VSS','VSSAPMU','VSSSMPS','VSSA','VSSAON','VREF-',
@@ -394,7 +397,7 @@ def check(root, interfaces):
         else:
             c.path('U1.'+pins[signal], point, link+[(22,), (33,)])
     c.check_bridges(rails)
-    print('J10 STOP and SPI5, four cable-side test taps and 14 J7/J8 fixture pins pass.')
+    print('J10 STOP and SPI5, 14 open J10 contacts, four connector-side test taps and 14 J7/J8 fixture pins pass.')
     c.check_ports(interfaces)
     print('Selected XML topology only. No timing, operating voltage, PCB, OSSD or hardware claim.')
 

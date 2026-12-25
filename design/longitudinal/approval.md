@@ -1,12 +1,14 @@
 # Rev 1 orientation and EU/EEA assessment
 
-**Keep the three lengthwise boards for the next prototype.** They give the current Main direct access to the camera and Ethernet ends of the tube. First prove connector assembly, heat removal from the centre board and optical registration after service. The proposed 70 × 46 mm outlines are still open. No cited conformity route selects a PCB orientation.
+> **Archived packaging study.** Use the [current transverse stack](../transverse/README.md) for board positions, connectors, service and fit. The comparison below tests a simple rotation of the old boards. The current design changes the board order and the cable paths.
+
+**Original recommendation, superseded by the transverse redesign.** Lengthwise boards gave Main direct access to the camera and Ethernet ends of the tube. First prove connector assembly, heat removal from the centre board and optical registration after service. The proposed 70 × 46 mm outlines are still open. No cited conformity route selects a PCB orientation.
 
 **Use the demo for evaluation only.** The product owner has identified the EU/EEA market and has yet to define the safety function. Keep independent machine protection in service. Do not use the prototype to safeguard people. This engineering review is dated 25 December 2026. It covers orientation and the main conformity decisions, with no certification or test result implied.
 
-[![Scale comparison of lengthwise and crosswise mounting](../../img/orientation.svg)](../../img/orientation.svg)
+[![Scale comparison of lengthwise and crosswise mounting](illustrations/orientation.svg)](illustrations/orientation.svg)
 
-[Gallery](../../img/) · [Measured geometry and trial output](orientation-checks.txt) · [Main CAD](TNK-Rev1-longitudinal.kicad_pcb) · [Enclosure and service model](README.md) · [Electrical requirements](../requirements.md)
+[Gallery](illustrations/) · [Measured geometry and trial output](orientation-checks.txt) · [Main CAD](TNK-Rev1-longitudinal.kicad_pcb) · [Enclosure and service model](README.md) · [Electrical requirements](../requirements.md)
 
 ## What fits
 
@@ -68,4 +70,4 @@ A live SPI heartbeat and valid CRC can accompany a missed person. A TMS570 drivi
 
 ### Reproduce the comparison
 
-From the repository root run `python3 design/longitudinal/compare.py` with KiCad 10 Python bindings and `kicad-cli`. Then run `python3 design/longitudinal/compare_view.py` to recreate the [scale drawing](../../img/orientation.svg). The first command checks the active geometry, intersects the alternative straight lines with solid board envelopes and runs DRC on a temporary placement. It writes only the findings to [orientation-checks.txt](orientation-checks.txt). The [existing 3D travel check](travel.txt) covers the longitudinal geometry only.
+From the repository root run `python3 design/longitudinal/compare.py` with KiCad 10 Python bindings and `kicad-cli`. Then run `python3 design/longitudinal/compare_view.py` to recreate the [scale drawing](illustrations/orientation.svg). The first command checks the active geometry, intersects the alternative straight lines with solid board envelopes and runs DRC on a temporary placement. It writes only the findings to [orientation-checks.txt](orientation-checks.txt). The [existing 3D travel check](travel.txt) covers the longitudinal geometry only.

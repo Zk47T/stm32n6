@@ -1,0 +1,34 @@
+{
+  "status": "Rev 1 transverse fit study. Dimensions in mm. No manufacturing release.",
+  "datum": "X to the right seen from lens. Y from rear to lens. Z upward. Use (X,-Y,Z) in right-handed CAD. Local PCB x=X-15, y=53-Z.",
+  "case": {"xyz": [100,120,60], "wall": 2, "end_depth": 4, "lens_xz": [50,30]},
+  "boxes": {
+    "Main": [[15,83.4,7],[85,85,53]],
+    "Safety": [[15,69.8,7],[85,71.4,53]],
+    "Power": [[15,56.2,7],[85,57.8,53]],
+    "Optics": [[21,97,10],[79,98.6,50]],
+    "Ethernet": [[37.5,17,29],[62.5,18.6,55]]
+  },
+  "rear_xz": {"OUT": [17,42], "ETH": [50,42], "IN": [83,42]},
+  "hole_xz": [[19,49],[81,49],[81,11],[19,11]],
+  "mount": {"drill": 2.4, "screw": 2, "length": 45, "spacer": 12, "od": 4.5, "id": 2.4, "reserve_radius": 3.4, "bar_y": [51.2,56.2]},
+  "mates": {
+    "J10": {"xz": [30.5,21.75], "width": 13, "height": 23, "boards": ["Main","Safety"], "pair": ["J10","SJ10"]},
+    "PS1": {"xz": [62,39], "width": 23, "height": 13, "boards": ["Safety","Power"], "pair": ["PS1","PP1"]}
+  },
+  "loops": {
+    "J4": {"start": [15.9,86.4,38.7], "end": [38.5,20.1,38.7], "lane": 8.5, "radius": 5.5, "width": 8.2, "thickness": 0.24},
+    "J5": {"start": [83.93,86.35,32.5], "end": [78,95.65,32.5], "lane": 91, "radius": 4.65, "width": 11.65, "thickness": 0.24},
+    "J9": {"start": [86,79.5,26], "end": [86,61.7,26], "lane": 94, "radius": 6.35, "width": 4.0, "thickness": 2.6}
+  },
+  "tof": {"xz": [81,30], "bore": 12.4, "window_y": [118.5,119.3], "package_y": [116.7,118.2], "seat_base": 98.6, "shim": 1.0, "target_gap": 0.30},
+  "cooling": {
+    "pad": [[40.3,86,20.8],[52.3,87,32.8]],
+    "upright": [[38.3,87,5.7],[54.3,89,34]],
+    "foot": [[38.3,4,3.2],[54.3,89,5.7]],
+    "flange": [[38.3,4,5.7],[54.3,7,16]],
+    "tie": [[22,51.2,3.2],[78,56.2,5.7]]
+  },
+  "service_travel": 100,
+  "j2_tool": {"xyz": [38,86.63,55.1], "width": 14, "depth": 7, "height": 18, "stroke": 8}
+}

@@ -1,0 +1,24 @@
+TNK REV 1  /  TRANSVERSE  /  STEP REIMPORT CHECK  /  mm
+Right-handed STEP axes (X,-Y,Z). Move Cartridge +Y for removal. Keep Fixed stationary.
+72 valid named solids, 62 sliding and 10 fixed.
+Checked 2556 solid pairs. 137 required volume intersections after bounding-box screening.
+No interpenetration over 0.000001 mm3. Face contact is allowed.
+Four drilled layers. Four M2 x 45 screws, twelve 12.0 spacers, two rear anchor bars.
+Grip 42.40, nominal thread engagement 2.60 without washers or lead-in losses.
+H1 screw shank clearance to PCB bores 0.20 radial.
+Flexible link to sleeve, J4 6.38, J5 6.88, J9 2.70.
+J4 clears the Power and Safety PCBs by 6.38 minimum. J9 clears Safety by 6.87.
+Straight withdrawal over 120 clears sleeve. Conservative inboard margin 1.000 at Anchor L nominal thread.
+Nominal ToF shim 1.000. Select against measured pane and seat datums before assembly.
+Window gaps at rest, lens 0.860, ToF 0.300, light pipes minimum 0.615.
+J2 trial overmold and insertion travel clear at 100 withdrawal. Rear lip margin 13.87.
+U1 to insulation to copper, 144.0 mm2 on each face, 1.00 installed pad thickness.
+Spreader contact with rear plate 204.8 mm2 and with each anchor 12.5 mm2.
+Tie ends touch the two foot edges at the anchor seams. Allow for real corner relief.
+Nearest unrelated part to copper Sleeve at 1.20. PCB clearance 1.30, J6 run 2.00.
+Before fastener holes, copper volume 5300.0 mm3, mass 47.2 g, heat capacity 18.2 J/K.
+Assumed C11000 at 20 C. Source https://alloys.copper.org/alloy/C11000
+Spreader fasteners, preload, rear thermal joint, bow and tilt remain open. No thermal test or prediction.
+J4, J5 and J9 are swept envelope solids. J6 and mated bodies are reservations.
+Thread forms, seals, fixation details, field wiring and many components are omitted.
+Panel openings are placeholders. No assembly tolerances, optical, electrical or safety validation.

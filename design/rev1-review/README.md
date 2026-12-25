@@ -1,14 +1,14 @@
 # Rev 1 product review · Power and service access
 
-[Three-board cartridge](../longitudinal/README.md) · [Rev 1 circuit](../schematic/README.md) · [J4–J10 assignments](../schematic/interfaces.csv)
+[Three-board cartridge](../transverse/README.md) · [Rev 1 circuit](../schematic/README.md) · [J4–J10 assignments](../schematic/interfaces.csv)
 
-The three boards slide together along the camera axis. Main faces Safety across 31.8 mm and Power across 33.4 mm. J9 uses a locking cable with 2.3 mm of straight wire at each exit in the current study. J10 connects directly to Safety below the rear Ethernet carrier. [J2 is accessible at the upper edge](../longitudinal/service.svg) after the powered-down cartridge is pulled back. The earlier lid access and 32.8 mm face gap are superseded. Check actual housings, tolerances and service travel.
+The three boards sit across the tube. Two staggered 12 mm FX23L pairs link Main to Safety for signaling and Power to Safety for its separate supply. P9 feeds J9 around the right edge of Safety. Both use provisional keyed, right-angle SMT bodies. [J2 service](../transverse/README.md#slide-out-service) requires an isolated machine, disconnected field cables and 100 mm of supported withdrawal. Confirm real housings, flex bends, component heights and seal travel.
 
 ## Decisions for Power, Mechanical and Firmware
 
-Supply Main through J9 only. Use a short locking harness while the board spacing is open. Put no USB opening in the enclosure. Use an external probe and a keyed pogo fixture in manufacturing. Retain an internal native USB recovery option on the first build.
+Supply Main through J9 only. Use a short locking harness to bypass Safety. Put no USB opening in the enclosure. Use an external probe and a keyed pogo fixture in manufacturing. Retain an internal native USB recovery option on the first build.
 
-The [longitudinal placement](../longitudinal/README.md) covers selected components. Complete the schematic-to-PCB mapping, routing and physical validation. The original placement details below describe the earlier 76 × 62 mm board. The team brief V1.2, slide 2, asks for both onboard STLINK-V3EC with USB-C and native HS USB-C, plus SWD, UART and boot access. Get agreement on the assembly variants before deleting either function. Keep a fully populated validation variant available if those requirements stand. Verify procurement of a legitimate programmed ST-LINK implementation before relying on U5.
+The [transverse placement](../transverse/README.md) covers selected components. Complete the schematic-to-PCB mapping, routing and physical validation. The original placement details below describe the earlier 76 × 62 mm board. The team brief V1.2, slide 2, asks for both onboard STLINK-V3EC with USB-C and native HS USB-C, plus SWD, UART and boot access. Get agreement on the assembly variants before deleting either function. Keep a fully populated validation variant available if those requirements stand. Verify procurement of a legitimate programmed ST-LINK implementation before relying on U5.
 
 ## What gets fitted
 
@@ -26,7 +26,7 @@ The [DK manual, §§7.4 and 7.9](https://www.st.com/resource/en/user_manual/um33
 - Route J9 through the selected input protection and controlled inrush path. Generate local rails on Main. Bring VDD and VDDA18AON up first, sequence the secondary rails using the MCU's PWR_ON output, then verify discharge order on a sudden 24 V loss. PWR_ON stays local. Add a separate early warning or power-good contact only if the teams agree its timing, levels and off-state behavior. No clock link is needed for this power feed.
 - Keep both USB VBUS paths off MAIN_5V. On validation units, allow J1 VBUS to feed the probe domain only. Select buffers with specified powered-off isolation on SWD, reset and VCP. Ensure the external probe can take ownership. Keep the reset and boot defaults valid with the probe parts absent. Check supplies, interface pins and protection devices for backfeed in both directions.
 - Configure J2 as a self-powered device if approved. Provide independent CC1 and CC2 sink terminations, appropriate VBUS detection, low-capacitance ESD protection and one 90 Ω differential data path. Avoid a tee to a second connector or distant pads. Disconnect USB before selecting a ROM UART recovery path. See [ST AN4879](https://www.st.com/resource/en/application_note/an4879-introduction-to-usb-hardware-and-pcb-guidelines-using-stm32-mcus-stmicroelectronics.pdf) and [UM3234, §§3.6–3.7 and table 30](https://www.st.com/resource/en/user_manual/um3234-how-to-proceed-with-boot-rom-on-stm32n6-mcus-stmicroelectronics.pdf#page=17).
-- J7 and J8 are near the left front corner. SW1–SW3 are across the board near the right front corner. Bring **SWDIO, SWCLK, NRST, VTref, GND, BOOT0, BOOT1 and UART TX/RX** to the fixture. Use VTref to sense target I/O voltage only. Reserve alignment holes, clamp support, probe travel, wear-rated finish and ground contacts. Verify boot pull resistors and strap sampling. If sharing PE5/PE6 (USART1) with probe VCP, isolate inactive drivers. The [contact CSV](../fixture.csv) and [review drawing, p. 4](../TNK-Rev1-review.pdf#page=4) propose custom numbering for the two guide holes and 14 contacts. Sign off the mating view with the fixture designer.
+- J7 and J8 occupy the upper right of Main in the lens view. Probe before fitting the optics. Bring **SWDIO, SWCLK, NRST, VTref, GND, BOOT0, BOOT1 and UART TX/RX** to the fixture. Use VTref to sense target I/O voltage only. Verify clamp support, probe travel, contact finish, boot pulls and strap sampling. Isolate inactive drivers if sharing PE5/PE6 with probe VCP. Use the [provisional pin schedule](../schematic/interfaces.csv) and [current coordinates](../transverse/board.csv). The original guide holes and [fixture drawing](../TNK-Rev1-review.pdf#page=4) belong to the older PCB.
 
 ### Criteria for removing J2 and locking debug
 
@@ -34,9 +34,13 @@ The [DK manual, §§7.4 and 7.9](https://www.st.com/resource/en/user_manual/um33
 2. On dedicated qualification devices, demonstrate signed boot, interrupted update recovery, corrupt NOR handling and authorized service in the intended production lifecycle. A ROM UART download into SRAM alone does not establish NOR recovery. Agree a repair or replacement policy if recovery is intentionally closed.
 3. In the [ST lifecycle example, pp. 17–20](https://www.st.com/resource/en/user_manual/um3451-stm32n6xx-security-guidance-for-sesip-level-3-certification-stmicroelectronics.pdf#page=19), Closed_Locked_Provd restricts ordinary debug after cold reset. Verify the trusted boot policy, field update authorization, UART behavior and whether authorized debug reopening is allowed. Physical concealment alone provides no access control. Defer irreversible OTP decisions until recovery and servicing have been demonstrated.
 
-## J9 connector trial
+## J9 cable requirements
 
 Use three MAIN_5V contacts and three MAIN_RETURN contacts as a **candidate** with balanced copper and wire paths. Pair each feed with a nearby return. Agree both mating views, pin 1 and harness continuity before ordering. No hot mating assumed. Keep J4 dedicated to Ethernet and J10 to Safety SPI and STOP_REQ. Power supplies Safety on a separate branch. Confirm common return or isolation with Safety before wiring the fixture.
+
+## Historical connector trials
+
+The following alternatives document previous outlines. The vertical Harwin and cabled JST GH options have been superseded. Use the [current interface drawing](../transverse/interfaces.svg) for Rev 1. The right-angle J9 part remains open.
 
 | Use case | Candidate parts | Assembly detail |
 |---|---|---|
@@ -59,7 +63,7 @@ The [Harwin mating profiles](https://content.harwin.com/asset/5d20620f-f6cb-40db
 
 **Original rear exit.** The [JST GH SM12B-GHS-TB](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf#page=3) side-entry candidate at (43.75, 3.5) mm replaces the vertical Safety header. Its 4.25 mm bare height and rear-facing exit keep the wires out of the vertical gap. The straight path to the board edge clears J2-S3 by 2.001 mm. Verify the mating housing, retention, strain relief and clearance below the microSD card and around the M12 hardware. TP8–TP13 sit at y = 11.6 mm.
 
-### Current and voltage drop
+## Current and voltage drop
 
 FFC and FPC can carry DC when rated for it. A custom flex can dedicate wider copper to power. The [FH41 signal connector considered for J4](https://www.hirose.com/en/product/p/CL0580-2222-2-99) lists 0.5 A per contact. Its rating alone cannot qualify a complete ribbon at high ambient. Check both terminations, flex copper cross section, parallel current sharing, thermal rise, round-trip drop, retention and vibration. Keep the Main supply separate from the four Ethernet pairs.
 

@@ -170,4 +170,4 @@ if __name__ == "__main__":
     text(851, 981, "A 7 mm offset clears J10. Both dashed lines still hit boards.", 21, ink)
     text(851, 1015, "Dashed lines show direct distances through solid boards.", 21, grey)
     g.append("</svg>")
-    (HERE.parents[1] / "img" / "orientation.svg").write_text("\n".join(g) + "\n")
+    (HERE / "illustrations" / "orientation.svg").write_text("\n".join(g) + "\n")

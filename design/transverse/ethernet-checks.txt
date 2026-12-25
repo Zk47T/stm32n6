@@ -1,0 +1,58 @@
+TNK REV 1  /  SIDE MAGNETICS ALTERNATIVE  /  PROVISIONAL  /  mm
+Assembly unchanged outside J4 flex, remote socket, Ethernet adapter and M12 ETH.
+U4 and J4 stay on Main. T1 occupies the outside face of a new 1.6 mm side PCB.
+Coordinates below use design axes with positive Y toward the lens.
+Side adapter X 9.60..11.20, Y 39.00..80.00, Z 24.00..53.00. Bracket to left anchor.
+Adapter to Safety and Power PCB edges 3.80 minimum. Their components are omitted.
+
+PHY SIDE  /  J4
+Exposed flex centreline from STEP volume divided by section 1.968 mm2.
+Baseline 98.98. Side option 13.52. Reduction 85.46 (86.3%).
+From [15.9, 86.4, 38.7] to [8.35, 78.5, 38.7]. Width 8.2, thickness 0.24.
+First straight 3.05, R4.50 quarter bend 7.07, final straight 3.40.
+These lengths exclude stiffeners, insertion and PCB traces from U4 to J4 and socket to T1.
+Qualify pad access, contact orientation, bend life, strain relief and four 100 ohm pairs.
+
+MAGNETICS  /  T1
+Pulse HX5004NL proxy, 17.70 along Y, 16.51 suggested land span along Z, 5.72 high toward -X.
+T1 to sleeve 1.88. T1 to adapter socket 0.67. Nominal dimensions only.
+HC500 drawing uses 17.53 length. The product index lists 17.653. Obtain a controlled drawing.
+https://productfinder.pulseeng.com/doc_type/WEB301/doc_num/HC500/doc_part/HC500.pdf#page=1
+https://productfinder.pulseeng.com/product/HX5004NL
+Review actual pin rows and routing around the isolation boundary. No magnetic part selected.
+
+CABLE SIDE  /  FOUR TWISTED-PAIR ENVELOPES AFTER T1
+Centre route from (18,43,42) to (50,20.5,42) in the rear bay. Four independent 2.00 diameter tubes.
+Each tube represents an entire pair. No jacket, common shield, drain, fanout or strain relief modeled.
+Pair centreline lengths 44.89, 44.89, 48.66, 48.66. Bend radii 16.80 and 19.20.
+Spacing between tubes 0.40. Closest other solid Passive M12 ETH at 4.60 excluding end blocks.
+To M12 OUT and IN 23.23 minimum.
+Passive panel nose and 10 mm diameter tail are placeholders. M12 launch and actual cable fit are open.
+Keep the line side isolated. Check shield bond, ESD, surge, common mode, return loss and Gigabit errors.
+Bracket, screw access, dielectric spacing, tie-downs and field cable coexistence still need design.
+No procurement lengths, EMC, thermal, safety, isolation or manufacturing approval.
+
+TNK REV 1  /  TRANSVERSE  /  STEP REIMPORT CHECK  /  mm
+Right-handed STEP axes (X,-Y,Z). Move Cartridge +Y for removal. Keep Fixed stationary.
+80 valid named solids, 70 sliding and 10 fixed.
+Checked 3160 solid pairs. 141 required volume intersections after bounding-box screening.
+No interpenetration over 0.000001 mm3. Face contact is allowed.
+Four drilled layers. Four M2 x 45 screws, twelve 12.0 spacers, two rear anchor bars.
+Grip 42.40, nominal thread engagement 2.60 without washers or lead-in losses.
+H1 screw shank clearance to PCB bores 0.20 radial.
+Flexible link to sleeve, J4 6.23, J5 6.88, J9 2.70.
+J4 clears the Power and Safety PCBs by 9.65 minimum. J9 clears Safety by 6.87.
+Straight withdrawal over 120 clears sleeve. Conservative inboard margin 1.000 at Anchor L nominal thread.
+Nominal ToF shim 1.000. Select against measured pane and seat datums before assembly.
+Window gaps at rest, lens 0.860, ToF 0.300, light pipes minimum 0.615.
+J2 trial overmold and insertion travel clear at 100 withdrawal. Rear lip margin 13.87.
+U1 to insulation to copper, 144.0 mm2 on each face, 1.00 installed pad thickness.
+Spreader contact with rear plate 204.8 mm2 and with each anchor 12.5 mm2.
+Tie ends touch the two foot edges at the anchor seams. Allow for real corner relief.
+Nearest unrelated part to copper Sleeve at 1.20. PCB clearance 1.30, J6 run 2.00.
+Before fastener holes, copper volume 5300.0 mm3, mass 47.2 g, heat capacity 18.2 J/K.
+Assumed C11000 at 20 C. Source https://alloys.copper.org/alloy/C11000
+Spreader fasteners, preload, rear thermal joint, bow and tilt remain open. No thermal test or prediction.
+J4, J5 and J9 are swept envelope solids. J6 and mated bodies are reservations.
+Thread forms, seals, fixation details, field wiring and many components are omitted.
+Panel openings are placeholders. No assembly tolerances, optical, electrical or safety validation.

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188">
+<rect x="0" y="0" width="1680" height="1188" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="60" y="55" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="start" transform="rotate(0 60 55)">TnK      /      INDUSTRIAL CAMERA      •      REV 1</text>
+<text x="1620" y="55" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="end" transform="rotate(0 1620 55)">TRANSVERSE STACK       /       02     OF     03</text>
+<text x="60" y="119" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="47" text-anchor="start" transform="rotate(0 60 119)">Mating faces and cable paths</text>
+<text x="60" y="162" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="23" text-anchor="start" transform="rotate(0 60 162)">One board-to-board pair spans each electrical gap. A separate 5 V cable runs directly from Power to Main.</text>
+<path d="M60 190 L1620 190" fill="none" stroke="#cad8df" stroke-width="2" stroke-dasharray="none"/>
+<text x="62" y="238" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="24" text-anchor="start" transform="rotate(0 62 238)">A    /    Top view</text>
+<rect x="80.0" y="290.0" width="882.0" height="735.0" rx="8" fill="#dde6e9" stroke="#44606b" stroke-width="1.6"/>
+<rect x="109.4" y="304.7" width="823.1999999999999" height="705.5999999999999" rx="0" fill="#ffffff" stroke="#6a828d" stroke-width="1.25"/>
+<rect x="80.0" y="290.0" width="29.4" height="735.0" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="932.5999999999999" y="290.0" width="29.4" height="735.0" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="804.7099999999999" y="554.5999999999999" width="17.64000000000004" height="205.79999999999998" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<rect x="822.3499999999999" y="561.95" width="36.75" height="191.1" rx="2" fill="#122c39" stroke="#6a828d" stroke-width="1.2"/>
+<rect x="859.0999999999999" y="569.3" width="66.14999999999999" height="176.39999999999998" rx="2" fill="#122c39" stroke="#6a828d" stroke-width="1.2"/>
+<rect x="925.25" y="576.65" width="22.049999999999997" height="161.7" rx="2" fill="#122c39" stroke="#6a828d" stroke-width="1.2"/>
+<path d="M888.5 576.65 L888.5 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M893.057 576.65 L893.057 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M897.6139999999999 576.65 L897.6139999999999 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M902.1709999999999 576.65 L902.1709999999999 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M906.728 576.65 L906.728 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M911.285 576.65 L911.285 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M915.842 576.65 L915.842 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M920.399 576.65 L920.399 738.3499999999999" fill="none" stroke="#6a828d" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="932.5999999999999" y="839.78" width="29.4" height="91.14000000000004" rx="0" fill="#eef3f4" stroke="#6a828d" stroke-width="1"/>
+<rect x="950.9749999999999" y="839.78" width="5.879999999999979" height="91.14000000000004" rx="0" fill="#b6d4e9" stroke="none" stroke-width="1"/>
+<rect x="937.745" y="861.8299999999999" width="11.024999999999999" height="47.04000000000004" rx="0" fill="#69418a" stroke="none" stroke-width="1"/>
+<rect x="804.7099999999999" y="851.54" width="122.74500000000002" height="67.61999999999992" rx="0" fill="#ede9f9" stroke="#69418a" stroke-width="1.1"/>
+<rect x="927.4549999999999" y="850.07" width="10.290000000000042" height="70.55999999999996" rx="0" fill="#69418a" stroke="none" stroke-width="1"/>
+<text x="868.655" y="890.7900000000001" fill="#69418a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 868.655 890.7900000000001)">ToF</text>
+<rect x="109.4" y="337.04" width="17.64" height="155.82000000000002" rx="0" fill="#6a828d" stroke="none" stroke-width="1"/>
+<rect x="127.03999999999999" y="356.15" width="70.55999999999999" height="117.6" rx="5" fill="#eef3f4" stroke="#6a828d" stroke-width="1.4"/>
+<text x="162.32" y="420.07" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(0 162.32 420.07)">OUT</text>
+<rect x="109.4" y="579.5899999999999" width="17.64" height="155.82000000000002" rx="0" fill="#6a828d" stroke="none" stroke-width="1"/>
+<rect x="127.03999999999999" y="598.7" width="70.55999999999999" height="117.6" rx="5" fill="#eef3f4" stroke="#6a828d" stroke-width="1.4"/>
+<text x="162.32" y="662.62" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(0 162.32 662.62)">ETH</text>
+<rect x="109.4" y="822.14" width="17.64" height="155.8199999999999" rx="0" fill="#6a828d" stroke="none" stroke-width="1"/>
+<rect x="127.03999999999999" y="841.25" width="70.55999999999999" height="117.6" rx="5" fill="#eef3f4" stroke="#6a828d" stroke-width="1.4"/>
+<text x="162.32" y="905.17" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(0 162.32 905.17)">IN</text>
+<rect x="456.32" y="407.6" width="36.75" height="44.099999999999994" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<rect x="504.83" y="413.1125" width="88.19999999999999" height="33.074999999999996" rx="2" fill="#f9e2ae" stroke="#bb862f" stroke-width="1.4"/>
+<rect x="604.79" y="413.1125" width="88.19999999999999" height="33.074999999999996" rx="2" fill="#f9e2ae" stroke="#bb862f" stroke-width="1.4"/>
+<rect x="704.75" y="413.1125" width="88.19999999999999" height="33.074999999999996" rx="2" fill="#f9e2ae" stroke="#bb862f" stroke-width="1.4"/>
+<rect x="804.7099999999999" y="414.95" width="14.7" height="29.4" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<rect x="456.32" y="863.3" width="36.75" height="44.099999999999994" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<rect x="504.83" y="868.8125" width="88.19999999999999" height="33.074999999999996" rx="2" fill="#f9e2ae" stroke="#bb862f" stroke-width="1.4"/>
+<rect x="604.79" y="868.8125" width="88.19999999999999" height="33.074999999999996" rx="2" fill="#f9e2ae" stroke="#bb862f" stroke-width="1.4"/>
+<rect x="704.75" y="868.8125" width="88.19999999999999" height="33.074999999999996" rx="2" fill="#f9e2ae" stroke="#bb862f" stroke-width="1.4"/>
+<rect x="804.7099999999999" y="870.65" width="14.7" height="29.4" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<rect x="792.9499999999999" y="400.25" width="11.759999999999957" height="521.85" rx="0" fill="#69418a" stroke="none" stroke-width="1"/>
+<rect x="493.07" y="400.25" width="11.759999999999957" height="514.5" rx="0" fill="#a84c15" stroke="none" stroke-width="1"/>
+<rect x="593.03" y="400.25" width="11.760000000000062" height="514.5" rx="0" fill="#165583" stroke="none" stroke-width="1"/>
+<rect x="692.99" y="400.25" width="11.759999999999957" height="514.5" rx="0" fill="#007568" stroke="none" stroke-width="1"/>
+<rect x="792.9499999999999" y="444.35" width="11.759999999999957" height="426.29999999999995" rx="0" fill="#69418a" stroke="none" stroke-width="1"/>
+<rect x="204.95" y="565.625" width="11.76000000000001" height="183.75" rx="0" fill="#007568" stroke="none" stroke-width="1"/>
+<rect x="504.83" y="661.175" width="88.19999999999999" height="169.04999999999998" rx="2" fill="#faecdf" stroke="#a84c15" stroke-width="1.5"/>
+<text x="548.93" y="751.46" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 548.93 751.46)">PS1</text>
+<rect x="604.79" y="466.4" width="88.19999999999999" height="95.55" rx="2" fill="#e4eef5" stroke="#165583" stroke-width="1.5"/>
+<text x="648.89" y="519.935" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 648.89 519.935)">J10</text>
+<rect x="704.75" y="406.865" width="12.49500000000002" height="45.57000000000001" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="704.75" y="864.5495" width="12.49500000000002" height="42.335999999999935" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="216.71" y="572.9749999999999" width="14.7" height="42.629999999999974" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="780.8224999999999" y="829.49" width="12.12750000000004" height="33.80999999999996" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="504.83" y="830.225" width="57.32999999999998" height="66.14999999999999" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="512.18" y="896.375" width="42.629999999999974" height="25.724999999999998" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<rect x="635.6600000000001" y="830.225" width="57.32999999999998" height="66.14999999999999" rx="0" fill="#122c39" stroke="none" stroke-width="1"/>
+<rect x="643.01" y="896.375" width="42.629999999999974" height="25.724999999999998" rx="0" fill="#44606b" stroke="none" stroke-width="1"/>
+<path d="M715.04 406.87 L715.04 392.90 A 40.425 40.425 0 0 0 674.62 352.48 L268.16 352.48 A 40.425 40.425 0 0 0 227.74 392.90 L227.74 572.97" fill="none" stroke="#ffffff" stroke-width="8"/>
+<path d="M715.04 406.87 L715.04 392.90 A 40.425 40.425 0 0 0 674.62 352.48 L268.16 352.48 A 40.425 40.425 0 0 0 227.74 392.90 L227.74 572.97" fill="none" stroke="#007568" stroke-width="5"/>
+<circle cx="715.04" cy="406.865" r="5" stroke="#007568" stroke-width="2.6" fill="#ffffff"/>
+<circle cx="227.735" cy="572.9749999999999" r="5" stroke="#007568" stroke-width="2.6" fill="#ffffff"/>
+<path d="M714.67 906.89 L714.67 924.67 A 34.1775 34.1775 0 0 0 748.85 958.85 L748.85 958.85 A 34.1775 34.1775 0 0 0 783.03 924.67 L783.03 863.30" fill="none" stroke="#ffffff" stroke-width="8"/>
+<path d="M714.67 906.89 L714.67 924.67 A 34.1775 34.1775 0 0 0 748.85 958.85 L748.85 958.85 A 34.1775 34.1775 0 0 0 783.03 924.67 L783.03 863.30" fill="none" stroke="#69418a" stroke-width="5"/>
+<circle cx="714.6724999999999" cy="906.8855" r="5" stroke="#69418a" stroke-width="2.6" fill="#ffffff"/>
+<circle cx="783.0275" cy="863.3" r="5" stroke="#69418a" stroke-width="2.6" fill="#ffffff"/>
+<path d="M664.32 922.10 L664.32 934.23 A 46.67249999999999 46.67249999999999 0 0 1 617.65 980.90 L580.17 980.90 A 46.67249999999999 46.67249999999999 0 0 1 533.50 934.23 L533.50 922.10" fill="none" stroke="#ffffff" stroke-width="8"/>
+<path d="M664.32 922.10 L664.32 934.23 A 46.67249999999999 46.67249999999999 0 0 1 617.65 980.90 L580.17 980.90 A 46.67249999999999 46.67249999999999 0 0 1 533.50 934.23 L533.50 922.10" fill="none" stroke="#a84c15" stroke-width="5"/>
+<circle cx="664.3249999999999" cy="922.1" r="5" stroke="#a84c15" stroke-width="2.6" fill="#ffffff"/>
+<circle cx="533.495" cy="922.1" r="5" stroke="#a84c15" stroke-width="2.6" fill="#ffffff"/>
+<text x="340.925" y="405.17999999999995" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="middle" transform="rotate(0 340.925 405.17999999999995)">J4   /   Ethernet</text>
+<text x="329.9" y="501.87999999999994" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="middle" transform="rotate(0 329.9 501.87999999999994)">Left lane</text>
+<text x="329.9" y="533.58" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 329.9 533.58)">X 8.5   ·   Z 38.7</text>
+<text x="339.455" y="733.4050000000001" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="middle" transform="rotate(0 339.455 733.4050000000001)">Rear I/O bay</text>
+<text x="339.455" y="765.84" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 339.455 765.84)">Field loom omitted</text>
+<text x="366.65" y="953.1700000000001" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="middle" transform="rotate(0 366.65 953.1700000000001)">J9   /   5 V</text>
+<path d="M425.45 947.09 L498.95 947.09" fill="none" stroke="#a84c15" stroke-width="1.7" stroke-dasharray="none"/>
+<path d="M498.95 947.09 L537.1700000000001 976.49" fill="none" stroke="#a84c15" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="859.0999999999999" y="942.24" fill="#69418a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 859.0999999999999 942.24)">J5   /   CSI-2</text>
+<text x="498.95" y="1070.76" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 498.95 1070.76)">Power</text>
+<path d="M498.95 1031 L498.95 1046" fill="none" stroke="#a84c15" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="598.91" y="1070.76" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 598.91 1070.76)">Safety</text>
+<path d="M598.91 1031 L598.91 1046" fill="none" stroke="#165583" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="698.87" y="1070.76" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 698.87 1070.76)">Main</text>
+<path d="M698.87 1031 L698.87 1046" fill="none" stroke="#007568" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="798.8299999999999" y="1070.76" fill="#69418a" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 798.8299999999999 1070.76)">Optics</text>
+<path d="M798.8299999999999 1031 L798.8299999999999 1046" fill="none" stroke="#69418a" stroke-width="1.7" stroke-dasharray="none"/>
+<text x="116.75" y="1070.44" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 116.75 1070.44)">REAR</text>
+<text x="932.5999999999999" y="1070.44" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(0 932.5999999999999 1070.44)">LENS</text>
+<text x="521.0" y="271.8" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="15" text-anchor="middle" transform="rotate(0 521.0 271.8)">LEFT EDGE WHEN VIEWED FROM THE LENS</text>
+<text x="748.85" y="664.8499999999999" fill="#69418a" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(-90 748.85 664.8499999999999)">12 mm   /   optical gap</text>
+<text x="649.625" y="694.25" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="17" text-anchor="middle" transform="rotate(-90 649.625 694.25)">12 mm   /   Main to Safety</text>
+<text x="550.4" y="553.865" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(-90 550.4 553.865)">12 mm   /   Safety to Power</text>
+<text x="1028" y="238" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="24" text-anchor="start" transform="rotate(0 1028 238)">B    /    Mating centres from the lens end</text>
+<rect x="1096.0" y="290.0" width="430.5" height="282.90000000000003" rx="5" fill="#eef3f4" stroke="#44606b" stroke-width="2"/>
+<circle cx="1120.6" cy="314.6" r="20.91" stroke="#bb862f" stroke-width="1.35" fill="#fff7e7"/>
+<circle cx="1120.6" cy="314.6" r="7.38" stroke="#122c39" stroke-width="1.8" fill="#ffffff"/>
+<path d="M1107.07 314.6 L1134.1299999999999 314.6" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<path d="M1120.6 301.07000000000005 L1120.6 328.13" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<circle cx="1501.9" cy="314.6" r="20.91" stroke="#bb862f" stroke-width="1.35" fill="#fff7e7"/>
+<circle cx="1501.9" cy="314.6" r="7.38" stroke="#122c39" stroke-width="1.8" fill="#ffffff"/>
+<path d="M1488.3700000000001 314.6 L1515.43 314.6" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<path d="M1501.9 301.07000000000005 L1501.9 328.13" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<circle cx="1501.9" cy="548.3" r="20.91" stroke="#bb862f" stroke-width="1.35" fill="#fff7e7"/>
+<circle cx="1501.9" cy="548.3" r="7.38" stroke="#122c39" stroke-width="1.8" fill="#ffffff"/>
+<path d="M1488.3700000000001 548.3 L1515.43 548.3" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<path d="M1501.9 534.77 L1501.9 561.8299999999999" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<circle cx="1120.6" cy="548.3" r="20.91" stroke="#bb862f" stroke-width="1.35" fill="#fff7e7"/>
+<circle cx="1120.6" cy="548.3" r="7.38" stroke="#122c39" stroke-width="1.8" fill="#ffffff"/>
+<path d="M1107.07 548.3 L1134.1299999999999 548.3" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<path d="M1120.6 534.77 L1120.6 561.8299999999999" fill="none" stroke="#6a828d" stroke-width="1.1" stroke-dasharray="none"/>
+<rect x="1151.35" y="411.4625" width="79.95" height="141.45000000000002" rx="3" fill="#e4eef5" stroke="#165583" stroke-width="2"/>
+<text x="1191.325" y="487.9475" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 1191.325 487.9475)">J10</text>
+<rect x="1314.325" y="336.125" width="141.45000000000002" height="79.95" rx="3" fill="#faecdf" stroke="#a84c15" stroke-width="2"/>
+<text x="1385.05" y="381.86" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 1385.05 381.86)">PS1</text>
+<rect x="1455.775" y="428.375" width="55.35" height="55.35" rx="3" fill="#ffffff" stroke="#122c39" stroke-width="2"/>
+<text x="1483.45" y="461.81" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="middle" transform="rotate(0 1483.45 461.81)">J9</text>
+<text x="1200.55" y="350.47" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(0 1200.55 350.47)">LENS VIEW</text>
+<text x="1200.55" y="378.145" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="16" text-anchor="middle" transform="rotate(0 1200.55 378.145)">Origin at upper left</text>
+<path d="M1087.0 290.0 L1105.0 290.0" fill="none" stroke="#122c39" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1096.0 281.0 L1096.0 299.0" fill="none" stroke="#122c39" stroke-width="2" stroke-dasharray="none"/>
+<text x="1084.0" y="295.0" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="18" text-anchor="end" transform="rotate(0 1084.0 295.0)">0, 0</text>
+<text x="1030" y="619" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="start" transform="rotate(0 1030 619)">J10</text>
+<text x="1111" y="619" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="start" transform="rotate(0 1111 619)">15.5, 31.25</text>
+<text x="1257" y="619" fill="#122c39" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1257 619)">Main rear to Safety front</text>
+<text x="1030" y="655" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="start" transform="rotate(0 1030 655)">PS1</text>
+<text x="1111" y="655" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="start" transform="rotate(0 1111 655)">47, 14</text>
+<text x="1257" y="655" fill="#122c39" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1257 655)">Power front to Safety rear</text>
+<text x="1030" y="691" fill="#122c39" font-family="Lato, sans-serif" font-weight="700" font-size="20" text-anchor="start" transform="rotate(0 1030 691)">J9</text>
+<text x="1111" y="691" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="start" transform="rotate(0 1111 691)">63, 27</text>
+<text x="1257" y="691" fill="#122c39" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1257 691)">Main rear to Power front via P9</text>
+<path d="M1028 719 L1620 719" fill="none" stroke="#cad8df" stroke-width="2" stroke-dasharray="none"/>
+<text x="1028" y="759" fill="#165583" font-family="Lato, sans-serif" font-weight="700" font-size="24" text-anchor="start" transform="rotate(0 1028 759)">Two floating pairs</text>
+<text x="1028" y="793" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 793)">Hirose FX23L-20, 12 mm mated height. Both sockets</text>
+<text x="1028" y="820" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 820)">sit on Safety. J10 carries STOP_REQ and SPI5. PS1</text>
+<text x="1028" y="847" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 847)">reserves the independent Safety supply. Verify contact</text>
+<text x="1028" y="874" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 874)">mapping, current, insulation and hole patterns.</text>
+<text x="1028" y="931" fill="#007568" font-family="Lato, sans-serif" font-weight="700" font-size="24" text-anchor="start" transform="rotate(0 1028 931)">Three paths around the boards</text>
+<text x="1028" y="965" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 965)">J4 runs to the rear magnetics. J5 loops around the</text>
+<text x="1028" y="992" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 992)">optics edge at X 91. J9 passes Safety at X 94. Validate</text>
+<text x="1028" y="1019" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 1019)">the flex construction, bend limits, controlled impedance</text>
+<text x="1028" y="1046" fill="#44606b" font-family="Lato, sans-serif" font-weight="400" font-size="20" text-anchor="start" transform="rotate(0 1028 1046)">and cable access using physical samples.</text>
+<path d="M60 1108 L1620 1108" fill="none" stroke="#cad8df" stroke-width="2" stroke-dasharray="none"/>
+<text x="60" y="1153" fill="#44606b" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="start" transform="rotate(0 60 1153)">Cable centrelines at different heights overlap in projection. Confirm connector bodies, contact maps and mating direction.</text>
+<text x="1620" y="1153" fill="#a84c15" font-family="Lato, sans-serif" font-weight="700" font-size="19" text-anchor="end" transform="rotate(0 1620 1153)">STUDY ONLY    /    mm</text>
+</svg>

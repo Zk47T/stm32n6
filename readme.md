@@ -4,27 +4,25 @@
 
 [Yêu cầu theo slide V1.2](design/requirements.md) · [Sơ đồ PDF 14 trang](design/schematic/TNK-Rev1.pdf) · [Dự án KiCad](design/schematic/TNK-Rev1.kicad_pro) · [Bảng chân J4–J10](design/schematic/interfaces.csv) · [Kết quả kiểm tra](design/schematic/review.txt)
 
-[![Cụm ba bo trượt ra cùng tấm sau theo trục ống kính](img/tube.png)](img/cassette.png)
+[![Cụm bo xếp ngang với bốn vít xuyên suốt và ống kính hướng lên](img/bench.png)](img/)
 
-[Ba bo và cụm quang học](design/longitudinal/README.md) · [Bản vẽ A3](design/longitudinal/TNK-Rev1-cartridge.pdf) · [Blender](design/longitudinal/cassette.blend) · [Main 70 × 46 mm trong KiCad](design/longitudinal/TNK-Rev1-longitudinal.kicad_pcb) · [Kiểm tra hành trình](design/longitudinal/travel.txt)
+[Cấu tạo và trình tự lắp](design/transverse/README.md) · [Bản vẽ A3](design/transverse/TNK-Rev1-transverse.pdf) · [STEP](design/transverse/TNK-Rev1-transverse.step) · [Blender](design/transverse/transverse.blend) · [Main trên KiCad](design/transverse/TNK-Rev1-transverse.kicad_pcb) · [Thư mục ảnh](img/)
 
-[Thư mục ảnh thiết kế](img/) · [So sánh hai hướng lắp](img/orientation.svg) · [Đánh giá cho EU/EEA](design/longitudinal/approval.md)
+**Hướng lắp Rev 1.** Ba bo 70 × 46 × 1,6 mm đặt vuông góc với trục ống kính. Nhìn từ trước ra sau là cụm quang học, Main, Safety, Power rồi đến khoang đấu dây và tấm sau. Bốn vít M2 × 45 xuyên qua cụm, dùng ống đệm 12 mm để giữ khoảng cách. Ba bo chiếm 28,8 mm chiều sâu, tính cả cụm quang học là 42,4 mm. Hai cặp đầu nối Hirose FX23L ghép từng cặp bo kề nhau. Dây 5 V đi vòng qua cạnh phải của Safety để cấp thẳng cho Main.
 
-**Đề xuất cho bản thử EU/EEA.** Giữ ba bo 70 × 46 mm chạy dọc thân máy. Xoay ngang vẫn vừa lòng ống nếu chỉ tính PCB. Với cách đi dây hiện tại, dây J10 lấn vào thành ống 4,75 mm. Dịch cả cụm 7 mm khắc phục được điểm này, nhưng đường thẳng từ Main đến cụm Ethernet và camera vẫn bị chắn. Cần thử cáp thật, lối thoát nhiệt và EMC trên máy lắp kín. Chưa xác định chức năng bảo vệ người. Không dùng mẫu thử để bảo đảm an toàn cho người vận hành máy.
+**Đối chiếu V1.2.** Slide 1 cho kích thước ngoài 100 × 60 × 120 mm. Mô hình tạm dùng thành ống dày 2 mm và dành chỗ cho ba cổng M12 theo slide 2. Hình ở slide 1 chỉ có hai cổng. Cần duyệt số cổng, dung sai, cáp, gioăng, tản nhiệt và bản vẽ của hai bo còn lại trước khi chốt cơ khí.
 
-**Hướng lắp Rev 1.** Ba bo Safety, Main và Power dựng đứng, song song với trục ống kính và trượt cùng nhau theo chiều sâu 120 mm. Main ở giữa để nối thẳng tới hai bo bên cạnh. Cụm quang học, cụm Ethernet, ba bo và tấm sau cùng di chuyển. Khung trước và thân ống giữ nguyên vị trí.
-
-**Đối chiếu tài liệu.** Hình tách cụm ở slide 1 ghi ba phần vỏ gồm khung trước, thân dạng ống và tấm sau. Kích thước ngoài là 100 × 60 × 120 mm. Slide 2 phân chia chức năng điện giữa ba bo. Nhóm đã chọn hướng trượt dọc. Kích thước tạm 70 × 46 × 1,6 mm mỗi bo, thứ tự ba bo và vị trí đầu nối vẫn cần duyệt. Slide 1 vẽ hai cổng M12, slide 2 yêu cầu ba. Bản thử dành chỗ cho ba cổng.
-
-| Cụm bo nhìn từ phía ống kính | Mặt linh kiện của Main khi ẩn hai bo bên |
+| Thứ tự lắp và vị trí ống đệm | Cụm bo khi kéo tấm sau ra để bảo trì |
 |:---:|:---:|
-| [![Cả ba bo trên cùng giá trượt](img/cassette.png)](design/longitudinal/plan.svg) | [![Main với Ethernet bên trái và camera bên phải](img/main.png)](design/longitudinal/board.csv) |
+| [![Cụm bo tách rời theo trục vít](img/exploded.png)](design/transverse/assembly.svg) | [![Cụm bo kéo ra khỏi thân máy](img/withdrawn.png)](design/transverse/travel.txt) |
 
-**Bảo trì.** [Xem USB-C sau khi kéo cụm bo ra](img/usb.png) · [Bản vẽ lối cắm](design/longitudinal/service.svg). Ngắt nguồn và cáp ngoài, đỡ giá trượt rồi kéo tấm sau ra 80 mm. Cắm J2 từ cạnh trên. Cụm Ethernet và dây Safety vẫn gắn trên giá. J2 chỉ dùng để bảo trì, nguồn chạy qua J9. Trong mô hình, đầu USB cách mép ống 30 mm, còn mép khe thẻ cách 9,6 mm. Phải thử với đầu cắm, ray và gioăng thực tế.
+**Điều kiện công nghiệp chưa đạt.** Với mục tiêu vận hành từ −20 đến +80 °C, cần xác nhận đúng module camera được giao. Arducam B0568 trong hình tham khảo và PHY RTL8211F-CG đều có dải nhiệt hẹp hơn yêu cầu. Chưa có thử nghiệm nhiệt khi đóng kín, IP67, EMC, sốc và rung. Xem [đối chiếu camera thương mại, linh kiện và yêu cầu EU/EEA](design/transverse/industrial.md) và [bảng thử nghiệm, người phụ trách và bằng chứng cần thu](design/transverse/qualification.csv).
 
-**Điểm cần duyệt.** Khoảng hở danh định nhỏ nhất giữa giá trượt và thân ống là 1 mm. Khoảng cách từ miệng J4 và J5 đến bo đối diện lần lượt là 6,30 và 4,07 mm trước khi trừ đầu nối. Cần kiểm tra cáp, chốt và tiếp xúc tản nhiệt. Safety đảm nhiệm hai cặp OSSD, EDM và bốn đầu vào. Chưa chốt cách ly, watchdog và phản ứng khi mất nguồn. Mục tiêu dưới 100 µs áp dụng cho báo sự kiện. Phương án bỏ probe STLINK-V3EC tích hợp vẫn cần duyệt.
+**An toàn.** Safety quản lý hai cặp OSSD, EDM và bốn đầu vào. Mục tiêu dưới 100 µs chỉ tính khâu báo sự kiện. NPU có thể bỏ sót người khi hệ thống vẫn gửi tín hiệu định kỳ. Cần biện pháp bảo vệ độc lập. Không dùng mẫu này để bảo vệ người vận hành máy.
 
-**Trạng thái PCB.** [Bản thử mới](design/longitudinal/board-checks.txt) có 69 vị trí, 89 net chọn lọc, 179 pad đã gán và 90 kết nối chưa đi dây. Diện tích Main giảm 31,7% so với bản 76 × 62 mm. Cần bố trí phần còn lại của mạch và đồng bộ footprint trước khi đánh giá khả năng đi dây. Chưa xuất Gerber. [So sánh vị trí điện trở trên bo ban đầu](design/schematic/placement/README.md) · [Đối chiếu sơ đồ và PCB ban đầu](design/schematic/placement-gaps.csv)
+**Bảo trì.** Ngắt nguồn và cáp ngoài, đỡ giá rồi kéo tấm sau ra 100 mm. [Cắm J2 từ cạnh trên](img/service.png). Đầu USB mẫu cách mép ống 13,87 mm. Kiểm tra bằng đầu cắm và dây thực tế. Tiếp xúc J7/J8 bằng đồ gá trước khi lắp cụm quang học.
+
+**Trạng thái PCB.** [Bản bố trí Main sáu lớp](design/transverse/board-checks.txt) có 73 vị trí kể cả bốn lỗ, 89 net chọn lọc, 179 pad đã gán và 90 kết nối chưa đi dây. Còn thiếu nhiều linh kiện và chân hàn. Hai bo Safety và Power mới có kích thước, lỗ vít và vùng dành cho đầu nối. Chưa xuất Gerber. [Phương án dọc thân máy đã lưu](design/longitudinal/README.md) · [Đối chiếu sơ đồ với PCB ban đầu](design/schematic/placement-gaps.csv)
 
 **Rà soát sơ đồ.** Đã kiểm tra 14 trang, 289 linh kiện kể cả 7 vị trí DNP và 264 chân MCU. ERC không báo lỗi hay cảnh báo. Trang 13 bổ sung D8–D10 để bảo vệ VBUS và hai đường CC. U8 đang chọn chế độ 0,5 A. Cần kiểm tra nhiệt, dòng khởi động và độ ổn định của nguồn 1,8 V với tổng điện dung danh định 36,1 µF trước khi cho phép sản xuất. [Chi tiết đối chiếu và các điểm còn mở](design/schematic/README.md).
 
@@ -46,12 +44,12 @@ Cạnh trên của ảnh hướng về các cổng M12. Cạnh dưới hướng 
 
 | Vị trí | Chức năng và yêu cầu phối hợp |
 |---|---|
-| **J9 · Nguồn** | 24 V → Power Board → cáp có khóa → 5 V vào Main. Dự kiến dùng Harwin G125-MS10605L1P với ba tiếp điểm 5 V và ba tiếp điểm hồi. Khi thử riêng, ngắt Power rồi cắm nguồn bàn 5 V có giới hạn dòng vào cùng J9. Không ghép song song hai nguồn. |
-| **J10 · Safety** | Đầu JST GH 12 chân hướng ra cạnh sau, trên mặt Main hướng về Safety. SPI và STOP_REQ đi riêng tới Safety. Power cấp riêng cho Safety. Cần chốt mức logic, cách ly, hướng cáp và khoảng hở khi tháo thẻ. |
+| **J9 · Nguồn** | 24 V → Power → P9 → dây có khóa → J9 trên Main. Đầu SMT vuông góc 2 × 3 dự kiến có ba tiếp điểm 5 V và ba tiếp điểm hồi. Chưa chốt mã linh kiện. Khi thử riêng, ngắt Power rồi cắm nguồn bàn 5 V có giới hạn dòng vào J9. |
+| **J10 · Safety** | FX23L 12 mm nối trực tiếp Main với SJ10 trên Safety cho SPI5 và STOP_REQ. Cặp PP1–PS1 cấp nguồn riêng từ Power cho Safety. Cần chốt mức điện áp, cách ly và trạng thái khi mất nguồn. |
 | **J2 · USB-C** | USB1 HS của STM32N6 dùng cho dịch vụ nội bộ. VBUS chỉ dùng để phát hiện kết nối. Giữ J2 đến khi thử thành công cả nạp bộ nhớ NOR và khôi phục sau khi khóa debug. |
-| **J7, J8 · Đồ gá** | [14 pad tiếp xúc](design/fixture.csv) cho SWD, NRST, BOOT0/1, UART và chân dự phòng. H5, H6 định vị đồ gá. VTref chỉ để đo mức điện áp. Sơ đồ chân riêng, chưa chốt để sản xuất. |
-| **J1, U5, D3, SW1–SW3** | Để trống cổng USB-C của ST-LINK, khối probe, LED debug và các nút. Vẫn giữ vị trí cho bản kiểm thử. Cần xác nhận thay đổi so với yêu cầu ST-LINK tích hợp trong V1.2 và đối chiếu 67 linh kiện thụ động tạm xếp vào nhóm này với sơ đồ nguyên lý. |
-| **J4 · Ethernet** | STM32N657X0H3Q → RGMII → PHY Gigabit trên Main → bốn cặp MDI qua flex ngắn 100 Ω → biến áp tại cụm M12 X-coded. Đường mạng đi riêng, không qua bo nguồn. |
+| **J7, J8 · Đồ gá** | 14 pad cho SWD, NRST, BOOT0/1, UART và chân dự phòng. VTref chỉ để đo điện áp. Kiểm tra lại [sơ đồ chân](design/schematic/interfaces.csv), cách định vị và lực ép theo bo mới. |
+| **J1, U5, D3, SW1–SW3** | Dự kiến bỏ cổng USB-C của ST-LINK, khối probe, LED debug và các nút trên bản sản phẩm. Cần duyệt thay đổi so với yêu cầu STLINK-V3EC tích hợp của V1.2. |
+| **J4 · Ethernet** | RGMII và PHY Gigabit trên Main. Ưu tiên thử [phương án STEP có biến áp sát Main](design/transverse/TNK-Rev1-short-MDI.step) với bốn cặp MDI qua flex 100 Ω dài 13,52 mm, sau đó đi dây xoắn đôi tới M12 thụ động. [So sánh hai phương án](design/transverse/ethernet.svg). Cả hai đều đi riêng, không qua bo nguồn. |
 | **J3, J5, J6** | microSD, CSI-2 22 chân và đầu LED riêng. Đối chiếu chân và nguồn của module IMX335 thực tế. |
 
 ## Mở và kiểm tra bản Main 76 × 62 mm ban đầu

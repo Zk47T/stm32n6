@@ -1,16 +1,18 @@
 # TnK Rev 1 · STM32N657 Main Board
 
-[Requirements](requirements.md) · [14-sheet schematic](schematic/TNK-Rev1.pdf) · [KiCad source and audit](schematic/README.md) · [Contact schedule](schematic/interfaces.csv) · [Assembly and rear panel](longitudinal/README.md) · [High-speed placement trial](schematic/placement/README.md)
+[Requirements](requirements.md) · [14-sheet schematic](schematic/TNK-Rev1.pdf) · [KiCad source and audit](schematic/README.md) · [Contact schedule](schematic/interfaces.csv) · [Assembly and rear panel](transverse/README.md) · [Design gallery](../img/)
 
-[![Three upright cards sliding with the rear plate along the optical axis](../img/tube.png)](../img/cassette.png)
+[![Lens-up transverse stack held by four corner screws](../img/bench.png)](transverse/README.md)
 
-[Design gallery](../img/) · [Mounting comparison](../img/orientation.svg) · [EU/EEA assessment and pre-compliance tests](longitudinal/approval.md)
+**Current mechanical design.** Three 70 × 46 mm cards sit across the tube. Four M2 screws clamp the optical carrier, Main, Safety and Power against the rear supports. Floating board-to-board pairs span the two 12 mm gaps between system boards. A separate keyed harness feeds Main from Power. Withdraw the complete frame 100 mm for [internal service](../img/service.png). The slide deck sets the external dimensions and functions. Board sizes, interfaces and assembly details remain provisional.
 
-**The three boards slide together.** [Mainboard-Team slides 1 and 2](requirements.md) describe the tubular enclosure and electrical partition. The chosen arrangement puts Main between Safety and Power along the 120 mm lens axis. The rear plate, card supports, Ethernet adapter and front optics travel together. See the [mechanical review](longitudinal/README.md), [A3 drawings](longitudinal/TNK-Rev1-cartridge.pdf) and [Blender scenes](longitudinal/cassette.blend).
+[Main placement](transverse/TNK-Rev1-transverse.kicad_pcb) · [Safety envelope](transverse/TNK-Rev1-safety-envelope.kicad_pcb) · [Power envelope](transverse/TNK-Rev1-power-envelope.kicad_pcb) · [A3 drawings](transverse/TNK-Rev1-transverse.pdf) · [Assembly STEP](transverse/TNK-Rev1-transverse.step) · [Short MDI trial STEP](transverse/TNK-Rev1-short-MDI.step)
 
-[The 70 × 46 mm KiCad Main](longitudinal/TNK-Rev1-longitudinal.kicad_pcb) is an incomplete placement of 69 references with 44 selected bus paths. Check the [physical clearances](longitudinal/checks.txt) and [unrouted items](longitudinal/board-checks.txt). J2 and J3 move to the upper service edge. Disconnect external cables and withdraw the cartridge before [connecting USB](../img/usb.png). J4 goes directly to the rear Ethernet carrier. J9 and J10 face their respective peers. Verify both short flex assemblies and the heat path to the tube.
+**Industrial release is blocked.** The [component and production camera review](transverse/industrial.md) identifies two temperature conflicts, the limits of NPU-based detection and the evidence required for EU/EEA use. Track [qualification](transverse/qualification.csv) by build. The [Main study](transverse/board-checks.txt) contains 73 references and 90 unrouted connections. Use the schematic as the circuit reference. No PCB here has complete schematic parity or a manufacturing release.
 
-The [original horizontal stack](stack/README.md), [76 × 62 mm placement](TNK-Rev1.kicad_pcb) and [bus ordering trial](schematic/placement/README.md) remain available for comparison. Their lid access and mounting dimensions do not carry over. The [native schematic](schematic/TNK-Rev1.kicad_pro) remains the circuit reference. No PCB here has full schematic parity or a manufacturing release.
+The [lengthwise design](longitudinal/README.md), [original horizontal stack](stack/README.md) and [bus placement trial](schematic/placement/README.md) remain for comparison.
+
+> The remaining sections document the original 76 × 62 mm study and its design tradeoffs. Use the [transverse interface drawing](transverse/interfaces.svg) and [Ethernet comparison](transverse/ethernet.svg) for current dimensions and connections.
 
 ## Baseline Main placement
 

@@ -1,6 +1,6 @@
 # Superseded horizontal assembly · Rev 1
 
-> **Historical study only.** The current [three-board cartridge](../longitudinal/README.md) slides out along the lens axis. The lid access, board planes, harness dimensions and clearances below apply only to the archived layout. Use the [new service drawing](../longitudinal/service.svg) for the tubular enclosure.
+> **Historical study only.** The current [three-board cartridge](../transverse/README.md) slides out along the lens axis. The lid access, board planes, harness dimensions and clearances below apply only to the archived layout. Use the [USB clearance check](../transverse/travel.txt) for the tubular enclosure.
 
 [Editable KiCad assembly](TNK-Rev1-stack.kicad_pcb) · [KiCad preview](kicad-review.png) · [Two-page A3 drawing](TNK-Rev1-stack.pdf) · [Main and rear panel](assembly.svg) · [Lower boards and cable sections](harnesses.svg) · [USB service detail](usb-service.svg) · [3D service views](service.png) · [Nominal checks](checks.txt) · [Requirements](../requirements.md)
 

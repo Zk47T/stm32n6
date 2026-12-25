@@ -19,7 +19,7 @@ from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parent
 OUT = Path(os.getenv("TNK_OUT", ROOT))
-IMAGES = Path(os.getenv("TNK_OUT", ROOT.parents[1] / "img"))
+IMAGES = Path(os.getenv("TNK_OUT", ROOT / "illustrations"))
 IMAGES.mkdir(parents=True, exist_ok=True)
 DRAFT = bool(os.getenv("DRAFT"))
 OUT.mkdir(parents=True, exist_ok=True)

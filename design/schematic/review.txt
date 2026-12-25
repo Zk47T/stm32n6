@@ -1,8 +1,8 @@
 TnK Rev 1   /   Native schematic review   /   KiCad 10.0.6
 14 sheets. ERC has 0 errors, 0 warnings and 0 exclusions under the project settings.
 KiCad default ignored checks: single_global_label, four_way_junction, simulation_model_issue, footprint_filter.
-289 component references including 7 DNP, excluding power flags. 1081 physical pin instances.
-225 connected networks plus 114 deliberate single-pin NCs.
+289 component references including 7 DNP, excluding power flags. 1093 physical pin instances.
+225 connected networks plus 126 deliberate single-pin NCs.
 All physical pins accounted for. U1 through U4 pin functions match both source ledgers.
 Converter terminal groups, feedback values, oscillator links and boot pulls pass.
 Physical pin coverage passes for U1 (264), U2/U3 (24 each), U4 (41), J4, J7–J10.
@@ -13,11 +13,11 @@ Twelve RGMII paths and CLKOUT at 22 ohms, PHY bias resistors, management and J4 
 J2 USB1 data and filter order, CC resistors, three TVS shunts and separate VBUS sensing pass.
 J3 SDMMC2 bus, ESD taps, detect, card power and VDDIO5 selection pass.
 J5 camera polarity, control connections and J6 low-side channel assignments pass.
-J10 STOP and SPI5, four cable-side test taps and 14 J7/J8 fixture pins pass.
-J4–J10 connector labels and NCs match 75 proposed contacts.
+J10 STOP and SPI5, 14 open J10 contacts, four connector-side test taps and 14 J7/J8 fixture pins pass.
+J4–J10 connector labels and NCs match 87 proposed contacts.
 Selected XML topology only. No timing, operating voltage, PCB, OSSD or hardware claim.
 U8 nominal shunt capacitance = 36.1 uF before SD selection, 36.3 uF with SD_IO on 1.8 V. Review against DS12423, effective C and ESR.
-14 SVG sheets, 3054 visible text groups, 0 overlap candidates
+14 SVG sheets, 3080 visible text groups, 0 overlap candidates
 
 Main placement has 454 footprints. All pads are unassigned.
 board only = 347, different pad IDs = 2, envelope without pads = 71, same IDs only = 34, schematic only = 182.
@@ -43,17 +43,17 @@ b41d83dc9d7a2cd68d7c922d5887f3b18641bdf5d612bb3260bb2effebebd283  schematic/10-i
 c352e49e42645aa6a3aa615f53c35d679f0e872f21f9c2830b6e14b53d30302a  schematic/13-usb.kicad_sch
 1fbe5e900e9a9903b5cedc6196e6a46042e62d0b593da7473e26c43cd727a721  schematic/14-reserved.kicad_sch
 6333785b386f7fcdfefc879824f53c2e23078cd4d2ce315ebdae6ca316899766  schematic/TNK-Rev1.kicad_pro
-62a9b7a0b88e4060abe5427a2daad00bfa84bb58632555102134c618f7c853ae  schematic/TNK-Rev1.kicad_sch
-0d6275e26e6b5e6cb1d6e9449e6ab289d473689103112d1faf0894edcd4a4af7  schematic/TNK-Rev1.pdf
-191b30bb5fa68c935cdbb550ede92f57206308f9b35f84245c7f2d0d79cd05ad  schematic/TNK.kicad_sym
+43244af088492506a18b56dacddfdeb53da50a9907fb7bdfe4a16bbb0937743e  schematic/TNK-Rev1.kicad_sch
+50944ba386ad6b9a21a28899751d067c6e74bb7d37f49f0c299364ce8b07c754  schematic/TNK-Rev1.pdf
+6b8761e34139ea6658fd2594cddf3d562b7b927f163096ad973ffab4a88c88dc  schematic/TNK.kicad_sym
 c59691be583891a7520614ae7504f6c505fbac050086d89a5bec34798eb7bffd  schematic/data/mcu.csv
 e59d556d693eccbbe3a24590ee5924f0a2deb4d06ee2bcc3e1bb9d9e33899e05  schematic/data/peripherals.csv
-f1b8a88444ccea93c63f758d47906813e98c7887146afaae002d336bafa6c91e  schematic/interfaces.csv
+f308f74d8feb679fd6939f1e14bce44ff4ea1b051041a44f2dae3c139269df49  schematic/interfaces.csv
 613fad818334c11dfa31bd67b09420c4d1fd82fb1187e0c07fc9d02a1364122a  schematic/pin-review.csv
-851f4340b03c5ae5dec480ca777c0adca66f279456f21346759e115abc61fb15  schematic/placement-gaps.csv
+ccd45656a0bccae919b8ed5183eaee3103ce9cbee249f6541a0e2c26ef4916ff  schematic/placement-gaps.csv
 c731eb3a8170a0c07c2f11b53d862ce887bb69e8a647114b3929ebb30a50d392  schematic/review.py
-4866532161c2a0864e0e60d1faed9353876cf994febddce3d7be2946b82803ba  schematic/src/build.py
+f0b921dd9fcc24e5552fe843411bced085a1bbeca36292b05ebdaaa75afaa1a3  schematic/src/build.py
 128a4c4edff17312babf317fd4e183f5626e40788e268d1c37ae166c93ec8d34  schematic/src/check_drawing.py
 3b7b85047e516c140fbc616b466bb29ebd09f089bdcccf2757a0268b8c3ed21b  schematic/src/draw.py
 62e29db82e0daf0835304db8a26229a0457466fe4599fbf5764d987995bd9597  schematic/sym-lib-table
-13ddc5fce330b4e03913b960d149bf38bb8c87400df18d42ff69c861eea664ec  schematic/verify.py
+b8741a168d0504af67fa23a3fa75cfda7099c9f3e0e1738bfb8d4de89cdccaf6  schematic/verify.py

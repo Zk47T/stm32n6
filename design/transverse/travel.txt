@@ -1,0 +1,9 @@
+Checked four M2 through axes, twelve 12 mm spacers, four laminate stations and two front apertures.
+Checked 884 inboard solids through 0–120 mm of straight withdrawal.
+Smallest nominal sleeve margin 1.000 mm at Guide   /   panel return.
+Minimum radial margin to inscribed front opening 5.416 mm.
+Fixed light pipes to moving parts 0.615 mm minimum.
+Optical cover to moving lens 0.860 mm minimum.
+At 100 mm withdrawal, 4 service tool objects clear the lip by at least 13.870 mm.
+ToF to fixed cover 0.300 mm. Radial clearance at ToF opening 1.400 mm.
+Envelope check only. No tolerance stack, fastener removal, seal, latch or mating verification.

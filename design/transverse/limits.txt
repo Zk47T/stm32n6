@@ -1,0 +1,46 @@
+REV 1   /   ENGINEERING SCREENS ONLY   /   NO QUALIFICATION DATA
+External brief -20 to +80 degC. See industrial.md for sources and assumptions.
+
+Thermal headroom before self-heating, uncertainty, drift, adjacent loads or design margin.
+Compare each point to its own limit. Positive headroom alone does not establish a pass.
+Device                         Cold K   Hot K   Limit location
+B0568 if supplied                -10     -20   module operating range
+RTL8211F-CG                      -20     -10   ambient
+RTL8211FI-CG trial               +20      +5   ambient
+APS256XXN-OBR-BG                 +20      +5   case
+VL53L5CX                         +10      +5   local ambient
+ISM330DLC                        +20      +5   operating temperature
+
+U1 thermal sensitivity. Tj ceiling 125 degC. Effective path to exterior, all losses included.
+At 1.318 W, allowable effective rise / U1 power < 34.14 K/W at 80 degC.
+At 2.082 W, allowable effective rise / U1 power < 21.61 K/W at 80 degC.
+Power points from AN5036 tables 20 and 21. These are examples from ST's uncased DK.
+U8 sensitivity at 3.3 to 1.8 V. Ignore ground current. Use 80 K/W only as a reference.
+0.20 A   0.300 W   reference Tj at local 80 degC = 104.0 degC   allowable < 150.0 K/W
+0.30 A   0.450 W   reference Tj at local 80 degC = 116.0 degC   allowable < 100.0 K/W
+0.40 A   0.600 W   reference Tj at local 80 degC = 128.0 degC   allowable < 75.0 K/W
+0.50 A   0.750 W   reference Tj at local 80 degC = 140.0 degC   allowable < 60.0 K/W
+
+Single copper path trial. Assume k=390 W/(m K), TIM k=3 W/(m K), uniform cross section.
+pad         length   1.00 mm    area 144.00 mm2    R =  2.31 K/W
+upright     length  21.10 mm    area  32.00 mm2    R =  1.69 K/W
+foot        length  85.00 mm    area  40.00 mm2    R =  5.45 K/W
+1-D sum 9.45 K/W. Excludes package, spreading, contacts, corner, panel and convection.
+No credit for parallel heat flow through anchors or PCB. This sum cannot predict Tj.
+
+One axial column. Illustration using the same spacer tolerance for the optics gap.
+2 gaps at +/-0.127 mm each   ToF gap interval +0.046 to +0.554 mm
+3 gaps at +/-0.127 mm each   ToF gap interval -0.081 to +0.681 mm
+Fixture estimate +0.681   trial shim 1.375   nominal corrected gap 0.306 mm
+Fixture estimate +0.300   trial shim 1.000   nominal corrected gap 0.300 mm
+Fixture estimate -0.081   trial shim 0.625   nominal corrected gap 0.294 mm
+0.025 mm trial increments. Bond, fixture accuracy, seat retention, drift and tilt excluded.
+Exclude laminate thickness, flatness, sensor height, cover, mounting, preload and temperature.
+Use independent optical registration and measure the actual gap.
+
+Cable and flex centreline geometry. No insertions, end reinforcements or slack included.
+J4   R 5.50 mm    straight exits 1.90 and 24.50 mm    developed 98.98 mm
+J5   R 4.65 mm    straight exits 2.42 and 8.35 mm    developed 25.38 mm
+J9   R 6.35 mm    straight exits 1.65 and 1.65 mm    developed 28.35 mm
+
+J9 3 feeds + 3 returns. J10 10 assigned + 14 open. No PS1 electrical assignment on Main.

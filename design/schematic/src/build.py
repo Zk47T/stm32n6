@@ -66,7 +66,8 @@ s=page('main','Interfaces','Main Board    /    Power and Safety interfaces',
 s.head(14,29,'01A    Regulated input from Power')
 s.head(136,29,'01B    Dedicated stop request and SPI5    /    common-return bench option')
 J9=[(k+str(i),n) for k,n in [('A','MAIN_5V'),('B','GND')] for i in range(1,4)]
-p=s.block('J9','G125-MS10605L1P',20,47,47,[],[(k,n) for k,n in J9]+[('MP1','LATCH'),('MP2','LATCH')])
+p=s.block('J9','Keyed 2x3 right-angle SMT',20,47,47,[],J9+[('MP1','SMT HOLD'),('MP2','SMT HOLD')],
+          info='Provisional cable header on Main rear face. No through-board tabs under J5. Confirm 5 V rating and keying.')
 group(s,p,['A1','A2','A3'],'MAIN_5V');group(s,p,['B1','B2','B3'],'GND')
 s.nc(p['MP1']);s.nc(p['MP2'])
 flag(s,111,47,'MAIN_5V');flag(s,111,64,'GND')
@@ -74,12 +75,18 @@ s.bank(42,95,'MAIN_5V',[('C240','10u'),('C241','100n')])
 tp(s,1,90,96,'MAIN_5V');tp(s,6,90,109,'GND')
 s.notes(14,121,['Power supplies a current-limited 5 V branch. Validate startup and reverse-current protection.',
                 'A/B are geometry IDs. Confirm the mating view, polarity and sharing before ordering.',
-                'MP1 and MP2 are floating solderable latches. Use a single source. No VBUS tie.',
+                'Keep MP1 and MP2 floating. SMT only behind J5. Use one source. No VBUS tie.',
                 'Input protection U11, bulk capacitance, supervisor and watchdog remain open.'])
 safe=[('D12','STOP_REQ',O),('R14','SPI5_NSS',O),('A12','SPI5_SCK',O),('T11','SPI5_MOSI',O),('C2','SPI5_MISO',I)]
 u=cpu(s,1,137,47,56,[],[b+' '+typ+' '+n for b,n,typ in safe],10)
-J10=sum(([(str(2*i+1),n),(str(2*i+2),'GND')] for i,(_,n,t) in enumerate(safe)),[])+[('11',None),('12',None)]
-p=s.block('J10','SM12B-GHS-TB',265,47,47,[(k,n or 'RESERVED') for k,n in J10])
+# The FX23L has two signal rows of ten plus four power contacts. The drawing
+# groups by function. P1-P4 are local IDs for the electrically unused power pins.
+J10=sum(([(str(2*i+1),n),(str(2*i+2),'GND')] for i,(_,n,t) in enumerate(safe)),[])
+J10+=[(str(i),None) for i in range(11,21)]+[(f'P{i}',None) for i in range(1,5)]
+p=s.block('J10','FX23L-20P-0.5SV12',265,47,47,
+          [(k,n or 'SPARE') for k,n in J10[:12]],
+          [(k,'POWER' if k.startswith('P') else 'SPARE') for k,n in J10[12:]],
+          info='Candidate on Main rear face. Confirm SJ10 mating orientation and 12 mm stack. Leave 11-20 and P1-P4 open on both boards.')
 for i,(b,n,t) in enumerate(safe):
     path(s,u[b],p[str(i*2+1)],f'R{401+i}',('0R' if i in (0,4) else '22R'),221,n+'_IO',n)
     s.lead(p[str(i*2+2)],'GND')
@@ -93,10 +100,14 @@ s.notes(136,119,['PD6 goes to a Safety interrupt independently of SPI. The Safet
 s.line(128,29,128,139);s.line(13,144,317,144)
 s.head(14,150,'Drawing index    /    open each sheet for circuitry and review conditions')
 s.note(14,206,'Bench bring-up only   •   No direct machine control   •   No assignment is approved for a production harness.',1.45,True,'148 66 30')
+# Append new objects after the original ones to retain all existing UUIDs.
+for pin,_ in J10[12:]:s.nc(p[pin])
+s.note(136,139,'J10 mates to SJ10 across 12 mm. Leave 11–20 and all four power contacts open. P1–P4 are provisional local IDs.')
+s.note(14,137,'Route the J9 cable around Safety to P9 on Power. Keep the two supply branches separate.')
 def write_ports():
     with (out/'interfaces.csv').open('w') as f:
         w=csv.writer(f,lineterminator='\n');w.writerow(['reference','pad_id','proposed_net','connection','status'])
-        for ref,nom,where in [('J9',J9,'Power 5 V harness'),('J10',J10,'Safety SPI and IRQ'),('J4',J4,'PHY-side flex to magnetics'),('J5',J5,'Camera and auxiliary sensors'),('J6',J6,'Optical indicators'),('J7',J7,'SWD fixture'),('J8',J8,'UART fixture')]:
+        for ref,nom,where in [('J9',J9,'Power 5 V harness'),('J10',J10,'J10 to SJ10 mezzanine'),('J4',J4,'PHY-side flex to magnetics'),('J5',J5,'Camera and auxiliary sensors'),('J6',J6,'Optical indicators'),('J7',J7,'SWD fixture'),('J8',J8,'UART fixture')]:
             for pin,n in nom:w.writerow([ref,pin,n or 'NC',where,'PROPOSED'])
 def dev(src,pin,t=P):return (str(pin),per[src][str(pin)],t)
 def linkbank(s,x,y,rail,src,r,c,n):
